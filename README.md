@@ -10,10 +10,9 @@ you arrive, then use your approved work laptop or the organizer-provided lab
 environment. Starters, public sample information and fictional test data are
 provided; you do not need your own application, files or agency datasets.
 
-## 1. Choose one exercise
+## 1. Choose exercise
 
-The exercises are alternatives, not a sequence. Choose by what you want to learn
-and check that the required access is available in your chosen environment.
+Choose by what you want to learn: (If using your own environment, check requirements)
 
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
