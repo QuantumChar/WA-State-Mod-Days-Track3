@@ -1,0 +1,28 @@
+name: Workshop .NET quality
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install approved training SDKs
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Restore
+        run: dotnet restore starter-apps/EcologyJobs/EcologyJobs.Tests/EcologyJobs.Tests.csproj
+      - name: Build
+        run: dotnet build starter-apps/EcologyJobs/EcologyJobs.Tests/EcologyJobs.Tests.csproj --no-restore --configuration Release
+      - name: Test
+        run: dotnet test starter-apps/EcologyJobs/EcologyJobs.Tests/EcologyJobs.Tests.csproj --no-build --configuration Release --logger trx

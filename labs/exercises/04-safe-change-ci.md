@@ -1,0 +1,100 @@
+# Exercise 4: modernize a workflow with tests and GitHub CI
+
+**Choose this for:** customers learning safe code change, tests, Copilot review
+and pull-request quality automation before adopting cloud deployment.
+**Build:** title search/region filtering in the copied MVC app, with regression
+tests and a GitHub Actions build/test workflow.
+**Finish:** a working change, human-reviewed PR and a successful relevant CI run.
+This is a full customer path, not a requirement to first finish Exercises 1-3.
+
+Use the copied [EcologyJobs app](../../starter-apps/EcologyJobs/README.md).
+It has fictional jobs, SQLite applied-state persistence and baseline tests.
+.NET 8 training requires approval; a supported-runtime variant can be used after
+the organizer rehearses it. Runtime upgrading is Exercise 3, not hidden scope here.
+No Azure subscription is required.
+
+## Step 1 - get a baseline and choose the behavior (25 minutes)
+
+Create `team/safe-search` in your approved team clone. Follow
+[Lab 01](../01-understand.md), including exact starter run commands and the
+Copilot request-map prompt. Record baseline and one user story in the workbook.
+
+**Check:** six fictional rows and working applied markers; driver and reviewer
+can explain controller/catalog/database/view responsibilities.
+
+## Step 2 - protect behavior before editing (50 minutes)
+
+Follow [Lab 02](../02-protect.md). Read the existing tests, add a relevant
+characterization test with Copilot, and prove a deliberate local behavior
+mutation causes it to fail. Restore only that deliberate change and rerun.
+
+**Check:** reviewed assertions and actual pass/fail/pass evidence. Do not use
+a generated test that can only pass because it repeats the implementation.
+
+## Step 3 - implement the small modernization slice (45 minutes)
+
+Use the planning and implementation prompts in [Lab 03](../03-modernize.md).
+Add title search and exact region filtering with clear/empty states, preserving
+applied markers and anti-forgery handling. Keep edits in a small reviewable diff.
+
+**Check:** one real query works before lunch. Do not add a new framework,
+live data source, authentication system or cloud deployment.
+
+## Step 4 - validate, review and add CI (40 minutes after lunch)
+
+Spend the first 20 minutes running the acceptance matrix in Lab 03, especially
+case/whitespace, combined filters, unknown region, empty results and persistence.
+Record actual results, not just expected values.
+
+Then open `templates\workflows\dotnet-quality.yml.example` with Copilot:
+
+```text
+Explain this inactive workflow example, the changed app/test projects and our
+approved runtime choice. Propose a build/test workflow for this team repo.
+Use pull_request and manual dispatch, contents:read and no deployment credentials.
+Preserve relevant tests and fail on restore/build/test errors.
+Check the project paths and installed SDK/runtime versions; remove legacy SDK
+setup only if all projects have actually moved to a supported target.
+Do not use pull_request_target, elevated tokens or Azure deployment.
+Follow organization-approved action versions/pinning.
+Show the diff and what must be approved before enabling.
+```
+
+The example is intentionally **outside** `.github\workflows` and ends in
+`.example`; cloning the workshop does not activate it. To enable it in your
+approved team repo:
+
+1. Review runtime approval. The example installs 8.x and 10.x for the legacy
+   training/upgrade paths; it is not a supported production configuration.
+2. With organizer permission, create `.github\workflows` if absent and copy the
+   example as `.github\workflows\dotnet-quality.yml`.
+3. Keep paths correct for your team repo layout and use approved/pinned action
+   revisions as required. The sample uses a Linux hosted runner; its YAML paths
+   correctly use `/`, even when you edit it on Windows.
+4. Ensure GitHub Actions/runners are allowed. Do not add any secret for this job.
+5. Follow [GitHub save/review](../github-save-review.md); open a PR containing your
+   feature, tests and reviewed workflow.
+6. Observe the actual workflow run. If policy requires approval for a new
+   contributor/workflow, have an authorized maintainer approve that exact run.
+
+**Check:** a relevant non-skipped build/test job ran for the intended commit.
+Branch/ruleset enforcement requires maintainer approval; do not weaken existing
+branch policy just to merge a workshop PR.
+
+## Step 5 - demonstrate and hand off in shared closing time
+
+Show one successful filter, the saved state after reload, the focused test,
+one human-reviewed Copilot suggestion, and the actual PR/CI result.
+Use [Lab 04](../04-adopt.md) and the [workbook](../../templates/team-workbook.md)
+for common adoption/demo time; do not add more features.
+
+If CI was blocked, record "local behavior complete; hosted CI blocked" with the
+actual cause. A local `dotnet test` run is not proof GitHub Actions succeeded.
+No Azure deployment is performed or implied by this path.
+
+## Cleanup and next step
+
+Stop your app and retain only approved source/test evidence. Close disposable
+PRs/branches or disable the training workflow if the owner requests it. Do not
+delete the team repo or reset shared work. Plan a supported-runtime change or
+an approved delivery/deployment pilot after the event.

@@ -1,0 +1,62 @@
+[
+  {
+    "Id": "DEMO-001",
+    "Title": "Environmental Program Analyst",
+    "Department": "Example Environment Agency",
+    "Location": "Capital Region",
+    "Salary": "Synthetic salary band A",
+    "PostingDate": "2026-10-01",
+    "ClosingDate": "Sample only - not an active vacancy",
+    "Url": "#DEMO-001"
+  },
+  {
+    "Id": "DEMO-002",
+    "Title": "Permit Services Specialist",
+    "Department": "Example Licensing Agency",
+    "Location": "North Region",
+    "Salary": "Synthetic salary band B",
+    "PostingDate": "2026-10-02",
+    "ClosingDate": "Sample only - not an active vacancy",
+    "Url": "#DEMO-002"
+  },
+  {
+    "Id": "DEMO-003",
+    "Title": "Application Developer",
+    "Department": "Example Technology Agency",
+    "Location": "Remote",
+    "Salary": "Synthetic salary band C",
+    "PostingDate": "2026-10-03",
+    "ClosingDate": "Sample only - not an active vacancy",
+    "Url": "#DEMO-003"
+  },
+  {
+    "Id": "DEMO-004",
+    "Title": "Park Operations Coordinator",
+    "Department": "Example Parks Agency",
+    "Location": "North Region",
+    "Salary": "Synthetic salary band B",
+    "PostingDate": "2026-10-04",
+    "ClosingDate": "Sample only - not an active vacancy",
+    "Url": "#DEMO-004"
+  },
+  {
+    "Id": "DEMO-005",
+    "Title": "Transportation Program Analyst",
+    "Department": "Example Transportation Agency",
+    "Location": "Capital Region",
+    "Salary": "Synthetic salary band A",
+    "PostingDate": "2026-10-05",
+    "ClosingDate": "Sample only - not an active vacancy",
+    "Url": "#DEMO-005"
+  },
+  {
+    "Id": "DEMO-006",
+    "Title": "Service Desk Specialist",
+    "Department": "Example Technology Agency",
+    "Location": "South Region",
+    "Salary": "Synthetic salary band B",
+    "PostingDate": "2026-10-06",
+    "ClosingDate": "Sample only - not an active vacancy",
+    "Url": "#DEMO-006"
+  }
+]

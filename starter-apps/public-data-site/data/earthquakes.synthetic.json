@@ -1,0 +1,14 @@
+{
+  "dataKind": "synthetic",
+  "sourceName": "Fictional workshop fixture - not USGS observations",
+  "sourceUrl": null,
+  "retrievedAt": "2026-01-01T12:00:00Z",
+  "description": "Deterministic test data. These are not real earthquake events.",
+  "recordCount": 4,
+  "events": [
+    { "id": "TEST-001", "place": "Example North Region", "magnitude": 2.5, "occurredAt": "2026-01-01T10:00:00Z", "url": null },
+    { "id": "TEST-002", "place": "Example South Region", "magnitude": 4.0, "occurredAt": "2026-01-01T11:00:00Z", "url": null },
+    { "id": "TEST-003", "place": "Example North Region", "magnitude": 3.0, "occurredAt": "2026-01-01T09:00:00Z", "url": null },
+    { "id": "TEST-004", "place": "Example Unknown Magnitude", "magnitude": null, "occurredAt": "2026-01-01T08:00:00Z", "url": null }
+  ]
+}

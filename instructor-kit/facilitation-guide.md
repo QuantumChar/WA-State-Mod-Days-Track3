@@ -1,0 +1,71 @@
+# Instructor and coach guide
+
+For facilitators; this folder is **not access-controlled**. Keep confidential
+planning, real account details, registrations and tokens out of the repo.
+The [presenter plan](../presenter-kit/Day2-Track3-Plan.md) owns timing and talk tracks.
+
+## Roles and preparation
+
+Name a lead presenter, a logistics/access owner, coaches for the expected team
+count, and a showcase timekeeper. One coach per two or three teams is a suggested
+planning ratio, not a Microsoft requirement. Small events can combine roles.
+Agree who handles platform/security questions that cannot be decided in the room.
+
+Rehearse the full attendee journey for each offered exercise: obtain the repo,
+run its starter, get a Copilot response, complete checks and the specified
+release outcome, and deliver the four-minute demo.
+Have a separate presenter copy so demonstration edits do not pre-solve the team starter.
+Confirm the unsupported .NET 8 training decision for .NET teams and the exact
+project/model/identity/permission setup for cloud teams before issuing prework.
+Use the [path-specific coaching matrix](../presenter-kit/exercise-coaching.md).
+
+## Coach the checkpoints
+
+| Elapsed | Evidence to ask for | If absent |
+|---|---|---|
+| 1:00 | Selected path, verified baseline/source/target, one acceptance condition | Pair or select a path whose prerequisites are ready |
+| 2:00 | Working scaffold/assessment and reviewed checks for that path | Reduce to one behavior; coach expected results, not more scaffolding |
+| 2:45 | First working increment | Drop stretch goals; preserve build and state |
+| 4:10 | Path-specific acceptance, PR/deployment/CI evidence and limitation | Stop new coding and package honest partial results |
+| 4:50 | Four adoption cards with owner roles | Use N/A where appropriate; do not invent customer architecture |
+| 5:10 | Rehearsed demo and permitted evidence | Use screenshots/recording and test log; no penalty for live-demo failure |
+
+Ask "What behavior are you protecting?" before "What prompt did you use?"
+Help the team verify source files and test expectations. Avoid taking over the
+keyboard or treating longer agent runs as progress.
+
+## Common pivots
+
+| Situation | Safe facilitation response |
+|---|---|
+| No customer use case / floater | Join a team with a concrete reviewer or mission-owner role; choose an included starter path |
+| Copilot/access failure after ten minutes | Route to access owner; pair on approved account/device or use walkthrough evidence |
+| Team wants a full rewrite | Name one user-visible outcome and defer everything else |
+| Runtime upgrade becomes dependency troubleshooting | Stop at the agreed checkpoint; preserve baseline, capture blockers and upgrade plan; do not claim a completed upgrade |
+| Team asks for real agency data | Use approved public source/snapshot for website or fictional fixtures elsewhere; sensitive agency data is out of scope |
+| Request for compliance or government-cloud guarantees | Record the exact requirement; refer to agency/platform owner for validation |
+| Team wants live migration/cloud resources | Require prior source/destination, permissions, budget and rollback approval; otherwise stay read-only |
+| Strong developers finish early | Extend tests, usability, failure handling or handoff evidence before adding another service |
+
+## What the .NET starter does and does not prove
+
+The starter provides an MVC workflow and local SQLite persistence with fictional
+data. It uses a reviewed file-backed catalog rather than a live scraper. It has
+loopback-only access and anti-forgery on the write operation. The baseline tests
+call controller/service code, not a browser or deployed HTTP pipeline.
+
+It has no authentication, per-user state isolation, production schema migration
+strategy, operational telemetry, cloud configuration, or supported-runtime baseline.
+Never deploy it unchanged or claim a security/accessibility assessment from the
+workshop checks. Those are follow-up design and validation activities.
+
+## Close and follow through
+
+Use the common [rubric](../presenter-kit/Day2-Track3-Plan.md#evidence-based-feedback-rubric).
+Do not compare agencies on code volume, spend, or confidential readiness.
+Capture consent before sharing any quotes, recordings or screenshots.
+
+Within two business days, share only approved outputs and the named next-step
+owners. Within 30 days, review pilot acceptance, access blockers, quality and cost
+evidence. Retain/delete artifacts according to the agreed policy; remove only
+training accounts/resources the organizer is authorized to manage.

@@ -1,0 +1,56 @@
+# Presenter quick reference: four selectable customer paths
+
+Use the [canonical six-hour agenda](Day2-Track3-Plan.md) and
+[customer chooser](../labs/README.md). Each team completes **one** exercise, not
+four rotations. Exercise work gets 160 minutes; common adoption/demo time follows.
+
+## What to say and check
+
+| Path | Explain up front | Before lunch | At showcase |
+|---|---|---|---|
+| [1 - Website](../labs/exercises/01-public-data-website.md) | Copilot builds the app; USGS is a documented public API; publishing a private repo's static content can still make the website public | Reviewed snapshot/source, accessible page and working filters; deployment integration ready | Actual Azure URL + GitHub run/commit + second-release proof |
+| [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Copilot is the developer tool; runtime is a model-backed hosted agent, not an echo sample or a GitHub coding agent | Real sample scaffold, instructions integrated, local model-backed behavior and evaluation criteria | Actual Foundry agent/version + remote evaluation + GitHub redeployment evidence |
+| [3 - Upgrade](../labs/exercises/03-dotnet-upgrade.md) | Current name is **GitHub Copilot upgrade**; host may label entry **Upgrade** or **Modernize** | Baseline, real tool assessment/plan and bounded execution underway | Both app/tests on approved .NET 10 target + preserved workflow + upgrade PR |
+| [4 - Safe change/CI](../labs/exercises/04-safe-change-ci.md) | Modernize one user workflow with a test safety net; CI is not deployment | Reviewed regression test and first search/filter behavior | Working behavior + focused tests + human-reviewed PR + relevant CI run |
+
+## Rehearse what you will actually offer
+
+Website: refresh/review the snapshot; confirm attribution and stale/empty/error
+behavior; rehearse exact repo path, portal integration and publish settings.
+Do not use a screenshot's earthquake count as a fixed expected result.
+
+Foundry: choose and freeze the official sample/version for the event. Rehearse
+runtime, project/model selection, role/network access, tracing, deploy/invoke
+and OIDC CI. The repo's Foundry inputs are not a prebuilt deployable agent.
+Have a coach who can interpret actual sample and pipeline output.
+
+Upgrade: verify the current host entry point and tool installation using the
+official install guide. Rehearse upgrading the two-project sample without
+silently swapping to a generic agent or a manual framework-string edit.
+
+Safe change: rehearse acceptance tests and enabling the inactive quality
+workflow only in a team repo. Runtime approval and Actions policy must be ready.
+
+## Differentiation and safe recovery
+
+- Website source refresh blocked: use the prepared public snapshot and disclose
+  age. Synthetic-only data is a fallback, not completion of the public-data objective.
+- Website/Foundry Azure blocked: complete local evidence or switch to a ready
+  local path early. Never describe a generated page/config as a successful deployment.
+- Foundry liveness succeeds but quality fails: block the release claim and show
+  the failing evaluation. Non-empty output proves neither safety nor usefulness.
+- Upgrade blocked: preserve actual assessment/change evidence and disclose the
+  failure; do not change targets or delete tests to obtain a success screenshot.
+- CI blocked: local test evidence is useful but not proof a hosted workflow ran.
+
+For larger groups, assign coaches by path and publish path-specific help channels.
+Avoid a live plenary demonstration that creates everyone's Azure identities or
+model deployments. Those are pre-event readiness tasks.
+
+## Content readiness vs deployment readiness
+
+This repo supplies authored guides, copied .NET source/tests, a public-data
+snapshot/helper, Foundry instruction/evaluation inputs, and an inactive CI example.
+It does not contain a customer-specific cloud environment, OIDC configuration,
+or a record of successful Azure/Foundry deployment for your event.
+Record that rehearsal evidence before calling a cloud path customer-ready.

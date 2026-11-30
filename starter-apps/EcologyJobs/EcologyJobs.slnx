@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EcologyJobs.Web/EcologyJobs.Web.csproj" />
+  <Project Path="EcologyJobs.Tests/EcologyJobs.Tests.csproj" />
+</Solution>

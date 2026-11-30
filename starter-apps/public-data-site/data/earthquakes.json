@@ -1,0 +1,738 @@
+{
+  "dataKind": "public-snapshot",
+  "sourceName": "U.S. Geological Survey",
+  "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+  "retrievedAt": "2026-11-30T20:39:56.0550290+00:00",
+  "description": "M2.5+ earthquakes in the past day at retrieval time. Snapshot, not live monitoring.",
+  "recordCount": 104,
+  "events": [
+    {
+      "id": "aka2026xsqgtl",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.8,
+      "occurredAt": "2026-11-30T20:28:44.8370000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsqgtl"
+    },
+    {
+      "id": "aka2026xsqcuj",
+      "place": "288 km ESE of Attu Station, Alaska",
+      "magnitude": 5.5,
+      "occurredAt": "2026-11-30T20:24:20.0650000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsqcuj"
+    },
+    {
+      "id": "aka2026xsppcv",
+      "place": "299 km ESE of Attu Station, Alaska",
+      "magnitude": 4.3,
+      "occurredAt": "2026-11-30T20:08:18.6560000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsppcv"
+    },
+    {
+      "id": "aka2026xsosfy",
+      "place": "292 km ESE of Attu Station, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T19:42:08.9690000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsosfy"
+    },
+    {
+      "id": "aka2026xsoptq",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T19:39:20.2300000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsoptq"
+    },
+    {
+      "id": "hv75078357",
+      "place": "42 km S of Mākena, Hawaii",
+      "magnitude": 2.99,
+      "occurredAt": "2026-11-30T19:21:47.8600000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75078357"
+    },
+    {
+      "id": "us6000ueky",
+      "place": "273 km ESE of Attu Station, Alaska",
+      "magnitude": 4.7,
+      "occurredAt": "2026-11-30T19:17:38.7230000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueky"
+    },
+    {
+      "id": "aka2026xsnuop",
+      "place": "294 km ESE of Attu Station, Alaska",
+      "magnitude": 4.0,
+      "occurredAt": "2026-11-30T19:14:50.2580000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsnuop"
+    },
+    {
+      "id": "aka2026xsnslo",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T19:12:27.7950000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsnslo"
+    },
+    {
+      "id": "aka2026xsmlap",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T18:33:50.2840000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsmlap"
+    },
+    {
+      "id": "us6000uekg",
+      "place": "51 km SSE of Jurm, Afghanistan",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T18:16:07.2540000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uekg"
+    },
+    {
+      "id": "nn00927657",
+      "place": "18 km SE of Silver Springs, Nevada",
+      "magnitude": 4.44,
+      "occurredAt": "2026-11-30T18:01:30.6210000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657"
+    },
+    {
+      "id": "aka2026xsldgx",
+      "place": "74 km WNW of Petersville, Alaska",
+      "magnitude": 2.9,
+      "occurredAt": "2026-11-30T17:54:55.3900000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsldgx"
+    },
+    {
+      "id": "aka2026xskmsd",
+      "place": "98 km SE of Perryville, Alaska",
+      "magnitude": 2.9,
+      "occurredAt": "2026-11-30T17:35:52.2360000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xskmsd"
+    },
+    {
+      "id": "aka2026xsjary",
+      "place": "271 km ESE of Attu Station, Alaska",
+      "magnitude": 3.8,
+      "occurredAt": "2026-11-30T16:51:49.2620000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsjary"
+    },
+    {
+      "id": "aka2026xsifvw",
+      "place": "269 km ESE of Attu Station, Alaska",
+      "magnitude": 3.7,
+      "occurredAt": "2026-11-30T16:27:52.2900000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsifvw"
+    },
+    {
+      "id": "aka2026xshfgw",
+      "place": "288 km ESE of Attu Station, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T15:57:17.2490000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xshfgw"
+    },
+    {
+      "id": "us6000uej0",
+      "place": "26 km WSW of Tiquisate, Guatemala",
+      "magnitude": 4.7,
+      "occurredAt": "2026-11-30T15:50:25.2770000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0"
+    },
+    {
+      "id": "aka2026xsgvod",
+      "place": "298 km ESE of Attu Station, Alaska",
+      "magnitude": 3.7,
+      "occurredAt": "2026-11-30T15:46:04.0310000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsgvod"
+    },
+    {
+      "id": "aka2026xsgvfa",
+      "place": "289 km ESE of Attu Station, Alaska",
+      "magnitude": 3.9,
+      "occurredAt": "2026-11-30T15:45:04.3770000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsgvfa"
+    },
+    {
+      "id": "aka2026xsglmq",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.8,
+      "occurredAt": "2026-11-30T15:34:31.5120000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsglmq"
+    },
+    {
+      "id": "us6000ueix",
+      "place": "287 km ESE of Attu Station, Alaska",
+      "magnitude": 4.5,
+      "occurredAt": "2026-11-30T15:30:43.9150000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueix"
+    },
+    {
+      "id": "aka2026xsgevk",
+      "place": "283 km ESE of Attu Station, Alaska",
+      "magnitude": 4.3,
+      "occurredAt": "2026-11-30T15:26:47.6830000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsgevk"
+    },
+    {
+      "id": "aka2026xsgbcx",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T15:22:30.8610000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsgbcx"
+    },
+    {
+      "id": "us6000ueit",
+      "place": "22 km NE of El Bolsón, Argentina",
+      "magnitude": 4.7,
+      "occurredAt": "2026-11-30T15:16:41.7510000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit"
+    },
+    {
+      "id": "pr71540498",
+      "place": "58 km N of Cruz Bay, U.S. Virgin Islands",
+      "magnitude": 2.99,
+      "occurredAt": "2026-11-30T14:23:21.3800000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540498"
+    },
+    {
+      "id": "aka2026xsdwhy",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.6,
+      "occurredAt": "2026-11-30T14:17:05.9660000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsdwhy"
+    },
+    {
+      "id": "aka2026xsdlix",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T14:04:20.5670000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsdlix"
+    },
+    {
+      "id": "aka2026xsdkqg",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.7,
+      "occurredAt": "2026-11-30T14:03:30.9330000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsdkqg"
+    },
+    {
+      "id": "us6000uej7",
+      "place": "19 km NNW of Goldsmith, Texas",
+      "magnitude": 2.5,
+      "occurredAt": "2026-11-30T13:52:32.9980000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej7"
+    },
+    {
+      "id": "aka2026xsczwr",
+      "place": "42 km NE of Chase, Alaska",
+      "magnitude": 2.6,
+      "occurredAt": "2026-11-30T13:51:06.9360000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsczwr"
+    },
+    {
+      "id": "us6000uei4",
+      "place": "4 km ESE of Nueva Palestina, Mexico",
+      "magnitude": 6.8,
+      "occurredAt": "2026-11-30T13:36:01.0240000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+    },
+    {
+      "id": "us6000uei5",
+      "place": "273 km ESE of Attu Station, Alaska",
+      "magnitude": 4.5,
+      "occurredAt": "2026-11-30T13:11:52.8590000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei5"
+    },
+    {
+      "id": "us6000uei0",
+      "place": "275 km ESE of Attu Station, Alaska",
+      "magnitude": 5.0,
+      "occurredAt": "2026-11-30T13:00:00.5990000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei0"
+    },
+    {
+      "id": "us6000uehy",
+      "place": "261 km ESE of Attu Station, Alaska",
+      "magnitude": 5.2,
+      "occurredAt": "2026-11-30T12:53:16.3590000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy"
+    },
+    {
+      "id": "ci41583368",
+      "place": "1 km WNW of Hermosa Beach, CA",
+      "magnitude": 2.46,
+      "occurredAt": "2026-11-30T12:37:33.9200000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41583368"
+    },
+    {
+      "id": "pr71540458",
+      "place": "57 km N of Isabela, Puerto Rico",
+      "magnitude": 2.96,
+      "occurredAt": "2026-11-30T11:01:37.2100000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540458"
+    },
+    {
+      "id": "aka2026xrxaje",
+      "place": "276 km ESE of Attu Station, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T10:51:43.4740000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrxaje"
+    },
+    {
+      "id": "aka2026xrwxfr",
+      "place": "239 km SE of Attu Station, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T10:47:53.6510000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrwxfr"
+    },
+    {
+      "id": "aka2026xrwlld",
+      "place": "289 km ESE of Attu Station, Alaska",
+      "magnitude": 4.6,
+      "occurredAt": "2026-11-30T10:34:31.9550000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrwlld"
+    },
+    {
+      "id": "us6000uehk",
+      "place": "northern Mid-Atlantic Ridge",
+      "magnitude": 5.3,
+      "occurredAt": "2026-11-30T10:33:59.3630000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk"
+    },
+    {
+      "id": "us6000uehf",
+      "place": "63 km NNE of Isangel, Vanuatu",
+      "magnitude": 5.0,
+      "occurredAt": "2026-11-30T10:32:20.2690000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf"
+    },
+    {
+      "id": "aka2026xrvzuq",
+      "place": "291 km ESE of Attu Station, Alaska",
+      "magnitude": 3.9,
+      "occurredAt": "2026-11-30T10:21:08.4530000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrvzuq"
+    },
+    {
+      "id": "aka2026xrtwbj",
+      "place": "113 km SE of Akhiok, Alaska",
+      "magnitude": 3.2,
+      "occurredAt": "2026-11-30T09:16:52.4750000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrtwbj"
+    },
+    {
+      "id": "pr71540443",
+      "place": "18 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+      "magnitude": 3.06,
+      "occurredAt": "2026-11-30T08:54:25.2200000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540443"
+    },
+    {
+      "id": "pr71540438",
+      "place": "41 km N of Suárez, Puerto Rico",
+      "magnitude": 2.82,
+      "occurredAt": "2026-11-30T08:25:07.8700000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540438"
+    },
+    {
+      "id": "aka2026xrsbpi",
+      "place": "299 km ESE of Attu Station, Alaska",
+      "magnitude": 4.0,
+      "occurredAt": "2026-11-30T08:23:14.6870000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrsbpi"
+    },
+    {
+      "id": "us6000uegm",
+      "place": "64 km NNW of Arthurs Point, New Zealand",
+      "magnitude": 4.6,
+      "occurredAt": "2026-11-30T07:49:00.2390000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegm"
+    },
+    {
+      "id": "us6000uegn",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "magnitude": 4.6,
+      "occurredAt": "2026-11-30T07:45:42.8330000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegn"
+    },
+    {
+      "id": "aka2026xrqqno",
+      "place": "275 km ESE of Attu Station, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T07:40:24.8050000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrqqno"
+    },
+    {
+      "id": "aka2026xrqana",
+      "place": "16 km SE of Akhiok, Alaska",
+      "magnitude": 3.3,
+      "occurredAt": "2026-11-30T07:22:01.0150000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrqana"
+    },
+    {
+      "id": "aka2026xrpwdq",
+      "place": "112 km SE of Akhiok, Alaska",
+      "magnitude": 3.6,
+      "occurredAt": "2026-11-30T07:19:20.4690000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrpwdq"
+    },
+    {
+      "id": "aka2026xrpxui",
+      "place": "103 km SE of Akhiok, Alaska",
+      "magnitude": 3.1,
+      "occurredAt": "2026-11-30T07:18:43.6000000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrpxui"
+    },
+    {
+      "id": "aka2026xrpueh",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T07:14:43.4180000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrpueh"
+    },
+    {
+      "id": "us6000uegc",
+      "place": "Kermadec Islands region",
+      "magnitude": 5.2,
+      "occurredAt": "2026-11-30T07:12:25.2390000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc"
+    },
+    {
+      "id": "us6000uegb",
+      "place": "276 km ESE of Attu Station, Alaska",
+      "magnitude": 4.5,
+      "occurredAt": "2026-11-30T07:07:25.1950000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegb"
+    },
+    {
+      "id": "us6000ueg9",
+      "place": "296 km ESE of Attu Station, Alaska",
+      "magnitude": 4.9,
+      "occurredAt": "2026-11-30T07:04:42.5430000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg9"
+    },
+    {
+      "id": "aka2026xrpdmn",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T06:55:31.5350000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrpdmn"
+    },
+    {
+      "id": "us6000ueg6",
+      "place": "287 km ESE of Attu Station, Alaska",
+      "magnitude": 5.4,
+      "occurredAt": "2026-11-30T06:52:54.8440000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6"
+    },
+    {
+      "id": "aka2026xrorqy",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.7,
+      "occurredAt": "2026-11-30T06:41:42.8530000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrorqy"
+    },
+    {
+      "id": "us6000uefv",
+      "place": "283 km ESE of Attu Station, Alaska",
+      "magnitude": 4.9,
+      "occurredAt": "2026-11-30T06:25:01.1460000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefv"
+    },
+    {
+      "id": "us6000uefx",
+      "place": "283 km ESE of Attu Station, Alaska",
+      "magnitude": 4.3,
+      "occurredAt": "2026-11-30T06:21:43.9690000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefx"
+    },
+    {
+      "id": "aka2026xrnqcw",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.9,
+      "occurredAt": "2026-11-30T06:10:04.0950000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrnqcw"
+    },
+    {
+      "id": "aka2026xrnlup",
+      "place": "286 km ESE of Attu Station, Alaska",
+      "magnitude": 4.3,
+      "occurredAt": "2026-11-30T06:04:56.4350000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrnlup"
+    },
+    {
+      "id": "aka2026xrndth",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 3.9,
+      "occurredAt": "2026-11-30T05:55:50.5600000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrndth"
+    },
+    {
+      "id": "aka2026xrnbcn",
+      "place": "286 km ESE of Attu Station, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T05:52:35.8170000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrnbcn"
+    },
+    {
+      "id": "aka2026xrmwhp",
+      "place": "291 km ESE of Attu Station, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T05:47:07.9000000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrmwhp"
+    },
+    {
+      "id": "aka2026xrmvli",
+      "place": "111 km SE of Akhiok, Alaska",
+      "magnitude": 2.9,
+      "occurredAt": "2026-11-30T05:45:46.8940000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrmvli"
+    },
+    {
+      "id": "us6000uefc",
+      "place": "281 km ESE of Attu Station, Alaska",
+      "magnitude": 5.3,
+      "occurredAt": "2026-11-30T05:21:59.4170000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefc"
+    },
+    {
+      "id": "us6000uef8",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 5.0,
+      "occurredAt": "2026-11-30T05:18:25.9360000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef8"
+    },
+    {
+      "id": "aka2026xrlrzq",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T05:12:54.4350000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrlrzq"
+    },
+    {
+      "id": "us6000uef9",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T05:04:36.7010000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef9"
+    },
+    {
+      "id": "us6000uef2",
+      "place": "272 km ESE of Attu Station, Alaska",
+      "magnitude": 4.8,
+      "occurredAt": "2026-11-30T04:55:15.2850000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef2"
+    },
+    {
+      "id": "aka2026xrlces",
+      "place": "287 km ESE of Attu Station, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T04:53:58.1140000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrlces"
+    },
+    {
+      "id": "aka2026xrkpep",
+      "place": "279 km ESE of Attu Station, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T04:38:53.3220000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrkpep"
+    },
+    {
+      "id": "us6000ueey",
+      "place": "292 km ESE of Attu Station, Alaska",
+      "magnitude": 4.7,
+      "occurredAt": "2026-11-30T04:36:02.7680000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueey"
+    },
+    {
+      "id": "us6000uef5",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T04:32:33.4380000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef5"
+    },
+    {
+      "id": "us6000uefq",
+      "place": "274 km ESE of Attu Station, Alaska",
+      "magnitude": 4.3,
+      "occurredAt": "2026-11-30T04:29:20.9260000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefq"
+    },
+    {
+      "id": "us6000uef4",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "magnitude": 4.2,
+      "occurredAt": "2026-11-30T04:28:24.9290000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef4"
+    },
+    {
+      "id": "us6000uef0",
+      "place": "285 km ESE of Attu Station, Alaska",
+      "magnitude": 3.8,
+      "occurredAt": "2026-11-30T04:25:20.3240000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef0"
+    },
+    {
+      "id": "us6000uefi",
+      "place": "293 km ESE of Attu Station, Alaska",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T03:54:52.9430000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefi"
+    },
+    {
+      "id": "us6000ueew",
+      "place": "294 km ESE of Attu Station, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T03:54:31.7420000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueew"
+    },
+    {
+      "id": "aka2026xrjakc",
+      "place": "15 km S of Karluk, Alaska",
+      "magnitude": 4.6,
+      "occurredAt": "2026-11-30T03:51:59.4160000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc"
+    },
+    {
+      "id": "us6000uees",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.1,
+      "occurredAt": "2026-11-30T03:51:22.2300000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uees"
+    },
+    {
+      "id": "us6000ueem",
+      "place": "293 km ESE of Attu Station, Alaska",
+      "magnitude": 4.8,
+      "occurredAt": "2026-11-30T03:47:17.9330000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueem"
+    },
+    {
+      "id": "aka2026xritou",
+      "place": "4 km WNW of Willow, Alaska",
+      "magnitude": 3.5,
+      "occurredAt": "2026-11-30T03:44:06.9490000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xritou"
+    },
+    {
+      "id": "us6000ueee",
+      "place": "287 km ESE of Attu Station, Alaska",
+      "magnitude": 5.6,
+      "occurredAt": "2026-11-30T03:35:07.2130000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
+    },
+    {
+      "id": "us6000ueek",
+      "place": "288 km ESE of Attu Station, Alaska",
+      "magnitude": 4.0,
+      "occurredAt": "2026-11-30T03:28:27.9230000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueek"
+    },
+    {
+      "id": "us6000ueej",
+      "place": "280 km ESE of Attu Station, Alaska",
+      "magnitude": 4.6,
+      "occurredAt": "2026-11-30T03:24:42.6790000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueej"
+    },
+    {
+      "id": "pr71540418",
+      "place": "40 km WNW of Saint Croix, U.S. Virgin Islands",
+      "magnitude": 2.8,
+      "occurredAt": "2026-11-30T03:19:32.7600000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540418"
+    },
+    {
+      "id": "us6000ueea",
+      "place": "284 km ESE of Attu Station, Alaska",
+      "magnitude": 5.4,
+      "occurredAt": "2026-11-30T03:18:11.4680000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea"
+    },
+    {
+      "id": "aka2026xrhvwc",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 5.1,
+      "occurredAt": "2026-11-30T03:16:45.6960000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrhvwc"
+    },
+    {
+      "id": "us6000uee7",
+      "place": "287 km ESE of Attu Station, Alaska",
+      "magnitude": 6.0,
+      "occurredAt": "2026-11-30T03:12:50.9070000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
+    },
+    {
+      "id": "us6000uee5",
+      "place": "295 km ESE of Attu Station, Alaska",
+      "magnitude": 7.4,
+      "occurredAt": "2026-11-30T03:07:41.4800000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+    },
+    {
+      "id": "us6000uee1",
+      "place": "78 km NNW of Thang, India",
+      "magnitude": 5.1,
+      "occurredAt": "2026-11-30T02:48:30.3390000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1"
+    },
+    {
+      "id": "us6000uedw",
+      "place": "197 km S of Burica, Panama",
+      "magnitude": 4.4,
+      "occurredAt": "2026-11-30T01:49:09.7120000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uedw"
+    },
+    {
+      "id": "ci41583048",
+      "place": "8 km WSW of Hermosa Beach, CA",
+      "magnitude": 3.55,
+      "occurredAt": "2026-11-30T00:47:32.4700000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41583048"
+    },
+    {
+      "id": "aka2026xrcsge",
+      "place": "272 km SSE of False Pass, Alaska",
+      "magnitude": 3.5,
+      "occurredAt": "2026-11-30T00:44:12.7490000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrcsge"
+    },
+    {
+      "id": "aka2026xrbxur",
+      "place": "27 km SSW of Trapper Creek, Alaska",
+      "magnitude": 2.6,
+      "occurredAt": "2026-11-30T00:19:06.6060000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrbxur"
+    },
+    {
+      "id": "nc75471581",
+      "place": "81 km W of Petrolia, CA",
+      "magnitude": 3.25,
+      "occurredAt": "2026-11-29T23:37:46.5000000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471581"
+    },
+    {
+      "id": "pr2026333000",
+      "place": "35 km NE of Miches, Dominican Republic",
+      "magnitude": 3.52,
+      "occurredAt": "2026-11-29T22:36:13.1900000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026333000"
+    },
+    {
+      "id": "us6000ued6",
+      "place": "31 km NW of Toyah, Texas",
+      "magnitude": 2.5,
+      "occurredAt": "2026-11-29T21:54:22.7850000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued6"
+    },
+    {
+      "id": "us6000ued7",
+      "place": "104 km ENE of Georgetown, Saint Helena",
+      "magnitude": 5.0,
+      "occurredAt": "2026-11-29T21:48:19.7020000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
+    },
+    {
+      "id": "tx2026xnbtiv",
+      "place": "36 km NW of Toyah, Texas",
+      "magnitude": 3.1,
+      "occurredAt": "2026-11-29T21:27:24.5400000+00:00",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xnbtiv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Lab 01: understand before changing
+
+This is a local building block for [Exercise 4](exercises/04-safe-change-ci.md),
+not a prerequisite for the other three exercises.
+
+**Time:** 25 minutes. **Entry:** prework complete and starter running.
+**Exit:** a verified request map, baseline evidence, and one bounded challenge.
+
+1. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.
+   Record your chosen scenario, user pain, baseline branch/commit if available,
+   SDK/runtime versions, and participation mode.
+2. Observe the six synthetic rows. Mark one Applied, reload, then unmark it.
+   Record what persisted and where. No search or region filter exists yet.
+3. Use the prompt below. Inspect the referenced files yourself and correct at
+   least one assumption or document that you verified the explanation.
+4. Confirm Exercise 4's title-search/region-filter scope. If you intended another
+   path, return to the [chooser](README.md) instead of completing these local labs.
+   Write scope, non-goals, and acceptance checks before asking for edits.
+
+```text
+In this exercise copy, explain one GET / request and one Applied checkbox POST.
+Read Program.cs, HomeController.cs, SampleJobCatalog.cs, AppDbContext.cs,
+JobPosting.cs and Views/Home/Index.cshtml. Cite file locations.
+Identify the data source, persisted state, anti-forgery boundary and deployment
+limitations. Distinguish observed facts from risks needing validation.
+Do not edit files or call external services.
+```
+
+**Default mission statement:** "Help a public-sector job seeker find relevant
+sample vacancies without losing their saved applied markers."
+This is a fictional workflow; do not add applicant ranking or hiring automation.
+
+**Coach checkpoint:** another team member can trace browser -> controller ->
+JSON catalog / SQLite -> view. The team can explain why a new dashboard, a live
+scraper, or a full platform migration is outside this slice.
+
+Next: [Lab 02](02-protect.md).

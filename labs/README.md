@@ -1,0 +1,57 @@
+# Start here: choose one Copilot-led exercise
+
+You do not need to bring your own application. This repo supplies .NET and
+website starters plus a Foundry brief and a guided route to the current official
+agent sample. Pick **one path** for the day; they are alternatives, not prerequisites
+for one another.
+
+## Which path fits me?
+
+| Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
+|---|---|---|---|
+| [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Approved Azure Static Web Apps/GitHub integration, PowerShell 7 and local static server |
+| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; prepared AI/platform teams | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved Foundry project/model, Python/sample tooling, metered usage and preconfigured OIDC identity |
+| [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
+| [4. Safe app change -> GitHub CI](exercises/04-safe-change-ci.md) | C# teams learning tests, review and quality automation | Search/filter slice with regression tests, reviewed PR and CI run | Approved legacy/supported sample runtime, GitHub Actions runner access |
+
+**New to the tools and approved for Azure?** Choose 1.
+**No Azure access?** Choose 3 or 4 if its .NET training runtime is approved.
+**Want Foundry?** Choose 2 only after the organizer checks its advanced prerequisites.
+A local-only/walkthrough fallback is useful learning but not a completed cloud deployment.
+
+## Your first five actions
+
+1. Open [prework](00-prework.md) and check only the prerequisites for your path.
+2. Obtain the organizer's approved team repo/clone and verify its destination.
+3. Open your chosen numbered guide above; follow **its** steps, not all the guides.
+4. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.
+5. Ask a coach to confirm your outcome and readiness before coding or cloud creation.
+
+The shared event gives you 160 minutes of exercise time split around breaks/lunch,
+then 30 minutes for [adoption decisions](04-adopt.md), demo preparation and sharing.
+The [presenter agenda](../presenter-kit/Day2-Track3-Plan.md) owns timing.
+Do not spend the day installing tools or resolving tenant administration.
+
+## How to use Copilot in every path
+
+Follow **plan -> inspect/review -> code -> test -> human review -> save/release -> verify**.
+Each guide provides prompts and expected evidence. Select relevant files as context;
+do not paste an entire agency codebase or secrets. Review every proposed command.
+Copilot review is assistance, not a replacement for a human reviewer.
+
+Suggested roles: driver, reviewer, mission owner and storyteller; roles can
+overlap. Rotate the driver after lunch. Ask for help after ten minutes blocked.
+Pair on an approved station rather than share passwords or bypass policy.
+
+## A common definition of done
+
+- The selected path's observable outcome works, not merely a generated plan.
+- Evidence identifies the actual commit, checks and deployment/run if applicable.
+- Another team member can explain a human decision about Copilot's output.
+- Tests/manual checks cover relevant edge cases and limitations are disclosed.
+- Your workbook has owned follow-up actions and no sensitive information.
+
+Existing [Labs 01-03](01-understand.md) remain the detailed local building blocks
+for Exercise 4. They are **not** mandatory prework for website/Foundry/upgrade teams.
+Use [GitHub save/review](github-save-review.md) where your path directs.
+See [mission use cases](use-cases.md) for safe ways to adapt a path to another agency.
