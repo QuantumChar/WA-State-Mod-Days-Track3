@@ -71,8 +71,10 @@ Resolve blockers before promising a hands-on experience.
 
 Do this as the organizer, not attendee homework. A blank repo URL is not enough:
 each team needs the workshop files, an approved base branch, writable access and
-the permitted Actions/integration model. Preclone the correct repo in lab sessions
-where practical; publish the HTTPS URL for work-laptop participants.
+the permitted Actions/integration model. Prepare lab sessions with the correct
+team repo already cloned, its root open in the editor and `README.md` visible
+where practical. Rehearse attendee sign-in without sharing credentials.
+Publish the HTTPS URL for work-laptop participants.
 
 Copilot can help prepare copies with approved GitHub CLI/tools:
 
@@ -93,7 +95,8 @@ Return the team URLs; do not make repos public or create cloud resources.
 Authorize sharing/invitations separately using the organization's normal process.
 Test a returned URL using attendee-equivalent access. Confirm the precloned lab's
 `origin` is that team repo, not the shared source. The customer's
-[day-of guide](../labs/00-setup.md) then covers every cloning/editor/Chat step.
+[day-of guide](../labs/00-setup.md) then needs only three actions. Detailed
+cloning/tooling help remains expandable for those who need it, not a plenary checklist.
 
 ## Day of and afterward
 

@@ -26,26 +26,19 @@ testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
 For 2, ask a coach to confirm the lab's Foundry project/model and CI identity
 are ready; creating tenant infrastructure is not an attendee setup task.
 
-## 2. Open your environment and check shared dependencies
+## 2. Start in three steps
 
-| Your environment | What to do when you arrive |
-|---|---|
-| **Your work laptop** | Use your approved GitHub/Copilot identity and editor. Check tools, network and permissions for your chosen exercise with a coach. Existing Copilot access does not automatically include GitHub repo write access, Azure or Foundry permissions. Use the lab if a dependency cannot be resolved through approved channels. |
-| **Provided lab environment** | Open the organizer's lab link and assigned session. The lab supplies the tools for its offered exercises; use its approved identity/repo/cloud instructions. Your personal files and agency data will not be present or needed. Confirm access in the lab rather than assuming your laptop sign-in carries over. |
+Open the **[day-of quick start](labs/00-setup.md)**:
 
-**Common to all exercises:** approved GitHub/Copilot access, an editor with the
-appropriate Copilot integration, Git, an approved writable workspace/team repo,
-and network access to GitHub/Copilot and the chosen sample/package sources.
-GitHub Actions permissions are needed where the exercise runs CI or deploys.
-Organizers may supply these through the lab; you do not need to bring your own
-Azure subscription or dataset when an approved lab target is provided.
+1. **Open your team's workspace.** Lab users open the supplied session/workspace;
+   work-laptop users clone the organizer's team repo in VS Code.
+2. **Open your chosen exercise and Copilot Chat.**
+3. **Paste the readiness prompt, then begin your exercise.**
 
-Follow **[day-of setup](labs/00-setup.md)** during the opening session: get your
-team repo, clone/open it, start Copilot Chat and confirm access. Skip cloning
-only if the lab already has your team's workspace open.
-Check only your chosen exercise's dependencies, then open its numbered
-guide above. Ask for help after ten minutes blocked; pair on an approved station
-or use the lab rather than spend the day installing tools.
+No separate installation checklist to work through. Copilot checks only your
+selected path; coaches handle missing access/tools or move you to a ready lab.
+Detailed clicks, dependencies and troubleshooting are expandable help, not
+additional required steps. The lab uses supplied samples, not your personal files.
 
 ## 3. Follow your guide and show the result
 

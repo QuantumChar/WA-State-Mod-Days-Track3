@@ -44,8 +44,8 @@ The framework upgrade, dependency alignment and behavior preservation are the sc
 
 ## Step 1 - establish the baseline (25 minutes)
 
-Not cloned yet? Follow [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository)
-to clone the assigned team repo, open its root and start Copilot Chat.
+Workspace/Chat not ready? Complete the [three-step quick start](../00-setup.md).
+If already ready, continue here; do not repeat setup.
 In **Terminal > New Terminal**, run these commands once:
 
 ```powershell

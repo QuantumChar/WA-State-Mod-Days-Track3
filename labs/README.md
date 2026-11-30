@@ -22,13 +22,15 @@ for one another.
 **Want Foundry?** Choose 2 only after the organizer checks its advanced prerequisites.
 A local-only/walkthrough fallback is useful learning but not a completed cloud deployment.
 
-## Your first five actions
+## Get started
 
-1. Choose your path and open the [day-of setup check](00-setup.md) during the opening session.
-2. Follow setup's numbered repo/clone/editor/Chat steps on your laptop or lab; skip cloning only for an already-open team workspace.
-3. Open your chosen numbered guide above; follow **its** steps, not all the guides.
-4. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.
-5. Ask a coach to confirm your outcome and readiness before coding or cloud creation.
+Choose one path above, then follow the **[three-step quick start](00-setup.md)**:
+open your team workspace, open your guide and Chat, and paste one readiness prompt.
+Lab users skip cloning when their workspace is already open. Expand setup help
+only if needed; a coach handles access/tooling blockers.
+
+Then follow **only your chosen exercise's Step 1 onward**. Use the
+[team workbook](../templates/team-workbook.md) when recording results.
 
 The shared event gives you 160 minutes of exercise time split around breaks/lunch,
 then 30 minutes for [adoption decisions](04-adopt.md), demo preparation and sharing.

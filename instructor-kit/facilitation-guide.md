@@ -25,8 +25,9 @@ Use the [path-specific coaching matrix](../presenter-kit/exercise-coaching.md).
 Lead with the guides' Copilot prompts, including approved CLI/connected-tool
 steps for cloud creation and GitHub delivery. Manual editor/browser/Learn routes
 are alternatives, not prerequisites before Copilot can help.
-Rehearse [clone/open/Chat setup](../labs/00-setup.md#2-get-the-correct-team-repository)
-with a first-time user; do not assume "open your clone" is self-explanatory.
+Rehearse the [three-step quick start](../labs/00-setup.md) with a first-time user.
+Keep detailed cloning/tooling help expandable; do not present it as extra required
+steps. Coaches handle individual blockers while lab users start in prepared workspaces.
 
 ## Coach the checkpoints
 

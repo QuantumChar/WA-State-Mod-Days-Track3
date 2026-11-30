@@ -51,9 +51,8 @@ access to fix a workshop error.
 
 ## Step 1 - plan the agent with Copilot (25 minutes)
 
-First complete [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository)
-if needed: clone the assigned team repo, open its root in VS Code, and open
-Copilot Chat. In a new terminal at the repo root, run:
+Workspace/Chat not ready? Complete the [three-step quick start](../00-setup.md).
+If already ready, continue here. In a new terminal at the repo root, run:
 
 ```powershell
 git rev-parse --show-toplevel

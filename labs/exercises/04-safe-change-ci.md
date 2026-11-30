@@ -33,8 +33,8 @@ are required.
 
 ## Step 1 - get a baseline and choose the behavior (25 minutes)
 
-Complete [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository)
-if needed: clone the team repo, open the whole folder and start Copilot Chat.
+Workspace/Chat not ready? Complete the [three-step quick start](../00-setup.md).
+If already ready, continue here; do not repeat setup.
 In **Terminal > New Terminal** at repo root, run:
 
 ```powershell

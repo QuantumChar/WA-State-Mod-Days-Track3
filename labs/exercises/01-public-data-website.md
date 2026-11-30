@@ -39,8 +39,8 @@ and use the presenter's approved deployment walkthrough. Do not claim a hosted U
 
 ## Step 1 - open the starter and establish scope
 
-Not cloned/opened yet? Follow [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository):
-copy the team repo's HTTPS URL, clone it, open the whole repo and open Copilot Chat.
+Workspace/Chat not ready? Complete the [three-step quick start](../00-setup.md).
+If already ready, continue here; do not repeat setup.
 In **Terminal > New Terminal**, confirm you are at the repo root, then run:
 
 ```powershell

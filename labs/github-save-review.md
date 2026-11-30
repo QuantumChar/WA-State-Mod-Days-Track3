@@ -4,7 +4,7 @@ Use this after your selected exercise's local checks. The organizer supplies a
 writable **team repo**, its clone URL, approved visibility and base branch.
 Do not push workshop changes to another customer's or the shared source repo.
 Creating a public fork is not a workaround for denied access.
-Not cloned yet? Complete [setup Steps 2-5](00-setup.md#2-get-the-correct-team-repository)
+Workspace/Chat not ready? Complete the [three-step quick start](00-setup.md)
 first. These instructions assume the whole team repo is open in VS Code and
 your selected exercise branch is active.
 

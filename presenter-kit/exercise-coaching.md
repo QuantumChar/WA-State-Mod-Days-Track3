@@ -11,10 +11,11 @@ by itself grant GitHub/Copilot, cloud or CI permissions.
 
 ## Teach the Copilot-first pattern
 
-Start with [setup Steps 2-5](../labs/00-setup.md#2-get-the-correct-team-repository):
-show the assigned team repo, clone/open the root, open Chat and attach the chosen
-guide. Precloned lab teams verify their workspace instead of cloning again.
-Have a coach watch one beginner follow these clicks before the event.
+Demonstrate only the [three-step quick start](../labs/00-setup.md):
+open the assigned workspace, open the chosen guide and Chat, paste the readiness
+prompt. Lab teams skip cloning when their workspace is already open. Do not read
+the expandable reference sections aloud or turn them into another checklist;
+coaches use them for individual blockers. Rehearse this with one beginner.
 
 Demonstrate **prompt -> review plan/command -> approve scoped action -> observe
 real result**. Copilot drives the supported CLI/connected tools; manual/Learn
