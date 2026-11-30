@@ -20,6 +20,10 @@ paths being offered. Enable the offered lab paths and assign coaches before the
 day; attendees choose on arrival. Do not rely on personal datasets or participant
 installation/tenant administration to make a path work.
 Use the [exercise coaching matrix](exercise-coaching.md).
+Demonstrate one Copilot prompt driving a reviewed local/CLI action, not only
+copying code or navigating a portal. Keep manual Learn/UI routes as alternatives.
+Have assigned team URLs ready; use the setup guide's clone/open/Chat steps for
+work laptops and verify precloned lab roots/remotes.
 Do not include real tenant IDs, attendees, or credentials in projected windows.
 
 For .NET paths, the starter is a modernized-for-training copy of an existing .NET 8 MVC
@@ -58,6 +62,10 @@ rehearsed supported-runtime variant. Do not advertise a completed runtime upgrad
 > laptop or the lab session we provide. Public/sample content and fictional test
 > fixtures are included; your own application and data are not needed. Choose a
 > path now, then a coach can help check its tools and access.
+
+> We will use Copilot throughout, including reviewed terminal commands for
+> GitHub and Azure. Manual walkthroughs are there if you prefer them. You still
+> perform sign-in/MFA, review the result and approve each publishing step.
 
 > We also connect the app change to the operating model: where code lives,
 > how Copilot is enabled, who reviews changes, and how usage is governed.

@@ -1,6 +1,7 @@
 # Lab 03: modernize one useful slice
 
-**Time:** 45 minutes before lunch + 40 after lunch.
+**Time:** 45 minutes before lunch + 20 after lunch; Exercise 4 uses the remaining
+20 minutes of its post-lunch block for CI.
 **Entry:** scope and safety net agreed. **Exit:** working change with reviewed evidence.
 This walkthrough is the local feature work for [Exercise 4](exercises/04-safe-change-ci.md).
 Other teams follow their selected numbered exercise instead.
@@ -30,11 +31,21 @@ then GET form and visible state. Choose the simplest design that can be tested;
 do not force an architecture rewrite. Region options should come from the full
 catalog so choosing one filter does not remove other valid options.
 
+```text
+Implement the first reviewed increment only: testable search/filter behavior
+with focused tests matching our independently reviewed expected results.
+Run those tests and show the actual diff/result before continuing.
+After I approve the next increment, wire the controller, then the labeled GET
+form and clear/count/empty states using the existing MVC patterns.
+Preserve Applied persistence and anti-forgery; no new dependencies or runtime
+upgrade. Stop on failing checks or any proposal outside this slice.
+```
+
 Run relevant tests between changes. Read the actual diff; reject unrelated edits.
 Checkpoint before lunch: at least one real query works and the app still runs.
 If behind, finish title search first and mark region filtering incomplete.
 
-## 3. Validate after lunch (30 minutes)
+## 3. Validate after lunch (15 minutes)
 
 Expected results use the unmodified synthetic fixture:
 
@@ -55,6 +66,19 @@ rendered form behavior manually; direct controller tests cannot establish it.
 Inspect URLs/form values, confirm no secret or personal data appears, and
 record actual results instead of copying expected results into the workbook.
 
+Ask Copilot to run the scoped build/tests and compare them to the acceptance
+matrix, then walk you through the browser-only checks it cannot observe:
+
+```text
+Validate our change against every acceptance row in this lab.
+Run the relevant build/tests and inspect the changed diff; report failures.
+Separate automated evidence from browser/keyboard checks I must perform.
+Tell me the exact URL/query/control action and expected result for each manual
+check; record my observed result, not a prefilled pass. Do not weaken assertions.
+```
+
+**Manual command alternative** from repo root:
+
 ```powershell
 dotnet build .\starter-apps\EcologyJobs\EcologyJobs.Web\EcologyJobs.Web.csproj
 dotnet test .\starter-apps\EcologyJobs\EcologyJobs.Tests\EcologyJobs.Tests.csproj
@@ -62,7 +86,7 @@ git diff --stat
 git diff --check
 ```
 
-## 4. Review and capture evidence (10 minutes)
+## 4. Review and capture evidence (5 minutes)
 
 Ask Copilot for review assistance, then have a person inspect the changed code,
 assertions, dependency changes (if any), and limitations. Capture a before/after

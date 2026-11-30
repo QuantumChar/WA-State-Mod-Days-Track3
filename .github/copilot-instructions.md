@@ -6,6 +6,10 @@
   data/code required. Keep shared day-of access checks and each exercise's
   dependencies clear for both work laptops and the provided lab. Organizer
   environment preparation is separate from attendee steps.
+- Keep Copilot prompts the primary path through planning, edits, checks, GitHub
+  delivery and approved Azure commands. Preserve manual/Learn alternatives.
+  Include exact repo/clone/editor/context steps; never assume a prompt supplies
+  installed tools, authenticated identities or authorization for cloud writes.
 - Follow only the customer's selected numbered exercise. The existing ASP.NET
   Core MVC exercise uses only fictional JSON data/local SQLite; do not restore
   live scraping. The separate website path permits its documented approved

@@ -44,11 +44,33 @@ The framework upgrade, dependency alignment and behavior preservation are the sc
 
 ## Step 1 - establish the baseline (25 minutes)
 
-From the workshop clone root:
+Not cloned yet? Follow [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository)
+to clone the assigned team repo, open its root and start Copilot Chat.
+In **Terminal > New Terminal**, run these commands once:
 
 ```powershell
+git rev-parse --show-toplevel
 git status --short
 git switch -c team/dotnet-upgrade
+```
+
+In Explorer, expand `starter-apps > EcologyJobs`. Open both app/test `.csproj`
+files and attach this exercise. Ask Copilot:
+
+```text
+Establish the baseline only for starter-apps/EcologyJobs on this upgrade branch.
+Read its README and both project files. Show SDK/runtime versions and propose
+the exact restore/build/test and loopback-only run commands from this repo root.
+After I review and approve local execution, run them one at a time, stop on
+failure and record actual results. Do not edit targets/packages or hide warnings.
+Start the app from its web-project directory with Development configuration.
+Return its actual URL and tell me how to stop only this app before upgrading.
+No global installs, cloud resources, runtime roll-forward or live-data changes.
+```
+
+**Manual command alternative** from repo root:
+
+```powershell
 dotnet --list-sdks
 dotnet --list-runtimes
 dotnet test .\starter-apps\EcologyJobs\EcologyJobs.Tests\EcologyJobs.Tests.csproj
@@ -73,6 +95,12 @@ Choose **one** approved environment:
 | GitHub Copilot app | Agent picker > **Upgrade** |
 | VS Code | Copilot Chat > `@upgrade`, or **Upgrade** in the agent picker |
 | Visual Studio | Solution/project > **Modernize**, or Chat `@Modernize` |
+
+Keep the team workspace open. In Visual Studio, use **File > Open >
+Project/Solution** to open `starter-apps\EcologyJobs\EcologyJobs.slnx` if supported
+by the approved host, then verify both projects appear. In VS Code/Copilot app,
+keep both project files/the starter folder in the specialized agent's context.
+Do not open or upgrade a copy outside your team repo.
 
 If absent, follow the linked installation page for that host with organizer
 approval. Do not assume a generic coding-agent session is the specialized tool.
@@ -131,7 +159,20 @@ and preserve partial work; a framework string edit alone is not an upgrade.
 
 ## Step 5 - prove the target and preserved behavior (30 minutes)
 
-From repo root:
+In the upgrade conversation, ask:
+
+```text
+Verify the upgrade against the approved plan, not just its task checkboxes.
+Inspect both project targets and EF package alignment; run Release restore,
+build and tests using the test-project path from the repo root.
+Report actual net10.0 output and relevant warnings/audit findings.
+Propose targeted HTTP/manual checks for anti-forgery, loopback-only access and
+Applied save/reload/uncheck. Run only approved local checks; do not claim browser
+or keyboard checks unless actually observed. Preserve tests and show any failure.
+```
+
+Approve the scoped local commands/checks after reviewing them.
+**Manual command alternative**, from repo root:
 
 ```powershell
 dotnet restore .\starter-apps\EcologyJobs\EcologyJobs.Tests\EcologyJobs.Tests.csproj
@@ -158,8 +199,16 @@ do not establish the full browser/HTTP boundary. Document what you checked.
 
 ## Step 6 - review, publish the branch and hand off (30 minutes)
 
-Ask Copilot to compare the diff to the approved assessment and summarize changed
-frameworks/packages, behavior evidence, remaining risks and rollback approach.
+Ask Copilot:
+
+```text
+Compare only this upgrade diff with its real assessment, options and plan.
+Summarize target/package changes, actual behavior evidence, remaining risks and
+how to abandon this branch without resetting anyone else's work.
+Draft an upgrade PR with observed checks, limitations and reviewed state files.
+Do not stage, push, create/merge the PR or deploy until the corresponding approval.
+```
+
 Have a human review it, then use [GitHub save/review](../github-save-review.md).
 Include sanitized upgrade-state artifacts when permitted by the team policy.
 
@@ -168,6 +217,16 @@ Optional within this block: adapt the
 for the upgraded branch. After all projects are .NET 10, remove its legacy 8.x
 SDK requirement and verify CI restores/builds/tests the upgraded projects.
 Keep deployment out of this PR.
+
+```text
+For this optional CI step, inspect the actual upgraded project targets and the
+inactive templates/workflows/dotnet-quality.yml.example. Propose a .NET 10-only
+build/test workflow at the team repo's root .github/workflows/dotnet-quality.yml
+only if every project is confirmed net10.0. Use PR/manual triggers, minimal
+read permissions, approved action revisions and no secrets/cloud deployment.
+Show the diff; create the local file only after review. Use our shared GitHub
+approval steps for publishing and inspect the actual resulting CI run.
+```
 
 **Done:** reviewed upgrade PR, target-version proof and preserved behavior,
 not merely generated planning documents. A failed/incomplete upgrade is a

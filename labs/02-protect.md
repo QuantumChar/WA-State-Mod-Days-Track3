@@ -34,6 +34,21 @@ from current behavior. No production database, new package, network call or
 feature implementation. Show the proposed test for human review first.
 ```
 
+After reviewing the assertion, use:
+
+```text
+Implement only the reviewed characterization test and run the focused test.
+Propose one minimal, reversible local behavior mutation that should fail it;
+show the exact mutation before applying it. After I approve that mutation,
+run the test, record the expected relevant failure, undo only that intentional
+mutation and rerun. Preserve all unrelated changes; stop if the state differs
+from what we reviewed. Never weaken the test or leave the mutation behind.
+```
+
+Manual alternative: use the test command in Step 1 and make/undo only the
+reviewed temporary line change in your editor. The three actual outcomes
+(pass/fail/pass) are required regardless of who types the commands.
+
 **If blocked:** ask a coach to pair on one existing test and a narrow extension.
 Do not spend the whole block creating a new test framework or chasing coverage.
 Business participants can define and independently check the expected results.

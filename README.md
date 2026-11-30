@@ -10,15 +10,14 @@ you arrive, then use your approved work laptop or the organizer-provided lab
 environment. Starters, public sample information and fictional test data are
 provided; you do not need your own application, files or agency datasets.
 
-## 1. Choose one exercise
+## 1. Choose exercise
 
-The exercises are alternatives, not a sequence. Choose by what you want to learn
-and check that the required access is available in your chosen environment.
+Choose by what you want to learn: (If using your own environment, check requirements)
 
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
-| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | PowerShell 7; Python 3 or approved static server; Azure Static Web Apps scope/plan, GitHub integration and Actions |
-| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Sample-compatible Python/Foundry tooling; approved project/model, tracing, quota and preconfigured CI identity |
+| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | PowerShell 7; Python 3/static server; Azure CLI for the Copilot route; Static Web Apps scope/plan, GitHub integration and Actions |
+| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Sample-compatible Python; azd/Foundry extensions and Azure CLI; approved project/model, tracing, quota and preconfigured CI identity |
 | [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
 | [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) - C#/testing path | Search/filters, regression tests, human review and GitHub CI | Included MVC app, fictional jobs, tests and inactive CI example | Approved sample SDK/runtime; package-feed access; GitHub Actions runner permissions |
 
@@ -41,15 +40,23 @@ GitHub Actions permissions are needed where the exercise runs CI or deploys.
 Organizers may supply these through the lab; you do not need to bring your own
 Azure subscription or dataset when an approved lab target is provided.
 
-Complete the short **[day-of setup check](labs/00-setup.md)** during the opening
-session. Check only your chosen exercise's dependencies, then open its numbered
+Follow **[day-of setup](labs/00-setup.md)** during the opening session: get your
+team repo, clone/open it, start Copilot Chat and confirm access. Skip cloning
+only if the lab already has your team's workspace open.
+Check only your chosen exercise's dependencies, then open its numbered
 guide above. Ask for help after ten minutes blocked; pair on an approved station
 or use the lab rather than spend the day installing tools.
 
 ## 3. Follow your guide and show the result
 
 Each exercise includes numbered steps, copy/paste Copilot prompts, checks and
-release evidence. Use the [participant guide](labs/README.md) for team roles and
+release evidence. **Copilot is the primary guide for planning, code, tests,
+GitHub delivery and approved cloud commands.** Manual editor/portal/Learn
+walkthroughs remain clearly labeled alternatives. Use GitHub CLI (`gh`) or
+approved connected tools for Copilot-driven PRs/runs; use browser alternatives
+if those tools are unavailable. A prompt never replaces sign-in, permissions
+or human approval.
+Use the [participant guide](labs/README.md) for team roles and
 the [team workbook](templates/team-workbook.md) for observed results and follow-up
 decisions. Use supplied public/sample content, not your own data.
 Cloud access blocked? A local-only result is useful learning, but not a completed

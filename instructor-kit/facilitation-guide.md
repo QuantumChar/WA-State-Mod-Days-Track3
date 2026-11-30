@@ -22,6 +22,11 @@ enabled cloud targets; attendees choose an exercise and confirm access on arriva
 Have the shared [day-of setup check](../labs/00-setup.md) open for both work
 laptops and lab sessions. No customer datasets, files or source code are needed.
 Use the [path-specific coaching matrix](../presenter-kit/exercise-coaching.md).
+Lead with the guides' Copilot prompts, including approved CLI/connected-tool
+steps for cloud creation and GitHub delivery. Manual editor/browser/Learn routes
+are alternatives, not prerequisites before Copilot can help.
+Rehearse [clone/open/Chat setup](../labs/00-setup.md#2-get-the-correct-team-repository)
+with a first-time user; do not assume "open your clone" is self-explanatory.
 
 ## Coach the checkpoints
 
@@ -45,6 +50,7 @@ keyboard or treating longer agent runs as progress.
 |---|---|
 | No customer use case / floater | Join a team with a concrete reviewer or mission-owner role; choose an included starter path |
 | Copilot/access failure after ten minutes | Route to access owner; use a ready lab/approved paired station or another enabled path; label walkthrough-only results |
+| Copilot Chat works but a CLI action fails | Check that specific tool, signed-in identity and role; use the documented manual alternative without requesting tokens in Chat |
 | Team wants a full rewrite | Name one user-visible outcome and defer everything else |
 | Runtime upgrade becomes dependency troubleshooting | Stop at the agreed checkpoint; preserve baseline, capture blockers and upgrade plan; do not claim a completed upgrade |
 | Team asks for real agency data | Use approved public source/snapshot for website or fictional fixtures elsewhere; sensitive agency data is out of scope |

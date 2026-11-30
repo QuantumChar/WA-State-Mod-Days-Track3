@@ -1,12 +1,18 @@
 # Day-of setup: choose your environment and check access
 
 **No advance attendee preparation is required.** Complete this check during the
-opening session, after choosing an [exercise](../README.md#1-choose-one-exercise).
+opening session, after choosing an [exercise](../README.md#1-choose-exercise).
 Use your approved work laptop or the provided lab. You do not need your own app,
 dataset or files: the repo provides public/sample content and fictional fixtures;
 the Foundry exercise directs you to a public official sample.
 
-## Choose your environment
+Run the numbered steps below **once**, then follow only your selected exercise.
+Commands in this repo use **Windows PowerShell** unless labeled otherwise.
+Run each command separately and stop on an error; do not paste errors containing
+credentials into Chat. Other operating systems can use the editor cloning route
+and ask Copilot to translate filesystem commands for the approved environment.
+
+## 1. Choose your environment
 
 | Environment | Start here | If something is missing |
 |---|---|---|
@@ -18,22 +24,144 @@ The lab's offered paths determine which cloud resources and integrations are
 provided. Do not assume a Copilot entitlement supplies Azure access, or that
 your laptop account is automatically signed in inside the lab.
 
-## Common access and tools
+## 2. Get the correct team repository
 
-| Required for every path | Check in your selected environment |
+1. Ask the organizer for **your team's populated, writable repository URL** and
+   approved base branch, usually `main`. It must contain this workshop's files,
+   not be an empty new repository. The shared workshop source is for reading,
+   not everyone's push/deployment target.
+2. Open that URL in a browser and sign in with the approved GitHub identity.
+   Accept any assigned invitation/SSO authorization through the normal browser flow.
+3. Check the owner/repository with your coach. You should see `README.md`, `labs`,
+   `starter-apps` and `templates`. If the repo is missing, empty, read-only or
+   shows 404, ask the access owner; do not create a public fork as a workaround.
+4. Select **Code > Local > HTTPS**, then the copy button beside the clone URL.
+   Copy the URL, not a deployment token or the browser address of a single file.
+5. In a lab with an already-open clone, **do not clone again**. Ask which folder
+   is your team's workspace and continue at Step 4.
+
+Creating/copying the team's repository is an organizer setup responsibility;
+attendees should not need to configure an organization or repository permissions.
+
+## 3. Clone the team repository
+
+**Recommended editor route:**
+
+1. Open desktop **Visual Studio Code** on your laptop or inside the assigned lab.
+   A GitHub browser tab is not the local editor or terminal.
+2. Open **View > Command Palette** (`Ctrl+Shift+P` on Windows).
+3. Search for and select **Git: Clone**.
+4. Paste the approved HTTPS clone URL from Step 2 and press Enter.
+5. Choose an approved local parent folder where you can write. Do not select
+   another Git repository or an existing folder with someone's work.
+6. Complete GitHub browser sign-in if requested. Never put a token in the URL.
+7. When cloning finishes, select **Open** or **Open in New Window**.
+   Review the workspace-trust prompt yourself under your organization's policy.
+8. The Explorer should show `README.md`, `labs` and `starter-apps` at the top
+   level. If Git is missing or cloning fails, ask a coach or use the ready lab.
+
+**Terminal alternative** if you prefer commands: open PowerShell in an approved
+parent folder. The `workshop-team` destination below must not already exist.
+Run each line separately; stop if cloning fails:
+
+```powershell
+$teamRepoUrl = Read-Host "Paste the approved team HTTPS clone URL"
+git clone "$teamRepoUrl" workshop-team
+Set-Location .\workshop-team
+code .
+```
+
+If `code` is unavailable, use **File > Open Folder** in VS Code and select the
+new `workshop-team` folder. Do not download a ZIP for a GitHub/CI exercise:
+a ZIP does not supply Git history, remotes or a ready contribution workflow.
+Manual reference: [GitHub cloning instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
+
+## 4. Open the terminal and GitHub Copilot
+
+1. In VS Code, choose **Terminal > New Terminal**. Use **PowerShell** from the
+   terminal profile menu for the Windows examples.
+2. Check that you opened the whole team repo, not just a starter subfolder:
+
+   ```powershell
+   git rev-parse --show-toplevel
+   git remote -v
+   git status --short
+   ```
+
+3. Compare the returned root/remote with Step 2. The `origin` URL must identify
+   the approved writable team repo. If the lab has existing changes, have a
+   coach identify them; never reset or delete them.
+4. Open **File > Open File**, select this repo's `README.md`, and open its
+   Markdown preview if desired. All later "from repo root" commands mean the
+   folder returned by `git rev-parse --show-toplevel`.
+5. Open **Chat** using the Copilot/Chat icon or search **Chat** in the Command
+   Palette. Sign in to **GitHub Copilot** with the approved entitled account if
+   prompted. Editor and Git sign-in can be separate.
+6. In Chat, choose the approved GitHub Copilot agent with local file/terminal
+   tools (often labeled **Agent**) when permitted. Do not choose an unrelated
+   cloud coding-agent handoff. Exercise 3 switches to **Upgrade** when directed.
+7. Open your chosen exercise file in the editor. Attach it through Chat's
+   **Add Context/Add Files** control, or name its exact relative path in the
+   prompt. Attach the relevant starter files when the exercise asks.
+8. Review proposed edits in Source Control and every terminal/tool permission
+   request. Never enable blanket approvals just to make a prompt finish.
+
+If local tool use is unavailable, Copilot can propose the same edits/commands
+for you to review and run manually. Prompts do not grant Azure permissions,
+install missing tools or bypass policy. Browser sign-in, MFA, human review and
+deployment approvals remain human actions.
+Reference: [VS Code AI/Chat setup and concepts](https://code.visualstudio.com/docs/agents/overview).
+
+## 5. Send your first Copilot prompt
+
+Open `templates > team-workbook.md` in Explorer and use **File > Save As** to
+copy it to your approved evidence location. Keep notes outside the website's
+publish folder and do not stage private notes with source. Tell Copilot only
+the permitted workbook path when you want help recording results.
+
+Replace the bracketed exercise path with the guide you chose:
+
+```text
+I am attending this workshop with no advance setup.
+Read README.md, labs/00-setup.md and [my chosen labs/exercises/...md file].
+Confirm the workspace root, current branch and origin remote without changing them.
+Read only the starter relevant to my exercise and explain what is already supplied.
+Check required tools using version/help commands; report missing access separately
+from missing software. Do not install, edit, commit, push or create cloud resources.
+Tell me exactly which file to open and which numbered step comes next.
+Ask for any missing approved target details; never invent repo URLs or Azure IDs.
+```
+
+Check that Copilot names your chosen exercise and **actual** files. If Chat cannot
+read the folder, reopen the repo or attach the files; do not proceed on guesses.
+Create the exercise branch only when its Step 1 tells you to, not twice.
+
+Throughout the guides, paste one prompt at a time. Review its plan/diff first.
+For a step that permits local changes, a useful follow-up is:
+
+```text
+Proceed with only the reviewed local edits and checks for this step.
+Show actual command results and stop on failure. No installs, GitHub writes,
+cloud resources, permission changes or deployment without separate approval.
+```
+
+## 6. Check shared tools and your exercise dependencies
+
+| Shared dependency or Copilot-route tool | Check in your selected environment |
 |---|---|
 | Organization-approved GitHub identity, repository access and Copilot entitlement | Open the exercise repo and get a Copilot explanation of a harmless sample method in the chosen editor |
 | Approved editor, such as VS Code with the appropriate GitHub Copilot integration | Open the chosen starter and use Chat; agent mode is subject to policy |
 | Git and an approved team workspace | `git --version`; use the assigned local workspace/clone, not the shared source repo |
 | Approved team repo and contribution model | Confirm clone URL, writable branch, PR/reviewer and runner access |
 | Network/local execution approval | GitHub/Copilot, approved sample/package sources and the chosen starter are reachable |
+| GitHub CLI (`gh`) for Copilot-driven PRs/runs | `gh --version` and `gh auth status`; use the manual GitHub alternatives if unavailable |
 
-## Check only your selected path's prerequisites
+Only the selected exercise's additional tools are needed:
 
 | Path | Additional dependencies | Day-of success signal |
 |---|---|---|
-| [1 - Website](exercises/01-public-data-website.md) | PowerShell 7; Python 3 or approved static server; public-data reuse; Azure Static Web Apps scope/plan and GitHub integration/Actions | `pwsh --version`; `python --version` if used; supplied HTML/JSON present; coach confirms assigned Azure target and public-content approval |
-| [2 - Foundry](exercises/02-foundry-agent-cicd.md) | Sample-compatible Python, Foundry Toolkit or azd/Foundry tooling; approved project/model; hosted-agent quota/network; tracing; CI OIDC identity/roles; budget | Selected sample and Python work; coach supplies exact approved project/model and confirms initial deployment + CI readiness |
+| [1 - Website](exercises/01-public-data-website.md) | PowerShell 7; Python 3 or approved static server; **Azure CLI (`az`)** for the Copilot-led create route; public-data reuse; Static Web Apps scope/plan and GitHub integration/Actions | `pwsh --version`; `python --version` if used; `az version`; supplied HTML/JSON present; coach confirms Azure target and public-content approval |
+| [2 - Foundry](exercises/02-foundry-agent-cicd.md) | Sample-compatible Python, **azd + Foundry extensions** and approved Azure CLI for the Copilot route; optional Foundry Toolkit for the manual route; project/model, quota/network, tracing, CI OIDC identity/roles and budget | Selected sample/tooling work; coach supplies exact approved project/model and confirms initial deployment + CI readiness |
 | [3 - Upgrade](exercises/03-dotnet-upgrade.md) | Approved .NET 8 baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade integration; approved package feeds | `dotnet --list-sdks` and `dotnet --list-runtimes`; Upgrade entry responds; baseline checks in the exercise |
 | [4 - Safe change](exercises/04-safe-change-ci.md) | Approved .NET SDK/runtime for supplied or rehearsed supported variant; NuGet; GitHub Actions runner access | SDK/runtime present; six fictional rows and baseline tests pass in the exercise; no Azure access needed |
 
@@ -47,14 +175,15 @@ legacy-runtime use or supply a rehearsed supported-runtime variant. Do not disab
 endpoint protection or runtime policy. If approval is unavailable, pair on an
 approved station or use the walkthrough; record that limitation.
 
-Use the organizer's published clone/download link. No remote URL is assumed here.
-A coach supplies the writable team repo/clone or confirms the assigned workspace.
-Do not use the shared workshop source as your push target. Create the branch
-named in your selected guide, for example for Exercise 4:
-
-```powershell
-git switch -c team/safe-search
-```
+For CLI-based actions, the identity checks are separate: `gh auth status` checks
+GitHub CLI, Azure CLI account checks verify `az`, and Foundry's `azd` has its own
+authentication context. If one is not signed in, **you** complete its approved
+interactive browser login; Copilot should stop and tell you which login is
+missing, never ask for your password, token or MFA code in Chat.
+See [GitHub CLI login](https://cli.github.com/manual/gh_auth_login),
+[Azure CLI sign-in](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli-interactively)
+and [azd authentication](https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/reference#azd-auth).
+A coach handles unavailable tools through approved channels or supplies the lab.
 
 Open the [selected exercise](README.md) and use only its starter/commands.
 Website/Foundry teams do not need to run or install the legacy .NET app.

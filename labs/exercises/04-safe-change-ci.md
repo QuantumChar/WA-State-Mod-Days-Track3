@@ -33,9 +33,19 @@ are required.
 
 ## Step 1 - get a baseline and choose the behavior (25 minutes)
 
-Create `team/safe-search` in your approved team clone. Follow
+Complete [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository)
+if needed: clone the team repo, open the whole folder and start Copilot Chat.
+In **Terminal > New Terminal** at repo root, run:
+
+```powershell
+git rev-parse --show-toplevel
+git switch -c team/safe-search
+```
+
+Expand `starter-apps > EcologyJobs` in Explorer and open its `README.md`. Follow
 [Lab 01](../01-understand.md), including exact starter run commands and the
-Copilot request-map prompt. Record baseline and one user story in the workbook.
+Copilot baseline/request-map prompts. Let Copilot propose and, after review,
+run the local commands. Record baseline and one user story in the workbook.
 
 **Check:** six fictional rows and working applied markers; driver and reviewer
 can explain controller/catalog/database/view responsibilities.
@@ -76,11 +86,15 @@ setup only if all projects have actually moved to a supported target.
 Do not use pull_request_target, elevated tokens or Azure deployment.
 Follow organization-approved action versions/pinning.
 Show the diff and what must be approved before enabling.
+After I approve local file creation, adapt the inactive example into this
+team repo's root .github/workflows/dotnet-quality.yml. Check that the source
+example stays inactive. Do not push, dispatch, merge or change branch policies.
 ```
 
 The example is intentionally **outside** `.github\workflows` and ends in
-`.example`; cloning the workshop does not activate it. To enable it in your
-approved team repo:
+`.example`; cloning the workshop does not activate it. Review Copilot's proposal,
+approve only the local file creation/adaptation and inspect the resulting diff.
+Use these checkpoints as Copilot works:
 
 1. Review runtime approval. The example installs 8.x and 10.x for the legacy
    training/upgrade paths; it is not a supported production configuration.
@@ -94,6 +108,14 @@ approved team repo:
    feature, tests and reviewed workflow.
 6. Observe the actual workflow run. If policy requires approval for a new
    contributor/workflow, have an authorized maintainer approve that exact run.
+
+Ask Copilot to inspect the PR-triggered run for your exact commit and return
+actual job/test conclusions. If a manual run is needed after merge, use
+[save/review Step 7](../github-save-review.md#7-run-and-inspect-an-approved-workflow).
+**Manual alternative:** copy/edit the example as described above, then
+**GitHub > Actions > Workshop .NET quality > the relevant run** to inspect logs.
+For manual dispatch, select **Run workflow** on the approved branch; the workflow
+must first exist on the default branch. Never treat a skipped/no-test run as proof.
 
 **Check:** a relevant non-skipped build/test job ran for the intended commit.
 Branch/ruleset enforcement requires maintainer approval; do not weaken existing

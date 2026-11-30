@@ -9,6 +9,19 @@ work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-
 The same dependencies apply in either environment; supplied software does not
 by itself grant GitHub/Copilot, cloud or CI permissions.
 
+## Teach the Copilot-first pattern
+
+Start with [setup Steps 2-5](../labs/00-setup.md#2-get-the-correct-team-repository):
+show the assigned team repo, clone/open the root, open Chat and attach the chosen
+guide. Precloned lab teams verify their workspace instead of cloning again.
+Have a coach watch one beginner follow these clicks before the event.
+
+Demonstrate **prompt -> review plan/command -> approve scoped action -> observe
+real result**. Copilot drives the supported CLI/connected tools; manual/Learn
+paths remain alternatives for preference or missing tool access, not extra
+required steps. Sign-in/MFA, GitHub review and resource permissions remain human
+boundaries. Never interpret a planning prompt as deployment authorization.
+
 ## What to say and check
 
 | Path | Explain up front | Before lunch | At showcase |
@@ -21,12 +34,15 @@ by itself grant GitHub/Copilot, cloud or CI permissions.
 ## Rehearse what you will actually offer
 
 Website: refresh/review the snapshot; confirm attribution and stale/empty/error
-behavior; rehearse exact repo path, portal integration and publish settings.
+behavior; rehearse the primary Copilot/Azure CLI create route, interactive GitHub
+authorization, generated workflow sync, no-build settings and actual release.
+Check the manual portal fallback too, without creating duplicate resources.
 Do not use a screenshot's earthquake count as a fixed expected result.
 
 Foundry: choose and freeze the official sample/version for the event. Rehearse
 runtime, project/model selection, role/network access, tracing, deploy/invoke
-and OIDC CI. The repo's Foundry inputs are not a prebuilt deployable agent.
+and OIDC CI. Lead with the Copilot/official CLI scaffold route; keep the Toolkit
+wizard as an alternative. The repo's Foundry inputs are not a prebuilt deployable agent.
 Have a coach who can interpret actual sample and pipeline output.
 
 Upgrade: verify the current host entry point and tool installation using the

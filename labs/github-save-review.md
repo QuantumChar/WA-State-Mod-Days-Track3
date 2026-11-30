@@ -4,10 +4,28 @@ Use this after your selected exercise's local checks. The organizer supplies a
 writable **team repo**, its clone URL, approved visibility and base branch.
 Do not push workshop changes to another customer's or the shared source repo.
 Creating a public fork is not a workaround for denied access.
+Not cloned yet? Complete [setup Steps 2-5](00-setup.md#2-get-the-correct-team-repository)
+first. These instructions assume the whole team repo is open in VS Code and
+your selected exercise branch is active.
+
+**Primary route:** ask Copilot to use Git/GitHub CLI or approved connected tools.
+The browser/editor actions under each step are alternatives, not extra work.
+If `gh` is unavailable or unauthenticated, complete the manual alternative or
+ask a coach; a working editor Chat sign-in is not GitHub CLI authentication.
 
 ## 1. Confirm the destination
 
-From your approved clone:
+Ask Copilot:
+
+```text
+Before any GitHub write, inspect this exercise's current branch, origin remote,
+worktree status and diff. Confirm the approved team repo and base branch with me.
+Use read-only Git/gh commands or approved tools. Do not change remotes, create
+another repo, stage, commit, push or deploy. Stop if this is the shared source
+repo, the base branch, an unexpected account or someone else's uncommitted work.
+```
+
+Manual check from your approved clone:
 
 ```powershell
 git remote -v
@@ -34,7 +52,27 @@ entitlement/policy supports it; a human reviewer is required regardless.
 
 ## 3. Stage only the exercise changes
 
-Use VS Code **Source Control** to inspect and stage individual changed files.
+Ask Copilot:
+
+```text
+Propose the exact exercise file list to stage and a commit message based on the
+reviewed diff. Exclude unrelated starters, .env/.azure, tokens, databases, caches
+and account exports. Explain whether a push can trigger any CI or deployment.
+Show the proposed staged diff/check command and push destination/branch.
+Do not stage, commit or push until I approve that exact file list and consequence.
+```
+
+After review, explicitly approve only those operations:
+
+```text
+I approve staging only the file list we just reviewed, committing that change,
+and pushing this exercise branch to the verified team repo.
+Check the staged diff and whitespace first. Preserve unrelated work.
+Stop if a hook, policy error, workflow or deployment requires additional approval;
+do not bypass it. Return the actual pushed commit and branch.
+```
+
+**Manual alternative:** use VS Code **Source Control** to inspect and stage individual changed files.
 Exclude `.env`, `.azure`, tokens, databases, caches, internal decks, account
 exports and unrelated starters. Check your staged diff:
 
@@ -50,7 +88,23 @@ approval first. Do not commit dummy credentials or weaken policy to resolve a pu
 
 ## 4. Open and review the PR
 
-In the team repo, choose **Compare & pull request** (or **Pull requests > New pull
+Ask Copilot to propose a title/body with purpose, checks and limitations, then:
+
+```text
+Using the verified team repo, current pushed branch and approved base branch,
+show the exact PR creation command or tool action. Include only observed checks.
+Explain any CI/preview deployment that PR creation will trigger and get approval
+for those effects first. Do not merge, elevate permissions or dispatch extra runs.
+After I approve creating this PR and its declared workflow effects, create it
+using gh or the approved GitHub tool
+and return the actual PR URL. If a PR already exists, reuse it rather than duplicate it.
+```
+
+Approve creation after reviewing the comparison; this is not merge approval.
+Creating a PR can itself launch preview workflows; review that consequence
+even when you are not merging.
+
+**Manual alternative:** in the team repo, choose **Compare & pull request** (or **Pull requests > New pull
 request**), compare your branch with the approved base, and use the proposed PR
 summary. Add actual commands/outcomes, safe evidence and limitations.
 
@@ -60,6 +114,21 @@ approval text as a real review or passing check.
 
 ## 5. Separate merge from deployment
 
+Ask Copilot to inspect the actual PR/check results and summarize unresolved
+comments. A teammate performs the human review; Copilot cannot approve on their behalf.
+If you are authorized and decide to merge, use:
+
+```text
+Confirm this exact PR, target branch, required checks and actual human review.
+Explain any deployment that merging can trigger. Wait for my explicit merge
+approval; then use our allowed merge method and return the actual merge commit.
+Do not use admin bypass, force-push, disable checks or grant permissions.
+If required approval/checks are missing, stop and identify what is missing.
+```
+
+**Manual alternative:** use the PR's allowed **Merge** control only after the
+same checks/review and deployment approval.
+
 Merge only if authorized and required checks/approvals pass. For the website,
 merging to its deployment branch can publish content. For the Foundry path,
 initial deployment is manually dispatched behind the approved environment.
@@ -67,3 +136,49 @@ For local .NET paths, the quality workflow only builds/tests; it does not deploy
 
 Record the actual PR/commit and relevant run URL. If you cannot push or merge,
 keep an approved local diff and mark the GitHub/release step incomplete.
+
+## 6. Bring a merged or service-generated workflow back into the editor
+
+This matters when Azure adds a workflow to your base branch. Do not keep editing
+an older clone, create a second conflicting workflow, or overwrite remote changes.
+Ask Copilot:
+
+```text
+Inspect my local worktree, branches and remote changes.
+If the worktree is clean and my exercise PR is merged, propose fetching origin,
+switching to the approved base branch, fast-forward pulling it and creating a
+new exercise branch for the workflow review. Show the commands before running.
+If there is uncommitted work or divergence, stop; do not reset, rebase or stash it
+without a separate reviewed plan. Confirm the new workflow file exists locally.
+```
+
+**Manual alternative**, only with a clean worktree, merged PR and `main` as the
+approved base. Run one line at a time; stop on an error. Use an unused branch name:
+
+```powershell
+git fetch origin
+git switch main
+git pull --ff-only origin main
+git switch -c team/workflow-review
+```
+
+## 7. Run and inspect an approved workflow
+
+Only for a workflow with a permitted manual trigger on the approved branch:
+
+```text
+Read this workflow's real filename, inputs, triggers, permissions and target.
+Confirm it is merged to the default branch and explain what dispatch will do.
+Show the exact gh workflow run command for the approved branch and wait for
+my approval. After approval, dispatch once, identify that run by commit/event,
+and monitor its jobs with gh run view/watch or the approved tools.
+Return the actual run URL, commit and job conclusions; fail/stop on errors.
+Do not rerun an ambiguous deployment automatically or bypass environment approval.
+```
+
+**Manual alternative:** open the team repo in GitHub, choose **Actions > the
+named workflow > Run workflow**, select the approved branch/inputs, and confirm.
+Open that run to inspect individual jobs/logs. If **Run workflow** is absent,
+check that `workflow_dispatch` is present on the default branch and ask a coach
+about permissions; do not repeatedly push random edits.
+Sanitize any failure log before asking Copilot to troubleshoot it.

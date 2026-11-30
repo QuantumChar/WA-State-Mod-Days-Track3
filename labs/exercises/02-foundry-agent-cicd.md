@@ -26,7 +26,8 @@ Have the organizer confirm:
 | Required item | Confirm in your selected environment with a coach |
 |---|---|
 | GitHub Copilot + writable team repo/Actions | Editor interaction and PR creation work |
-| VS Code and approved Foundry tooling | Current Foundry Toolkit or azd/Foundry extension installed through approved channels |
+| VS Code and approved Foundry tooling | Azure Developer CLI (`azd`) + Foundry extensions and Azure CLI for the Copilot route; Foundry Toolkit is the optional manual UI route |
+| Copilot terminal/GitHub tools | Local file/terminal tools; `gh` for PRs/variables/runs or the manual GitHub alternatives |
 | Python for chosen sample | Runtime matches the current sample; current code-first guide specifies Python 3.13+ |
 | Foundry project and model deployment | Exact approved project, endpoint and model deployment confirmed; no guessed region/model |
 | Hosted-agent access and network | Roles, preview approval where applicable, quota/capacity and target-cloud support validated |
@@ -50,8 +51,19 @@ access to fix a workshop error.
 
 ## Step 1 - plan the agent with Copilot (25 minutes)
 
-Open [agent instructions](../../starter-apps/foundry-agent/agent-instructions.md)
+First complete [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository)
+if needed: clone the assigned team repo, open its root in VS Code, and open
+Copilot Chat. In a new terminal at the repo root, run:
+
+```powershell
+git rev-parse --show-toplevel
+git switch -c team/foundry-agent
+```
+
+In Explorer, expand `starter-apps > foundry-agent`. Open [agent instructions](../../starter-apps/foundry-agent/agent-instructions.md)
 and [five evaluation cases](../../starter-apps/foundry-agent/evaluation-cases.json).
+Attach these files and this guide in Chat. Keep the **whole team repo** open,
+not only this input folder: the generated agent goes under `work\foundry-agent`.
 
 ```text
 Plan a Python Responses-protocol Foundry hosted agent using the current official
@@ -70,9 +82,53 @@ the hosted application, the model deployment, and GitHub Actions.
 
 ## Step 2 - scaffold a real sample, not an imaginary agent API (20 minutes)
 
-Use one route, not both. The organizer should rehearse a specific sample/version.
+### Recommended: scaffold with Copilot and the official CLI recipe
 
-**Recommended VS Code route**, documented in
+Ask the coach for the exact approved project (including its resolved ARM ID),
+model deployment and team-unique agent name. Check `azd version` and `az version`
+in the terminal. If authentication is missing, complete the approved interactive
+Azure/azd sign-in yourself; do not put credentials in Chat.
+The [day-of setup guide](../00-setup.md) links the sign-in references.
+
+Paste this into Copilot Chat:
+
+```text
+Use the current official Azure Developer CLI path from:
+https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent?pivots=azd
+If the approved Microsoft Foundry skill is installed, use it for this step;
+do not assume it is installed or install it without asking.
+Create a basic Python Agent Framework Responses hosted-agent sample, code deploy,
+not an echo app, voice agent or managed Copilot harness.
+Use our confirmed existing project, model deployment and unique team agent name.
+Inspect installed azd help and the current basic sample/template recipe.
+Propose initialization inside an empty work/foundry-agent folder in this team repo,
+using the documented current-directory/source setting so azure.yaml has a known home.
+Check for an existing scaffold before creating anything; never overwrite it.
+Preserve sample licensing. No nested Git repo, credentials or .azure state in Git.
+Explain which init choices reuse our project/model and whether provisioning
+will still be needed later. Do not initialize, install, provision or deploy yet.
+Show the exact next command and ask for missing approved values.
+```
+
+1. Review the actual command, source URL/revision, folder, protocol and target.
+   The recipe must reuse the approved **existing** project/model, not choose
+   "new project" or silently keep a sample's different model deployment.
+2. Approve only creating the local folder/scaffold and running that reviewed
+   initialization. Let Copilot execute it; complete interactive choices yourself
+   if required. Initialization is not permission to provision cloud resources.
+3. In Explorer, expand `work > foundry-agent` and open its actual `azure.yaml`,
+   dependency manifest and entry point. Record the path containing `azure.yaml`.
+4. Ask Copilot to identify the exact agent service/code folder and declared model.
+   Do not assume a file name or create a handwritten replacement adapter.
+
+Manual CLI reference: choose the **Azure Developer CLI** tab of the same
+quickstart and follow its initialization step yourself with the same scope.
+If Copilot cannot read the current reference/help, ask the coach for the rehearsed
+sample/command; do not accept guessed flags or a made-up manifest.
+
+### Manual alternative: Foundry Toolkit wizard
+
+Prefer the UI? Use this route **instead of** the CLI scaffold, documented in
 [Start from a sample](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-deploy-own-code#start-from-a-sample-in-visual-studio-code):
 
 1. Open **Foundry Toolkit** in the VS Code Activity Bar.
@@ -83,12 +139,6 @@ Use one route, not both. The organizer should rehearse a specific sample/version
 5. Use a unique team agent name and the **organizer-approved project**. Review
    whether the operation creates any resources before confirming.
 6. Create the sample in your approved team working folder and open it.
-
-**CLI alternative:** use the **Azure Developer CLI** tab of
-[Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent?pivots=azd).
-Copy its current initialization command for the basic Python Responses sample,
-using your approved project/model selection. Do not mix older manifest syntax,
-an SDK-only recipe and a different protocol.
 
 Keep subsequent deployment actions in the folder containing generated `azure.yaml`.
 If sample creation opened a separate workspace, add its reviewed source to your
@@ -108,8 +158,10 @@ Explain its model invocation and Responses hosting boundary.
 Apply the modernization-planning instructions from the workshop brief without
 replacing the hosting adapter or changing runtime/protocol/model selection.
 Keep a real model call; do not substitute a canned response.
-Add focused offline tests for any pure helper/configuration logic you introduce,
-using the sample's existing test runner if present. No network in unit tests.
+Add a focused offline test of the changed instruction-loading/model-call boundary
+using a mock, plus tests for any nontrivial helper behavior introduced.
+Use the existing test runner if present; if missing, propose minimal test
+dependencies for separate approval. No network/model calls in unit tests.
 Review .agentignore/.gitignore so local credentials, caches and .env stay out
 of Git and deployment ZIPs. Show the diff before any cloud action.
 ```
@@ -121,6 +173,25 @@ guide's `PYTHONNOUSERSITE` configuration requirement.
 
 Follow the sample's dependency/local-run steps in the
 [hosted-agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent?pivots=azd).
+Use Copilot to drive them:
+
+```text
+Inspect this scaffold and propose the exact dependency/local-run commands from
+the current quickstart and installed help. Use the actual azure.yaml directory,
+the sample's isolated environment and declared dependencies; no global installs.
+Verify PYTHONNOUSERSITE, approved existing model/project, tracing and readiness.
+If provisioning is still required, stop and show the organizer its exact effects
+before any cloud write. Existing-project selection is not blanket approval.
+After I approve only the local setup/run and its metered model usage, execute
+those steps and return the actual local Inspector/invocation method.
+Help me send each of the five supplied inputs and record observed responses,
+pass criteria and failures. Do not turn a non-empty response into a safety pass.
+```
+
+Keep the long-running local agent terminal open. Use a second terminal at the
+same generated project root for documented local invocations if needed.
+Copy each harmless input from the evaluation JSON into Inspector/the approved
+invocation; score its stated criteria, not your hoped-for answer.
 Local execution can still call a metered cloud model; "local" does not mean offline.
 Only provision resources when the reviewed configuration and organizer approve it.
 Selecting an existing project does not authorize creating an unreviewed new model.
@@ -146,14 +217,29 @@ Separate local unit-test evidence from model evaluations and cloud deployment.
 Do not claim a deployed agent exists merely because the source is committed.
 ```
 
-Have a human approve the PR. Keep deployment behind a distinct approval.
+Have a human review the PR, then merge the reviewed source through the shared
+guide only when authorized. Keep deployment behind a distinct approval.
 
 ## Step 5 - make the first approved Foundry deployment (25 minutes)
 
-Use the current **deploy** and **invoke** steps in the same
-[official quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent?pivots=azd).
-Ask Copilot to explain the generated configuration and propose the exact next
-command from that guide; review it before execution.
+Use Copilot with the current **deploy** and **invoke** steps in the same
+[official quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent?pivots=azd):
+
+```text
+Prepare the first deployment of only this reviewed hosted-agent code.
+Read its actual azure.yaml, service, source root and selected azd environment.
+Verify the approved existing project/model and current CLI deploy/invoke help.
+Show exact commands, target, packaging exclusions, cost effects and validation.
+Do not run a broad up/provision step or create/reconfigure shared resources.
+If a prerequisite is missing, stop for the organizer rather than inventing it.
+After I explicitly approve this deployment and model calls, deploy once, wait
+for actual status and invoke the remote agent with the five approved cases.
+Return actual agent name/version/links and observed results, not guessed URLs
+or a local response presented as remote. Stop on failure or ambiguous completion.
+```
+
+Review the proposal, then explicitly approve the named agent/target before
+execution. These are the checks to follow while Copilot works:
 
 1. Verify selected project/model, agent name, source/deploy mode and resource impact.
 2. If infrastructure/model creation is required, the authorized organizer reviews
@@ -172,16 +258,35 @@ that operation rather than changing tenant/network policy.
 The [official hosted-agent CI/CD quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent)
 targets **existing infrastructure**. The first deployment in Step 5 must work.
 Do not make every CI run provision a project, identity or model.
+After the source PR is merged, use
+[save/review Step 6](../github-save-review.md#6-bring-a-merged-or-service-generated-workflow-back-into-the-editor)
+to sync the approved base into a clean worktree and create an unused workflow
+branch such as `team/foundry-workflow`. Do not keep adding to the merged source PR.
 
 1. In your team repo, confirm the approved GitHub environment, for example
    `hackathon-foundry`, with a human deployment approval rule where supported.
 2. Have the authorized identity owner confirm the OIDC subject matches this exact
    repo/environment or approved branch, and roles match the current code-deploy guide.
    Do not store a long-lived Azure password/client secret as a shortcut.
-3. In **Settings > Secrets and variables > Actions**, configure the guide's
-   non-secret variables: client ID, tenant ID, subscription ID, location, project
-   endpoint, project ARM ID and model deployment name. Keep actual values within
-   the approved team repo/settings, not the public workshop repo.
+3. Ask Copilot to propose configuring only the guide's non-secret repository
+   variables with `gh`/approved GitHub tools:
+
+```text
+Using the current CI/CD guide and our actual sample, map the allowlisted
+non-secret configuration to AZURE_CLIENT_ID, AZURE_TENANT_ID,
+AZURE_SUBSCRIPTION_ID, AZURE_LOCATION, FOUNDRY_PROJECT_ENDPOINT,
+AZURE_AI_PROJECT_ID and FOUNDRY_MODEL_NAME as required by the real workflow.
+Use verified outputs/organizer values only. Do not dump .azure/.env or all env values.
+Show variable names, scope and exact gh variable set actions for this team repo.
+Wait for approval before writing settings. Do not create an OIDC identity,
+federation or role grants; the authorized organizer already prepared those.
+After approval, set only the reviewed non-secret variables and confirm names.
+```
+
+   **Manual alternative:** **GitHub > team repo > Settings > Secrets and
+   variables > Actions > Variables > New repository variable**, add each verified
+   name/value, and save. Keep actual values in the approved team settings,
+   not the public workshop repo. Never put a credential in an Actions variable.
 4. Ask Copilot to generate `.github\workflows\foundry-agent.yml`:
 
 ```text
@@ -208,13 +313,19 @@ Show placeholders and required configuration; do not enable or dispatch yet.
    approved deployment job gets OIDC permissions and environment access.
 7. Human-review and merge the workflow PR. Do not turn on automatic deployment
    until the manual path has succeeded and the organizer agrees.
+   Keep the workflow under the **team repo's** `.github\workflows`, not under
+   `work\foundry-agent\.github\workflows`; GitHub does not discover nested workflows.
 
 ## Step 7 - make and verify a release through CI/CD (20 minutes)
 
-1. Use Copilot to make a small instruction improvement. Add a corresponding
-   evaluation expectation; review/merge through a PR.
-2. Open **Actions > your Foundry workflow > Run workflow** on the approved branch.
-   Approve its deployment environment only after checking the commit and target.
+1. After the workflow PR is merged, sync the approved base with save/review Step 6
+   and create an unused branch such as `team/agent-update`. Use Copilot to make a
+   small instruction improvement and corresponding evaluation expectation;
+   review/merge through a new PR.
+2. Ask Copilot to propose then dispatch/monitor the exact approved workflow using
+   [save/review Step 7](../github-save-review.md#7-run-and-inspect-an-approved-workflow).
+   Approve the dispatch separately, then any human environment gate after checking
+   the commit/target. **Manual alternative:** **Actions > workflow > Run workflow**.
 3. Observe test, authentication, deployment, status and invocation steps separately.
    No skipped required job, swallowed failure or empty output counts as success.
 4. Open the **actual returned Foundry agent/version** and repeat the five cases.
@@ -239,3 +350,6 @@ team's disposable agent versions/resources when approved, disables the deploymen
 workflow and removes temporary federation/role grants as appropriate. Never run
 blanket environment/resource-group teardown on a shared Foundry project.
 Review the official quickstart's cleanup warning before using its teardown action.
+Ask Copilot for a scoped cleanup proposal and resource/identity inventory;
+the owner separately approves each deletion/revocation. Do not execute a
+blanket teardown merely because it appears at the end of a Learn article.

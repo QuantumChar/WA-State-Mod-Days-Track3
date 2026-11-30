@@ -8,7 +8,22 @@ laptop or assigned lab; approved .NET runtime and package-feed access.
 **Exit:** a verified request map, baseline evidence, and one bounded challenge.
 
 Use the [included starter's run instructions](../starter-apps/EcologyJobs/README.md#run-from-the-repository-root-in-powershell)
-to restore/test and launch the app in your chosen environment. No private source
+with Copilot. Paste:
+
+```text
+Read starter-apps/EcologyJobs/README.md and both project files.
+Propose its baseline restore/build/test and loopback-only run commands for this
+repo. After I review and approve local execution, run them one at a time,
+report actual failures/warnings and launch the app from its web-project folder
+with the documented Development setting. Return the actual local URL.
+Do not edit source, install tooling, upgrade packages or deploy.
+Tell me how to stop only this app before rebuilding or testing changed code.
+```
+
+Review the command plan, approve only these local actions, then open the returned
+URL yourself. Manual alternative: run the linked starter commands in PowerShell.
+Keep the app terminal separate from your Git/test terminal; return the latter to
+the repo root when a command says "from repo root." No private source
 or data is needed. Confirm six fictional jobs load before continuing.
 
 1. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.

@@ -17,6 +17,22 @@ Read [GEI's current ADO migration scope](https://docs.github.com/en/migrations/u
 The documented GEI source is ADO Cloud, not ADO Server directly. Resolve Server
 or other source constraints with the platform owner; do not improvise a real migration.
 
+Use Copilot as the operator's planning/review assistant:
+
+```text
+Read this optional extension and current official GEI ADO scope.
+Using only our approved disposable source/destination and sanitized inventory,
+draft a scoped rehearsal runbook with current supported commands, validation,
+unsupported items and rollback gates. Ask for missing approved values.
+No live credentials in prompts/commands you print. Do not execute migration,
+create a destination, change policies or enable pipelines until the authorized
+operator separately approves the exact action. Mark a runbook-only result as plan only.
+```
+
+The operator can ask Copilot to execute approved steps through allowed tools;
+the same official walkthrough remains the manual alternative. Lack of importer
+access is a blocker, not permission to substitute a clone/push and call it a migration.
+
 ## Rehearsal steps
 
 1. Inventory source repository/history, PR metadata, policies, LFS, Boards links,

@@ -33,6 +33,10 @@ organizer responsibility; choices and access confirmation happen at the event.
 - Provision the lab's editors, Copilot integration, Git, path runtimes/tooling,
   team repo workflow and assigned cloud targets for all offered exercises.
   Check identity/entitlement/network access, not only installed software.
+- Verify local Copilot file/terminal tools, GitHub CLI for PRs/variables/runs,
+  Azure CLI for website creation and azd/Foundry extensions for the agent route.
+  Complete native sign-in under the approved identity model; editor Chat sign-in
+  alone is not proof CLI identities work.
 - Rehearse the same day-of check on a typical restricted work laptop and the
   supplied lab; have lab/approved pairing capacity for missing laptop dependencies.
 - For .NET remote labs, test the app and browser inside the assigned desktop.
@@ -62,6 +66,34 @@ Resolve blockers before promising a hands-on experience.
 | Facilitation | Presenter rehearsal complete; coaches, timing and fallback confirmed |
 | Adoption | Migration/governance/cost escalation owners and follow-up format agreed |
 | Event | Date, actual start/end, room/channel and showcase format confirmed |
+
+## Prepare populated team repositories
+
+Do this as the organizer, not attendee homework. A blank repo URL is not enough:
+each team needs the workshop files, an approved base branch, writable access and
+the permitted Actions/integration model. Preclone the correct repo in lab sessions
+where practical; publish the HTTPS URL for work-laptop participants.
+
+Copilot can help prepare copies with approved GitHub CLI/tools:
+
+```text
+Plan one populated private repository per approved workshop team.
+Confirm the exact workshop source, destination owner/names, visibility and
+authorized identities; never guess them or change the shared source repo.
+Propose cloning the reviewed source into a new unused staging folder,
+retaining its source remote as read-only, and creating/pushing each separately
+approved private destination with gh repo create --source and a distinct origin.
+Preserve licenses/history; do not copy credentials, local caches or cloud state.
+If source workflows could deploy on the initial push, stop for a reviewed safe
+copy plan before pushing. Show commands and wait for approval for each repo.
+Then verify actual content/default branch, access, Actions policy and clone URL.
+Return the team URLs; do not make repos public or create cloud resources.
+```
+
+Authorize sharing/invitations separately using the organization's normal process.
+Test a returned URL using attendee-equivalent access. Confirm the precloned lab's
+`origin` is that team repo, not the shared source. The customer's
+[day-of guide](../labs/00-setup.md) then covers every cloning/editor/Chat step.
 
 ## Day of and afterward
 

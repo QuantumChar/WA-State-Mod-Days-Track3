@@ -12,8 +12,8 @@ for one another.
 
 | Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
 |---|---|---|---|
-| [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Approved Azure Static Web Apps/GitHub integration, PowerShell 7 and local static server |
-| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners using an organizer-ready target | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved Foundry project/model, Python/sample tooling, metered usage and organizer-preconfigured OIDC identity |
+| [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Azure CLI for the Copilot route; approved Static Web Apps/GitHub integration, PowerShell 7 and local static server |
+| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners using an organizer-ready target | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved project/model; Python, Azure CLI, azd/Foundry tooling; metered usage and organizer-preconfigured OIDC identity |
 | [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
 | [4. Safe app change -> GitHub CI](exercises/04-safe-change-ci.md) | C# teams learning tests, review and quality automation | Search/filter slice with regression tests, reviewed PR and CI run | Approved legacy/supported sample runtime, GitHub Actions runner access |
 
@@ -25,7 +25,7 @@ A local-only/walkthrough fallback is useful learning but not a completed cloud d
 ## Your first five actions
 
 1. Choose your path and open the [day-of setup check](00-setup.md) during the opening session.
-2. Use your work laptop or assigned lab; confirm shared access, path dependencies and approved team repo/clone with a coach.
+2. Follow setup's numbered repo/clone/editor/Chat steps on your laptop or lab; skip cloning only for an already-open team workspace.
 3. Open your chosen numbered guide above; follow **its** steps, not all the guides.
 4. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.
 5. Ask a coach to confirm your outcome and readiness before coding or cloud creation.
@@ -43,6 +43,11 @@ Follow **plan -> inspect/review -> code -> test -> human review -> save/release 
 Each guide provides prompts and expected evidence. Select relevant files as context;
 do not paste an entire agency codebase or secrets. Review every proposed command.
 Copilot review is assistance, not a replacement for a human reviewer.
+Use Copilot's local terminal/approved connected tools for the reviewed steps,
+including Azure creation/deploy and GitHub PRs/workflows. Each guide retains
+manual alternatives and official references; pick one route, not duplicate
+resource creation. If tools or sign-in are missing, Copilot should report that,
+not pretend it ran a command.
 
 Suggested roles: driver, reviewer, mission owner and storyteller; roles can
 overlap. Rotate the driver after lunch. Ask for help after ten minutes blocked.

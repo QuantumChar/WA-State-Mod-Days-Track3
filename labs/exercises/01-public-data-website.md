@@ -17,6 +17,9 @@ Cloud creation and publication require the organizer's approval before execution
   and obtain your team's writable repo. No advance preparation is required.
 - Use VS Code + GitHub Copilot, Git, PowerShell 7, and Python 3 or an approved
   local static server. You do not need .NET for this path.
+- The primary cloud route uses **Azure CLI (`az`)** from Copilot's terminal tools.
+  GitHub CLI (`gh`) supports PR/run inspection; manual alternatives remain below.
+  Azure tooling/extensions do not come automatically with Copilot Chat.
 - Have an approved Azure subscription/resource scope, Static Web Apps availability,
   permitted plan, GitHub integration/Actions permissions, and a cleanup owner.
 - Approve public access to the **site content** even if source code is private.
@@ -36,13 +39,17 @@ and use the presenter's approved deployment walkthrough. Do not claim a hosted U
 
 ## Step 1 - open the starter and establish scope
 
-From your approved clone's root:
+Not cloned/opened yet? Follow [setup Steps 2-5](../00-setup.md#2-get-the-correct-team-repository):
+copy the team repo's HTTPS URL, clone it, open the whole repo and open Copilot Chat.
+In **Terminal > New Terminal**, confirm you are at the repo root, then run:
 
 ```powershell
+git rev-parse --show-toplevel
 git switch -c team/public-data-site
 ```
 
-Open `starter-apps\public-data-site`. It contains a minimal HTML page, a reviewed
+In VS Code Explorer, expand `starter-apps > public-data-site` and open `index.html`
+and `data > earthquakes.json`. This folder contains a minimal HTML page, a reviewed
 snapshot helper, a prepared real public-data snapshot, and a separately labeled
 synthetic fixture. The explorer implementation is intentionally your work.
 
@@ -67,7 +74,23 @@ avoids API/CORS/network changes during the demo.
 ## Step 2 - inspect and refresh the public data
 
 Open `Get-PublicSnapshot.ps1` and ask Copilot to explain its network destination,
-field selection, validation and output path. Review before running:
+field selection, validation and output path:
+
+```text
+Read starter-apps/public-data-site/Get-PublicSnapshot.ps1 and explain its source,
+output, failure handling and data schema. Propose its exact PowerShell invocation
+from this repo root. Do not edit the helper or fetch data until I review it.
+```
+
+After review, ask Copilot to run that one helper and validate its actual output:
+
+```text
+Run only the reviewed snapshot refresh. Check the returned exit status,
+dataKind, sourceUrl, retrievedAt and recordCount against the events array.
+Do not silently replace a failed refresh with synthetic records.
+```
+
+**Manual command alternative** from repo root:
 
 ```powershell
 pwsh -File .\starter-apps\public-data-site\Get-PublicSnapshot.ps1
@@ -102,7 +125,17 @@ source reports, tokens and build caches: its contents are what you will publish.
 
 ## Step 4 - run locally
 
-From repo root:
+Ask Copilot:
+
+```text
+Check the approved static-server tool and port 5500. Propose starting only
+starter-apps/public-data-site on 127.0.0.1, never the whole repo or a public bind.
+After I approve, start it, verify HTTP serves index.html and the JSON, and return
+the actual local URL. Tell me how to stop that specific server when finished.
+Do not call a running placeholder page a completed explorer.
+```
+
+**Manual alternative** in a new terminal at repo root:
 
 ```powershell
 python -m http.server 5500 --bind 127.0.0.1 --directory .\starter-apps\public-data-site
@@ -113,6 +146,8 @@ the browser's fetch rules differ. Stop with Ctrl+C when finished.
 
 **Check:** page loads the snapshot, source/time are visible, count matches JSON,
 filters work, browser console has no unexpected errors, and no secret is requested.
+Use **F12 > Console/Network** in the browser to inspect load errors. Keep the
+server terminal open; use a different terminal for Git/test commands.
 
 ## Step 5 - test behavior and review generated code
 
@@ -128,6 +163,14 @@ approval before new tooling. Keep all test-only data out of the default display.
 ```
 
 Use the deterministic fixture for these checks, then restore the public snapshot:
+
+```text
+Show one reversible local change that loads earthquakes.synthetic.json instead
+of the public snapshot for our acceptance checks. Do not overwrite either data
+file. After I review it, apply it, help me run the checks below, then restore
+only that temporary data-source change and prove the public snapshot is active.
+Do not commit the temporary switch or claim manual browser checks you did not observe.
+```
 
 | Input on synthetic fixture | Expected |
 |---|---|
@@ -155,8 +198,71 @@ The shared workshop source repository is not your deployment target.
 
 ## Step 7 - create the Azure Static Web App
 
-Use the [official portal quickstart](https://learn.microsoft.com/en-us/azure/static-web-apps/get-started-portal?tabs=vanilla-javascript)
-with these workshop-specific choices:
+### Recommended: ask Copilot to create it with Azure CLI
+
+You stay in the editor; Copilot uses approved terminal/Azure tools, **not magic
+permissions**. Open a new terminal at the repo root. Check `az version` and
+`gh auth status` if using GitHub CLI. If Azure sign-in is missing, complete the
+[interactive sign-in](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli-interactively)
+yourself using the approved account. Never send a password, token or MFA code to Chat.
+
+Have the coach supply/confirm these non-secret target details in your approved
+session, not as hard-coded values in the shared workshop:
+
+| Detail | Value to confirm |
+|---|---|
+| Azure subscription and existing resource group | Exact assigned training scope; do not create an unapproved group |
+| Static Web App name, region and plan | Team-unique approved name/location/SKU; do not accept a guessed region/default cost |
+| GitHub destination | Actual team repo HTTPS URL and merged deployment branch, usually `main` |
+| Content folder | `starter-apps/public-data-site`; no API or build-output folder |
+| Approval | Public site content, GitHub integration, workflow creation and possible immediate publication |
+
+Paste this **planning** prompt:
+
+```text
+Help me create and publish this plain static site to Azure Static Web Apps.
+Read this exercise and the real files under starter-apps/public-data-site.
+Use the current Azure CLI staticwebapp create reference:
+https://learn.microsoft.com/en-us/cli/azure/staticwebapp?view=azure-cli-latest
+Inspect installed az help, the signed-in account and this repo's origin/base branch.
+Use only the coach-confirmed subscription, existing resource group, app name,
+region, plan and team repo. Ask for missing values; never guess them.
+Check whether the assigned app already exists before proposing creation.
+If it belongs to another team or has unexpected repo integration, stop.
+For a new app, propose az staticwebapp create with this team's GitHub source
+and deployment branch, app-location starter-apps/public-data-site,
+empty API/output locations, and interactive --login-with-github.
+Verify installed CLI flags/quoting. Do not request or embed a personal access token.
+Explain the Azure CLI GitHub App authorization scope, resource/cost impact,
+public exposure, and that creation can commit a workflow and start deployment.
+Show the exact command and verification plan. Do not create, connect or deploy yet.
+```
+
+Review the command with a coach. The signed-in identity/subscription, team repo,
+region, folder and cost/exposure must match. A generated command is not evidence
+the app exists. After approving the **specific** proposed operation, send:
+
+```text
+I approve only the Static Web App creation and GitHub integration we just reviewed,
+within the confirmed training scope. Run that command once.
+Pause for me to complete any browser GitHub authorization myself.
+Do not broaden organization access, create other resources or reveal tokens.
+Verify the actual resource, linked repo/branch, returned hostname and workflow/run.
+If the operation fails or times out, inspect actual state before any retry;
+do not create a duplicate app or claim deployment succeeded.
+```
+
+The CLI can generate a deployment workflow and secret in the team repo, just
+like the portal integration. Verify the actual result; do not print secret values.
+If the lab already supplied the correctly linked app, inspect and reuse it with
+coach approval instead of creating another. Continue to Step 8 in either case.
+
+### Manual alternative: portal walkthrough
+
+Prefer clicking through? Use the
+[official portal quickstart](https://learn.microsoft.com/en-us/azure/static-web-apps/get-started-portal?tabs=vanilla-javascript)
+with the choices below **instead of** the CLI creation route. Do not create a
+second app if the Copilot route already succeeded.
 
 1. In Azure portal, choose **Create a resource > Static Web Apps > Create**.
 2. Select the approved subscription and dedicated training resource group/name.
@@ -174,20 +280,24 @@ Creation can commit a generated GitHub Actions workflow and start deployment.
 This is the explicit point where you authorize that workflow and public exposure.
 If policy blocks the integration, stop and ask the organizer; do not grant broad access.
 
-## Step 8 - inspect the generated workflow with Copilot
+## Step 8 - review and finish the generated workflow with Copilot
 
-Open the generated `.github\workflows\azure-static-web-apps-*.yml` in GitHub or
-bring it into the editor through your normal Git sync process.
+Use [save/review Step 6](../github-save-review.md#6-bring-a-merged-or-service-generated-workflow-back-into-the-editor)
+to bring the generated `.github\workflows\azure-static-web-apps-*.yml` into your
+editor on a new branch. Expand `.github > workflows` and open that file.
 Do not overwrite a remote workflow with an older local copy.
 
 ```text
-Explain this Azure-generated Static Web Apps workflow. Do not expose secrets.
+Explain this actual generated Static Web Apps workflow. Do not expose secrets.
 Verify app_location points only to starter-apps/public-data-site, api_location
 and output_location are empty, and no app build is required.
 Propose skip_app_build: true for this plain static folder if not already set.
 Preserve Azure-generated credential references; never paste their values.
 Explain triggers and public preview environments. Identify permissions or
-paths that could publish unrelated files. Do not execute or merge changes.
+paths that could publish unrelated files. Check approved action versions/pinning.
+Propose any needed edit on this review branch, including workflow_dispatch if
+we need a manual trigger. No pull_request_target or privileged untrusted PR code.
+Show the diff; do not commit, push, merge or dispatch until I approve that action.
 ```
 
 For an explicit no-build configuration, review these action inputs:
@@ -202,17 +312,27 @@ skip_app_build: true
 Keep the generated deployment secret in GitHub's secret store. It is not a
 browser API key. Do not add it to HTML/JavaScript or ask Copilot to reveal it.
 See [build configuration](https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration).
+If a no-build edit is needed, approve the local edit, inspect the diff, then use
+[GitHub save/review](../github-save-review.md) to review/merge that workflow PR.
+An initial run may need this correction; fix and rerun before claiming success.
 
 ## Step 9 - prove deployment and a second release
 
-1. In GitHub **Actions**, open the generated run and confirm the deployment job
-   succeeded; resource creation alone is not website deployment.
-2. In the Azure resource **Overview**, open the actual returned website URL.
-   Do not guess its hostname.
+1. Ask Copilot to inspect the generated run with GitHub CLI/approved tools and
+   return its commit, URL and individual job conclusions. Use
+   [workflow run guidance](../github-save-review.md#7-run-and-inspect-an-approved-workflow)
+   if a manual dispatch is needed. Resource creation alone is not deployment.
+2. Ask Copilot to read this exact app's returned hostname using Azure CLI/approved
+   tools and return its actual HTTPS URL. Open it yourself; do not guess a hostname.
 3. Repeat source/timestamp, filter, empty-state and keyboard checks at that HTTPS URL.
-4. Make a small visible heading improvement with Copilot, review it through a
-   second PR, merge, and confirm the new run/URL show the updated heading.
+4. Sync the merged base using save/review Step 6 and use a new branch, for example
+   `team/site-update`. Ask Copilot for a small visible heading improvement, review
+   it through a new PR, merge, and inspect the new run/URL for the updated heading.
 5. Record site URL, commit, run link, data retrieval time and actual observations.
+
+**Manual verification alternative:** open **GitHub > Actions > the specific
+run** to inspect jobs, then **Azure > your Static Web App > Overview** for its
+actual URL. Use the same browser checks and second release, not an extra deployment.
 
 **Done:** a reviewed public-data site and repeatable GitHub-to-Azure update,
 not merely generated HTML or an Azure resource with a placeholder page.
@@ -223,7 +343,7 @@ not merely generated HTML or an Azure resource with a placeholder page.
 |---|---|
 | Local fetch fails | Use the HTTP server and correct relative data path; inspect the actual browser/network error |
 | Azure site shows placeholder/404 | Check deployment run and `app_location`; `index.html` must be at that location |
-| Repo not offered in portal | Organizer checks approved integration/organization access; do not loosen policies |
+| CLI GitHub authorization blocked / repo not offered in portal | Organizer checks approved integration/organization access; do not loosen policies or paste a PAT |
 | Workflow fails | Review the failing step with Copilot using sanitized logs; never paste deployment secrets |
 | Live refresh unavailable | Use prepared public snapshot and disclose age; never silently relabel synthetic data |
 
@@ -231,3 +351,6 @@ After evidence is retained under the event policy, the authorized owner deletes
 only the specific training Static Web App if no longer needed, disables its
 deployment workflow and removes the now-unneeded deployment secret/integration
 access. Do not delete a shared resource group or unrelated resources.
+Ask Copilot to inventory only this team's app/workflow and propose exact cleanup
+actions, costs and consequences first. Deletion or credential revocation needs
+separate owner approval; generating a cleanup plan does not authorize running it.

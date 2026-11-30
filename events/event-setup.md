@@ -15,12 +15,14 @@ paths use public/sample content or fictional fixtures, not attendees' private da
 | Offered exercises | Which of 1-4 are enabled; ready lab capacity for day-of choice and laptop fallback |
 | Work laptop route | Approved editors/Copilot, Git, package sources, network and path-specific runtimes; no unapproved installation workaround |
 | Lab route | Session/link instructions, assigned identities, installed tools, network and browser/runtime compatibility |
-| GitHub/Copilot access | Approved identity/entitlement, writable team repo/branch, PR model and runner permissions |
+| GitHub/Copilot access | Approved identity/entitlement; populated writable team repo/branch and clone URL (not an empty repo); PR model and runners |
+| Copilot-led tooling | Local file/terminal tools, gh for GitHub steps, az for website creation, azd/Foundry extensions for agents; CLI sign-in verified separately |
 | Supplied content | Reviewed public snapshot/attribution, fictional fixtures, official agent sample/version and evaluation inputs |
 | Website publication | Assigned subscription/resource scope, plan, repo integration, public-content approval and cleanup owner |
 | Foundry/CI | Exact project/model, quota/network, tracing, approved roles, preconfigured OIDC identity/environment and cost owner |
 | .NET training | Approval for legacy .NET 8 or rehearsed supported variant; SDKs/runtimes and package feeds |
 | Day-of flow | Opening 35 minutes for choice, access confirmation and short demo; access coaches handle blockers |
+| Beginner route | Rehearsed team-repo/clone/editor/Chat clicks; precloned lab skips duplicate clone; no unexplained folder/remote handoff |
 | Fallbacks | Ready lab/approved pairing or another enabled path after ten minutes blocked; partial results labeled honestly |
 | Showcase and follow-up | Demo capacity, permitted evidence, retention/cleanup, pilot owners and review dates |
 
