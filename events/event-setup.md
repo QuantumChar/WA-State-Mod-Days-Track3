@@ -22,7 +22,7 @@ paths use public/sample content or fictional fixtures, not attendees' private da
 | Foundry/CI | Exact project/model, quota/network, tracing, approved roles, preconfigured OIDC identity/environment and cost owner |
 | .NET training | Approval for legacy .NET 8 or rehearsed supported variant; SDKs/runtimes and package feeds |
 | Day-of flow | Opening 35 minutes for choice, access confirmation and short demo; access coaches handle blockers |
-| Beginner route | Rehearsed team-repo/clone/editor/Chat clicks; precloned lab skips duplicate clone; no unexplained folder/remote handoff |
+| Beginner route | Same find/open/Chat flow in every environment; team repo URL and help locating its folder; clone only if files are missing |
 | Fallbacks | Ready lab/approved pairing or another enabled path after ten minutes blocked; partial results labeled honestly |
 | Showcase and follow-up | Demo capacity, permitted evidence, retention/cleanup, pilot owners and review dates |
 

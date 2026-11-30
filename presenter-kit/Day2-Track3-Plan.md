@@ -22,8 +22,9 @@ installation/tenant administration to make a path work.
 Use the [exercise coaching matrix](exercise-coaching.md).
 Demonstrate one Copilot prompt driving a reviewed local/CLI action, not only
 copying code or navigating a portal. Keep manual Learn/UI routes as alternatives.
-Have assigned team URLs ready; use the setup guide's clone/open/Chat steps for
-work laptops and verify precloned lab roots/remotes.
+Have assigned team URLs ready and help participants locate their workspace. Use the same
+find/open/Chat steps for everyone; verify the team repo/root/remote and clone
+only if its files are missing.
 Do not include real tenant IDs, attendees, or credentials in projected windows.
 
 For .NET paths, the starter is a modernized-for-training copy of an existing .NET 8 MVC

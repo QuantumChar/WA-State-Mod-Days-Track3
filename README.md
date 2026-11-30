@@ -12,7 +12,7 @@ provided; you do not need your own application, files or agency datasets.
 
 ## 1. Choose exercise
 
-Choose by what you want to learn: (If using your own environment, check requirements)
+Choose by what you want to learn; each guide lists its requirements.
 
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
@@ -23,22 +23,22 @@ Choose by what you want to learn: (If using your own environment, check requirem
 
 **Not sure?** Start with 1 for web development and publishing, or 4 for C# and
 testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
-For 2, ask a coach to confirm the lab's Foundry project/model and CI identity
+For 2, ask a coach to confirm the assigned Foundry project/model and CI identity
 are ready; creating tenant infrastructure is not an attendee setup task.
 
 ## 2. Start in three steps
 
 Open the **[day-of quick start](labs/00-setup.md)**:
 
-1. **Open your team's workspace.** Lab users open the supplied session/workspace;
-   work-laptop users clone the organizer's team repo in VS Code.
+1. **Find and open your team's workspace.** Identify it using the organizer's
+   team repo URL; open its existing folder or clone only if the files are missing.
 2. **Open your chosen exercise and Copilot Chat.**
 3. **Paste the readiness prompt, then begin your exercise.**
 
 No separate installation checklist to work through. Copilot checks only your
 selected path; coaches handle missing access/tools or move you to a ready lab.
 Detailed clicks, dependencies and troubleshooting are expandable help, not
-additional required steps. The lab uses supplied samples, not your personal files.
+additional required steps. Everyone uses supplied samples, not personal files.
 
 ## 3. Follow your guide and show the result
 

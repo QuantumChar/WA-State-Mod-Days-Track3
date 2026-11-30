@@ -25,8 +25,8 @@ A local-only/walkthrough fallback is useful learning but not a completed cloud d
 ## Get started
 
 Choose one path above, then follow the **[three-step quick start](00-setup.md)**:
-open your team workspace, open your guide and Chat, and paste one readiness prompt.
-Lab users skip cloning when their workspace is already open. Expand setup help
+find/open your team workspace, open your guide and Chat, and paste one readiness prompt.
+Everyone confirms the assigned repo; clone only if its files are missing. Expand setup help
 only if needed; a coach handles access/tooling blockers.
 
 Then follow **only your chosen exercise's Step 1 onward**. Use the

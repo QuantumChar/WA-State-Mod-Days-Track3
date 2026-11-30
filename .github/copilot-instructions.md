@@ -10,9 +10,11 @@
   delivery and approved Azure commands. Preserve manual/Learn alternatives.
   Include exact repo/clone/editor/context steps; never assume a prompt supplies
   installed tools, authenticated identities or authorization for cloud writes.
-- Keep day-of setup to three visible actions: open workspace, open guide/Chat,
+- Keep day-of setup to three visible actions: find/open workspace, open guide/Chat,
   paste the readiness prompt. Put detailed clicks, dependencies and recovery in
   expandable help or the selected exercise, not another mandatory checklist.
+  Use the same steps in every environment: everyone locates/confirms the assigned
+  team repo; clone only if its files are missing, not based on lab/laptop labels.
 - Follow only the customer's selected numbered exercise. The existing ASP.NET
   Core MVC exercise uses only fictional JSON data/local SQLite; do not restore
   live scraping. The separate website path permits its documented approved

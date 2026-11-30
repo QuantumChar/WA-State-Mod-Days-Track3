@@ -12,9 +12,9 @@ by itself grant GitHub/Copilot, cloud or CI permissions.
 ## Teach the Copilot-first pattern
 
 Demonstrate only the [three-step quick start](../labs/00-setup.md):
-open the assigned workspace, open the chosen guide and Chat, paste the readiness
-prompt. Lab teams skip cloning when their workspace is already open. Do not read
-the expandable reference sections aloud or turn them into another checklist;
+find/open the assigned workspace, open the chosen guide and Chat, paste the readiness
+prompt. Everyone locates and confirms the team repo; clone only if files are missing.
+Do not read the expandable reference sections aloud or turn them into another checklist;
 coaches use them for individual blockers. Rehearse this with one beginner.
 
 Demonstrate **prompt -> review plan/command -> approve scoped action -> observe

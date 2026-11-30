@@ -27,7 +27,8 @@ steps for cloud creation and GitHub delivery. Manual editor/browser/Learn routes
 are alternatives, not prerequisites before Copilot can help.
 Rehearse the [three-step quick start](../labs/00-setup.md) with a first-time user.
 Keep detailed cloning/tooling help expandable; do not present it as extra required
-steps. Coaches handle individual blockers while lab users start in prepared workspaces.
+steps. Coaches handle individual blockers; everyone locates and confirms the
+assigned team workspace, cloning only if its files are missing.
 
 ## Coach the checkpoints
 

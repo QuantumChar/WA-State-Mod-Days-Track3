@@ -4,15 +4,17 @@
 Choose [one exercise](../README.md#1-choose-exercise), then complete these steps
 once. Use the expandable help below **only if you need it**.
 
-## 1. Open your team's workspace
+## 1. Find and open your team's workspace
 
-**Using the provided lab?** Open your assigned lab session and the team's
-prepared workspace. **Skip cloning** if it is already open.
+Use the organizer's team repository URL to identify the correct workspace.
+Find its folder in your environment; ask a coach if you are unsure where it is.
+Your **workspace** is the folder containing the whole team repository, not
+just one starter app. In VS Code, use **File > Open Folder** to open that folder;
+if it is already open, confirm it is the assigned team repo.
 
-**Using your work laptop?** Get your team's repository URL from the organizer.
-In VS Code, press `Ctrl+Shift+P`, select **Git: Clone**, paste that URL, choose
-a local folder, then select **Open**. Complete approved sign-in/trust prompts
-yourself. If you already have the correct team workspace open, skip cloning.
+**Files not available yet?** Press `Ctrl+Shift+P`, select **Git: Clone**, paste
+the team's URL, choose a folder, then select **Open**. Clone only if needed,
+regardless of where you are working. Complete approved sign-in/trust prompts yourself.
 
 You should see `README.md`, `labs` and `starter-apps` in Explorer.
 If anything is missing or blocked, ask a coach rather than installing tools.
@@ -69,6 +71,12 @@ The organizer supplies a **populated, writable team repo** and approved base
 branch, usually `main`. Creating repos and assigning permissions are organizer
 tasks, not attendee setup. Do not push to the shared workshop source.
 
+**Already have the files?** Use **File > Open Folder** to open the assigned
+team repository folder. If it is already open, confirm it is the correct repo
+and preserve any existing changes. Do not clone a second copy.
+
+**Need the files?**
+
 1. Open the team's URL in a browser using your approved GitHub identity.
 2. Accept an assigned invitation/SSO authorization if prompted. Confirm you see
    `README.md`, `labs`, `starter-apps` and `templates`. For 404, empty or read-only
@@ -79,12 +87,11 @@ tasks, not attendee setup. Do not push to the shared workshop source.
 5. Choose an approved writable parent folder, not another repo or someone's work.
    Complete browser sign-in if needed, then select **Open/Open in New Window**.
    Review workspace trust yourself under your organization's policy.
-6. Keep the **whole repo** open. In a precloned lab, ask which folder is your
-   team's workspace instead of cloning again. Preserve any existing changes.
-7. Open the exercise `.md` file in Explorer. Open **Chat** from the Chat icon or
-   search **Chat** in the Command Palette. Select an approved local agent with
-   file/terminal tools, not an unrelated cloud-agent handoff. If necessary,
-   attach the exercise using **Add Context/Add Files**.
+
+**With the whole repo open:** open the exercise `.md` file in Explorer. Open
+**Chat** from the Chat icon or search **Chat** in the Command Palette.
+Select an approved local agent with file/terminal tools, not an unrelated
+cloud-agent handoff. If necessary, attach the guide using **Add Context/Add Files**.
 
 **Prefer commands?** Open PowerShell in an approved parent folder. The
 `workshop-team` destination must not already exist. Run one line at a time;
