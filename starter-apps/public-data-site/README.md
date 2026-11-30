@@ -2,10 +2,13 @@
 
 Follow [Exercise 1](../../labs/exercises/01-public-data-website.md).
 The HTML is intentionally minimal: participants use Copilot to build the explorer.
+No advance preparation or personal data is needed. Use your work laptop or lab
+and complete the [day-of dependencies check](../../labs/00-setup.md).
 
 - `Get-PublicSnapshot.ps1`: reviewed PowerShell 7 helper fetching the USGS M2.5+
   past-day GeoJSON feed. It saves a small normalized public snapshot, not an API key.
-- `data\earthquakes.json`: generated public snapshot; refresh before the event.
+- `data\earthquakes.json`: generated public snapshot; organizers refresh/review
+  before delivery, and participants can refresh during the exercise.
   The timestamp and count are the actual retrieval result, not fixed lab expectations.
 - `data\earthquakes.synthetic.json`: four fictional records for repeatable edge-case checks.
   Never label these records as USGS observations.

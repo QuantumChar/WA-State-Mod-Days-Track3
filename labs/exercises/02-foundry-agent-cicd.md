@@ -10,17 +10,20 @@ application is a **Microsoft Foundry hosted agent**. Using Copilot to write the
 code does not require the Copilot SDK or a managed Copilot harness at runtime.
 This is not a Microsoft 365 Copilot agent or a GitHub coding agent.
 
-## Readiness is part of the exercise
+## Dependencies and day-of access
 
 This advanced path fits the day's 160-minute exercise block **only with completed
-prework**: approved project/model access, sample/tool versions, and GitHub OIDC
-identity setup rehearsed by organizers. Otherwise choose a different path or
+organizer preparation**: approved project/model access, sample/tool versions,
+and GitHub OIDC identity setup rehearsed by organizers. **Attendees do not do
+advance setup.** Complete the [day-of check](../00-setup.md) on your work laptop
+or assigned lab session, and have a coach confirm the target is ready.
+Otherwise choose a different path or
 record a partial local result. Creating identity, resolving model quota and
 learning Azure administration from scratch are not hidden day-of steps.
 
 Have the organizer confirm:
 
-| Required item | Evidence before the event |
+| Required item | Confirm in your selected environment with a coach |
 |---|---|
 | GitHub Copilot + writable team repo/Actions | Editor interaction and PR creation work |
 | VS Code and approved Foundry tooling | Current Foundry Toolkit or azd/Foundry extension installed through approved channels |
@@ -30,6 +33,14 @@ Have the organizer confirm:
 | Tracing | Required Application Insights connection and trace-reading access checked |
 | CI deployment identity | Environment-scoped GitHub OIDC federation and project-scoped roles approved |
 | Cost and cleanup | Owner, resource boundary, budget/usage review and deletion responsibilities recorded |
+
+The lab supplies tools for the offered sample, but installed tools alone do not
+grant model/project or CI deployment access. On a work laptop, the same software,
+network and identity requirements apply. Use the organizer-assigned project
+where supplied; a personal Azure subscription is not required in that case.
+The public sample, supplied instructions and five harmless evaluation inputs
+are the complete exercise content. No customer files, agency data or private
+knowledge base is needed in either environment.
 
 Do not ask every attendee for tenant-wide Owner access. Have an authorized
 organizer prepare project/identity resources using the

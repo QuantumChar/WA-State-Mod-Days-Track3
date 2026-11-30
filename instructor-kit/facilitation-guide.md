@@ -16,13 +16,18 @@ run its starter, get a Copilot response, complete checks and the specified
 release outcome, and deliver the four-minute demo.
 Have a separate presenter copy so demonstration edits do not pre-solve the team starter.
 Confirm the unsupported .NET 8 training decision for .NET teams and the exact
-project/model/identity/permission setup for cloud teams before issuing prework.
+project/model/identity/permission setup for cloud teams before opening the room.
+There is **no attendee advance preparation**. Organizers supply lab tools and
+enabled cloud targets; attendees choose an exercise and confirm access on arrival.
+Have the shared [day-of setup check](../labs/00-setup.md) open for both work
+laptops and lab sessions. No customer datasets, files or source code are needed.
 Use the [path-specific coaching matrix](../presenter-kit/exercise-coaching.md).
 
 ## Coach the checkpoints
 
 | Elapsed | Evidence to ask for | If absent |
 |---|---|---|
+| 0:35 | Path and work-laptop/lab choice; Copilot, repo and selected dependencies work | Access coach supplies ready lab/approved pairing or helps select another enabled path |
 | 1:00 | Selected path, verified baseline/source/target, one acceptance condition | Pair or select a path whose prerequisites are ready |
 | 2:00 | Working scaffold/assessment and reviewed checks for that path | Reduce to one behavior; coach expected results, not more scaffolding |
 | 2:45 | First working increment | Drop stretch goals; preserve build and state |
@@ -39,7 +44,7 @@ keyboard or treating longer agent runs as progress.
 | Situation | Safe facilitation response |
 |---|---|
 | No customer use case / floater | Join a team with a concrete reviewer or mission-owner role; choose an included starter path |
-| Copilot/access failure after ten minutes | Route to access owner; pair on approved account/device or use walkthrough evidence |
+| Copilot/access failure after ten minutes | Route to access owner; use a ready lab/approved paired station or another enabled path; label walkthrough-only results |
 | Team wants a full rewrite | Name one user-visible outcome and defer everything else |
 | Runtime upgrade becomes dependency troubleshooting | Stop at the agreed checkpoint; preserve baseline, capture blockers and upgrade plan; do not claim a completed upgrade |
 | Team asks for real agency data | Use approved public source/snapshot for website or fictional fixtures elsewhere; sensitive agency data is out of scope |

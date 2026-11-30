@@ -9,6 +9,7 @@ confidential agency information in a shared/public workshop repository.
 |---|---|
 | Team / exercise | [Name; selected exercise 1-4 or coach-approved extension] |
 | Participation mode | [Hands-on / pair / evidence walkthrough] |
+| Environment and dependency check | [Work laptop / provided lab; required tools/access confirmed or blocker; no credentials] |
 | Driver / reviewer / mission owner / storyteller | [Approved names or role labels] |
 | User and current pain | [One sentence] |
 | Desired outcome | [One observable behavior, not an unmeasured savings claim] |

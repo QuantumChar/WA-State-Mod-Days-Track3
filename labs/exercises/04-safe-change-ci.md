@@ -13,6 +13,24 @@ It has fictional jobs, SQLite applied-state persistence and baseline tests.
 the organizer rehearses it. Runtime upgrading is Exercise 3, not hidden scope here.
 No Azure subscription is required.
 
+## Dependencies and supplied content
+
+Complete the [day-of setup check](../00-setup.md); there is no advance attendee
+preparation. These dependencies apply on your work laptop **and** in the lab:
+
+| Dependency | What to confirm |
+|---|---|
+| Approved editor/Copilot, Git and team repo | Chat works; local workspace and branch/PR destination are approved |
+| Sample's .NET SDK/runtime | Included baseline uses .NET 8, or the organizer supplies a rehearsed supported variant; verify SDK and runtime, not just the editor extension |
+| NuGet/package network access | Baseline restore/tests succeed through approved feeds |
+| GitHub Actions | Runner and workflow permissions are available for the hosted CI outcome |
+
+Use the lab's supplied tools/assigned repo if your laptop is missing an approved
+dependency. A coach handles access issues; do not disable policies or install
+unapproved runtimes. The included app, fictional jobs, tests and CI example
+provide all exercise material. No customer application, dataset or laptop files
+are required.
+
 ## Step 1 - get a baseline and choose the behavior (25 minutes)
 
 Create `team/safe-search` in your approved team clone. Follow

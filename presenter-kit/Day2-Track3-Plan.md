@@ -1,4 +1,4 @@
-# Presenter run of show: Day 2, Track 3
+# Presenter run of show
 
 **Audience:** developers, application owners, platform/security leads, and
 mission stakeholders. **Duration:** 360 minutes including lunch and two breaks.
@@ -9,12 +9,17 @@ maintaining a second schedule.
 ## Before opening the room
 
 Complete the [organizer checklist](repeat-event.md) and
-[prework](../labs/00-prework.md). Rehearse on an attendee-equivalent account/device,
+[event setup template](../events/event-setup.md). This is **organizer preparation,
+not attendee homework**. Attendees choose their exercise and complete the
+[day-of access check](../labs/00-setup.md) during the opening 35 minutes.
+Rehearse on an attendee-equivalent account/device,
 not only an administrator's machine. Open the repo README, sample app, test output,
 Copilot Chat, and [team workbook](../templates/team-workbook.md).
 Have preapproved clean starters and recorded/screenshot demos available for the
-paths being offered. Confirm attendee choices before the day so coaches and
-cloud prerequisites match demand. Use the [exercise coaching matrix](exercise-coaching.md).
+paths being offered. Enable the offered lab paths and assign coaches before the
+day; attendees choose on arrival. Do not rely on personal datasets or participant
+installation/tenant administration to make a path work.
+Use the [exercise coaching matrix](exercise-coaching.md).
 Do not include real tenant IDs, attendees, or credentials in projected windows.
 
 For .NET paths, the starter is a modernized-for-training copy of an existing .NET 8 MVC
@@ -26,8 +31,8 @@ rehearsed supported-runtime variant. Do not advertise a completed runtime upgrad
 
 | Elapsed / minutes | Lead says or does | Participants do | Checkpoint / coaching action |
 |---|---|---|---|
-| 0:00-0:15 / 15 | Welcome; frame mission, four selectable paths, safety rules and outcomes. | Choose one path/team and driver, reviewer, mission owner, storyteller. | Path and prerequisites confirmed; one bounded mission outcome. |
-| 0:15-0:35 / 20 | Deliver a short plan/code/review/check demo; orient all four paths. | Follow shared screen; open selected guide/starter and workbook. | Move access blockers to a coach; pair or change path without bypassing policy. |
+| 0:00-0:15 / 15 | Welcome; show chooser, laptop/lab options, supplied content and safety rules. | Choose one path/team and environment; start day-of access checks. | No own data/code required; identify tools/access missing in either environment. |
+| 0:15-0:35 / 20 | Lead gives short plan/code/review/check demo while access coaches resolve setup. | Open selected guide/starter/workbook and confirm Copilot/team repo/path dependencies. | After ten minutes blocked, use ready lab/approved paired station or switch path; no policy bypass. |
 | 0:35-1:00 / 25 | Open the [exercise chooser](../labs/README.md); coach each guide's plan/baseline step. | Plan selected website/agent/upgrade/app-change outcome with Copilot. | Verified baseline/source/target; small acceptance condition. |
 | 1:00-1:10 / 10 | Break. | Break. | Coaches triage without consuming the next lab. |
 | 1:10-2:00 / 50 | Coach selected guide's scaffold/build/assessment and checks; see path matrix. | Build website, scaffold/customize agent, assess/plan upgrade, or characterize app behavior. | Source and proposed change understood; checks/evaluation criteria reviewed. |
@@ -35,7 +40,7 @@ rehearsed supported-runtime variant. Do not advertise a completed runtime upgrad
 | 2:45-3:30 / 45 | Lunch. | Lunch. | Do not depend on working lunch to finish. |
 | 3:30-4:10 / 40 | Coach validation, PR review and approved deployment/CI for the selected path. | Complete path evidence, including actual run/endpoint for cloud paths. | No local-only result mislabeled as cloud deployment; disclose gaps. |
 | 4:10-4:20 / 10 | Break. | Break. | Decide whether any stretch work should stop. |
-| 4:20-4:50 / 30 | Open [Lab 04](../labs/04-adopt.md); cover deck's migration, rollout, governance, and cost commitments. | Complete four decision cards in workbook. | Named owner and unresolved decision per card; no production migration. |
+| 4:20-4:50 / 30 | Open [Lab 04](../labs/04-adopt.md); cover migration, rollout, governance, and cost decisions. | Complete four decision cards in workbook. | Named owner and unresolved decision per card; no production migration. |
 | 4:50-5:10 / 20 | Freeze new features. Explain demo format and rubric. | Prepare evidence, PR/diff, and 30/60/90-day next steps. | Demo rehearsed; secrets and personal data absent. |
 | 5:10-5:50 / 40 | Facilitate six team slots: four-minute demo + two-minute feedback; four-minute buffer. | Present value, before/after behavior, evidence, and next step. | If more than six teams, use parallel review groups or a preannounced shorter format. |
 | 5:50-6:00 / 10 | Recognize learning; ask for owned follow-up commitments; explain retention/cleanup. | Name the next pilot owner and review date. | No claim that workshop output is production-approved. |
@@ -49,7 +54,12 @@ rehearsed supported-runtime variant. Do not advertise a completed runtime upgrad
 > fictional fixtures and approved tools. A compelling demo includes evidence, a limitation, and a next
 > step, not just generated code.
 
-> Track 3 connects the app change to the operating model: where code lives,
+> You were not expected to prepare anything in advance. Use your approved work
+> laptop or the lab session we provide. Public/sample content and fictional test
+> fixtures are included; your own application and data are not needed. Choose a
+> path now, then a coach can help check its tools and access.
+
+> We also connect the app change to the operating model: where code lives,
 > how Copilot is enabled, who reviews changes, and how usage is governed.
 > You do not need a production migration. Azure deployment is part of the website
 > and Foundry paths; the local .NET paths do not require Azure.
@@ -82,11 +92,10 @@ preserving all existing applied-state behavior. No cloud services or new package
 
 ## Topic boundaries for presenters
 
-Keep all activities inside **event Track 3**; call internal choices Exercises
-1-4, not event Tracks 1/2/3. Public-data HTML development and Foundry agent
-delivery are intentional paths. A full data-platform analytics or low-code
-project remains a different event track; no need to exclude a website because
-its input is public data.
+Use the four exercise names consistently. Public-data HTML development and
+Foundry agent delivery are intentional paths. Full data-platform analytics,
+low-code builds or production migrations are outside these supplied exercises;
+no need to exclude a website because its input is public data.
 
 Present migration as a decision plus optional disposable rehearsal. GEI handles
 supported repository migrations; it is not a blanket Boards/pipelines/secrets
@@ -105,7 +114,7 @@ Use this for learning and feedback, not agency procurement or compliance ranking
 | Mission value | Specific user pain and a measurable acceptance criterion demonstrated |
 | Correctness | Relevant tests, edge cases, and preserved baseline behavior |
 | Responsible Copilot use | One reviewed suggestion/assumption and human decision explained |
-| Usability and safeguards | Keyboard/labels checked, synthetic data, limitations disclosed |
+| Usability and safeguards | Keyboard/labels checked, approved public/fictional content, limitations disclosed |
 | Repeatability and next steps | Reproduction commands, migration/adoption decisions, owned next action |
 
 Recorded demos, accessible alternatives, and screenshots with test evidence

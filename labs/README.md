@@ -1,8 +1,11 @@
 # Start here: choose one Copilot-led exercise
 
-You do not need to bring your own application. This repo supplies .NET and
+No advance preparation, application or customer data is required. Choose at
+the event and use your approved **work laptop or provided lab environment**.
+This repo supplies .NET and
 website starters plus a Foundry brief and a guided route to the current official
-agent sample. Pick **one path** for the day; they are alternatives, not prerequisites
+agent sample. Public/sample content and fictional fixtures work without files
+from your laptop, including in the lab. Pick **one path** for the day; they are alternatives, not prerequisites
 for one another.
 
 ## Which path fits me?
@@ -10,7 +13,7 @@ for one another.
 | Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
 |---|---|---|---|
 | [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Approved Azure Static Web Apps/GitHub integration, PowerShell 7 and local static server |
-| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; prepared AI/platform teams | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved Foundry project/model, Python/sample tooling, metered usage and preconfigured OIDC identity |
+| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners using an organizer-ready target | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved Foundry project/model, Python/sample tooling, metered usage and organizer-preconfigured OIDC identity |
 | [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
 | [4. Safe app change -> GitHub CI](exercises/04-safe-change-ci.md) | C# teams learning tests, review and quality automation | Search/filter slice with regression tests, reviewed PR and CI run | Approved legacy/supported sample runtime, GitHub Actions runner access |
 
@@ -21,8 +24,8 @@ A local-only/walkthrough fallback is useful learning but not a completed cloud d
 
 ## Your first five actions
 
-1. Open [prework](00-prework.md) and check only the prerequisites for your path.
-2. Obtain the organizer's approved team repo/clone and verify its destination.
+1. Choose your path and open the [day-of setup check](00-setup.md) during the opening session.
+2. Use your work laptop or assigned lab; confirm shared access, path dependencies and approved team repo/clone with a coach.
 3. Open your chosen numbered guide above; follow **its** steps, not all the guides.
 4. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.
 5. Ask a coach to confirm your outcome and readiness before coding or cloud creation.
@@ -30,7 +33,9 @@ A local-only/walkthrough fallback is useful learning but not a completed cloud d
 The shared event gives you 160 minutes of exercise time split around breaks/lunch,
 then 30 minutes for [adoption decisions](04-adopt.md), demo preparation and sharing.
 The [presenter agenda](../presenter-kit/Day2-Track3-Plan.md) owns timing.
-Do not spend the day installing tools or resolving tenant administration.
+Setup/access confirmation happens in the opening session, not before attendance.
+If blocked, use a ready lab/approved paired station or change to an enabled path;
+do not spend the day installing tools or resolving tenant administration.
 
 ## How to use Copilot in every path
 
@@ -52,6 +57,6 @@ Pair on an approved station rather than share passwords or bypass policy.
 - Your workbook has owned follow-up actions and no sensitive information.
 
 Existing [Labs 01-03](01-understand.md) remain the detailed local building blocks
-for Exercise 4. They are **not** mandatory prework for website/Foundry/upgrade teams.
+for Exercise 4. They are **not** required for website/Foundry/upgrade teams.
 Use [GitHub save/review](github-save-review.md) where your path directs.
 See [mission use cases](use-cases.md) for safe ways to adapt a path to another agency.

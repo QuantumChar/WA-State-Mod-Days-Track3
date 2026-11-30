@@ -1,26 +1,46 @@
-# Lab 00: arrive ready
+# Day-of setup: choose your environment and check access
 
-Complete this at least two business days before the workshop. Setup is prework,
-not the first hour of the six-hour agenda.
+**No advance attendee preparation is required.** Complete this check during the
+opening session, after choosing an [exercise](../README.md#1-choose-one-exercise).
+Use your approved work laptop or the provided lab. You do not need your own app,
+dataset or files: the repo provides public/sample content and fictional fixtures;
+the Foundry exercise directs you to a public official sample.
+
+## Choose your environment
+
+| Environment | Start here | If something is missing |
+|---|---|---|
+| Work laptop | Open your approved editor and GitHub/Copilot identity. Use the organizer's workshop link and team repo. | Ask a coach; install only through approved channels. Switch to the lab or pair if policy, tooling or access blocks progress. |
+| Provided lab | Open the organizer's assigned lab session. Use the supplied tools and approved identity/repo/cloud instructions. | Ask the lab/access owner to fix the session or provide an approved alternative. No personal datasets or laptop files are required. |
+
+Installed tools and permissions are separate dependencies in **both** environments.
+The lab's offered paths determine which cloud resources and integrations are
+provided. Do not assume a Copilot entitlement supplies Azure access, or that
+your laptop account is automatically signed in inside the lab.
 
 ## Common access and tools
 
-| Required for every path | Proof of readiness |
+| Required for every path | Check in your selected environment |
 |---|---|
 | Organization-approved GitHub identity, repository access and Copilot entitlement | Open the exercise repo and get a Copilot explanation of a harmless sample method in the chosen editor |
 | Approved editor, such as VS Code with the appropriate GitHub Copilot integration | Open the chosen starter and use Chat; agent mode is subject to policy |
-| Git and an approved team workspace | `git --version`; create a local branch without changing the source repo |
+| Git and an approved team workspace | `git --version`; use the assigned local workspace/clone, not the shared source repo |
 | Approved team repo and contribution model | Confirm clone URL, writable branch, PR/reviewer and runner access |
-| Network/local execution approval | Chosen starter and Copilot work on an attendee-equivalent device |
+| Network/local execution approval | GitHub/Copilot, approved sample/package sources and the chosen starter are reachable |
 
 ## Check only your selected path's prerequisites
 
-| Path | Additional readiness | Success signal before arrival |
+| Path | Additional dependencies | Day-of success signal |
 |---|---|---|
-| 1 - Website | PowerShell 7; Python 3 or approved static server; approved public-data reuse; Azure Static Web Apps subscription/scope/plan; GitHub integration/Actions | Open supplied HTML and JSON; organizer has rehearsed deployment and public-content approval |
-| 2 - Foundry | Approved Python/sample tooling; exact Foundry project/model; hosted-agent access/network/quota; tracing; CI OIDC identity and project roles; budget | Organizer has rehearsed initial deployment + remote invocation + GitHub redeployment for this sample/version |
-| 3 - Upgrade | .NET 8 baseline/runtime approval; .NET 10 target SDK/runtime; GitHub Copilot upgrade entry point and approved feeds | Baseline tests pass; Upgrade responds in selected host |
-| 4 - Safe change | Approved .NET baseline/supported variant; NuGet access; GitHub Actions runner permissions | Six fictional rows and baseline tests pass; no Azure access needed |
+| [1 - Website](exercises/01-public-data-website.md) | PowerShell 7; Python 3 or approved static server; public-data reuse; Azure Static Web Apps scope/plan and GitHub integration/Actions | `pwsh --version`; `python --version` if used; supplied HTML/JSON present; coach confirms assigned Azure target and public-content approval |
+| [2 - Foundry](exercises/02-foundry-agent-cicd.md) | Sample-compatible Python, Foundry Toolkit or azd/Foundry tooling; approved project/model; hosted-agent quota/network; tracing; CI OIDC identity/roles; budget | Selected sample and Python work; coach supplies exact approved project/model and confirms initial deployment + CI readiness |
+| [3 - Upgrade](exercises/03-dotnet-upgrade.md) | Approved .NET 8 baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade integration; approved package feeds | `dotnet --list-sdks` and `dotnet --list-runtimes`; Upgrade entry responds; baseline checks in the exercise |
+| [4 - Safe change](exercises/04-safe-change-ci.md) | Approved .NET SDK/runtime for supplied or rehearsed supported variant; NuGet; GitHub Actions runner access | SDK/runtime present; six fictional rows and baseline tests pass in the exercise; no Azure access needed |
+
+You do not need to supply a personal Azure subscription if an approved lab target
+is assigned. Without an assigned target, website/Foundry publication requires an
+approved subscription/project and permissions; a coach must confirm these before
+deployment. Organizers prepare identities/resources, not attendees on arrival.
 
 For paths 3/4, the inherited .NET 8 baseline is out of support. Organizers must approve isolated
 legacy-runtime use or supply a rehearsed supported-runtime variant. Do not disable
@@ -28,10 +48,12 @@ endpoint protection or runtime policy. If approval is unavailable, pair on an
 approved station or use the walkthrough; record that limitation.
 
 Use the organizer's published clone/download link. No remote URL is assumed here.
-From your approved clone, create a team branch, for example:
+A coach supplies the writable team repo/clone or confirms the assigned workspace.
+Do not use the shared workshop source as your push target. Create the branch
+named in your selected guide, for example for Exercise 4:
 
 ```powershell
-git switch -c team/sample-search
+git switch -c team/safe-search
 ```
 
 Open the [selected exercise](README.md) and use only its starter/commands.
@@ -39,6 +61,13 @@ Website/Foundry teams do not need to run or install the legacy .NET app.
 Use your approved credential manager, not a token in a URL, script, prompt, or slide.
 Codespaces is not required: the local-only .NET app intentionally blocks remote
 requests, and hosted development needs separate compatibility/cost approval.
+For .NET in a supplied remote lab, run/view the app inside the assigned desktop
+session; organizers must verify its loopback/browser flow. Do not expose the
+app publicly or disable its local-only guard to make port forwarding work.
+
+If blocked for ten minutes, use a ready lab/approved paired station or choose
+another enabled exercise with the coach. Keep local-only/walkthrough outcomes
+clearly labeled; no one needs to bypass policy to take part.
 
 ## Public-sector rules of engagement
 

@@ -1,8 +1,8 @@
 # Mission use cases and exercise mapping
 
-These are choices **within event Track 3**, not additional event tracks.
 Choose one [complete exercise](README.md), then adapt its mission framing if
-needed. Supplied starters mean a customer need not bring approved source code.
+needed. Supplied public/sample content and fictional fixtures mean a customer
+need not bring source code or data, including when using the lab environment.
 
 | Mission outcome | Exercise | Bounded result |
 |---|---|---|

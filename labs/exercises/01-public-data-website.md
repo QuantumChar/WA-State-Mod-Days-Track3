@@ -13,7 +13,8 @@ Cloud creation and publication require the organizer's approval before execution
 
 ## Before you begin
 
-- Complete [shared prework](../00-prework.md) and obtain your team's writable repo.
+- Complete the [day-of setup check](../00-setup.md) during the opening session
+  and obtain your team's writable repo. No advance preparation is required.
 - Use VS Code + GitHub Copilot, Git, PowerShell 7, and Python 3 or an approved
   local static server. You do not need .NET for this path.
 - Have an approved Azure subscription/resource scope, Static Web Apps availability,
@@ -23,6 +24,12 @@ Cloud creation and publication require the organizer's approval before execution
 - Inspect [USGS feed documentation](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php)
   and [reuse/credit guidance](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits).
   Use the API, not scraped markup, logos, images, or copied website text.
+
+**Work laptop or lab:** the dependencies above apply in either environment.
+Use approved tools on your laptop or the lab's supplied tools/assigned Azure
+target. A coach confirms repo integration and cloud permissions separately
+from software availability. All source data and test fixtures are supplied;
+you do not need files or datasets from your laptop.
 
 **No Azure access?** Complete and review the local site, record "local only,"
 and use the presenter's approved deployment walkthrough. Do not claim a hosted URL.

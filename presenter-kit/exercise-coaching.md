@@ -3,6 +3,11 @@
 Use the [canonical six-hour agenda](Day2-Track3-Plan.md) and
 [customer chooser](../labs/README.md). Each team completes **one** exercise, not
 four rotations. Exercise work gets 160 minutes; common adoption/demo time follows.
+Attendees arrive without advance preparation or personal data/code. Organizers
+prepare the lab and cloud targets; the opening 35 minutes include exercise choice,
+work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-setup.md).
+The same dependencies apply in either environment; supplied software does not
+by itself grant GitHub/Copilot, cloud or CI permissions.
 
 ## What to say and check
 

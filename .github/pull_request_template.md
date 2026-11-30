@@ -5,7 +5,8 @@
 ## Evidence
 
 <!-- Baseline, focused tests, manual acceptance checks, and before/after result.
-Only synthetic data and approved links. Distinguish observed from expected. -->
+Only supplied fictional fixtures/approved public content and approved links.
+Distinguish observed from expected. -->
 
 ## Human review of Copilot output
 

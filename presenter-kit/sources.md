@@ -17,24 +17,20 @@ This repo is a workshop design, not an official Microsoft hackathon standard.
 | [First Foundry hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent), [code/sample route](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-deploy-own-code) and [project initialization](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/init-agent-project) | Actual scaffold, protocol/runtime/model configuration and local/remote distinction | Rehearse selected sample/version; inspect resource effects; do not invent schema or cloud support |
 | [Foundry hosted-agent CI/CD](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent) | GitHub OIDC, existing-infrastructure deployment and remote invocation | Tailor to actual generated configuration; pipeline liveness is not a quality/safety evaluation |
 
-The user-designated internal event deck was read through WorkIQ. Its relevant
-text is mapped in the [event brief](../events/wa-state-mod-days.md); no internal
-deck/registration files or private links are redistributed here. Text extraction
-does not establish image-only details, final staffing or confirmed lab logistics.
-
 ## Workshop-specific choices, not sourced mandates
 
 The six-hour timing, suggested team size/coach ratio, synthetic sample, scenario
 menu, evidence rubric and workbook are proposed facilitation decisions. Agency
 data classification, accessibility, records retention, software approval,
 procurement, identity and cloud controls must be validated by the actual owners.
-Nothing in this repo establishes Washington or any other state's compliance.
+Nothing in this repo establishes any state's compliance.
 
 The expanded menu intentionally includes public-data website creation and Foundry
 agent delivery as application/tool-learning paths, alongside .NET upgrade and
 safe app-change paths. A documented public API and snapshot replace unbounded
-scraping. These additions reflect the requested workshop design, not an assertion
-that every detail appears in the source event deck.
+scraping. No customer source code, private knowledge base or dataset is needed
+for the supplied exercises. Organizer environment preparation is separate from
+day-of attendee access checks; attendees have no advance preparation requirement.
 
 Authored guides and checked local artifacts do not establish that customer-specific
 Azure/Foundry resources or GitHub OIDC pipelines have been deployed. Record those

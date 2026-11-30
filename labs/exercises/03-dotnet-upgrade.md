@@ -21,15 +21,22 @@ Do not use the unrelated Azure service/SKU-upgrade workflow for this app exercis
 
 ## Before you begin
 
-- Shared [prework](../00-prework.md), writable team repo and approved Copilot access.
+- [Day-of setup](../00-setup.md), writable team repo and approved Copilot access.
+  No advance attendee preparation is required.
 - The copied [EcologyJobs starter](../../starter-apps/EcologyJobs/README.md), not
   the owner's original application folder.
 - Approved .NET 8 SDK/runtime for the legacy baseline and .NET 10 SDK/runtime
   for the target. An installed SDK does not mean every older runtime is present.
-- Current approved GitHub Copilot upgrade integration installed and its entry
-  point verified before the event; package feeds available.
+- Current approved GitHub Copilot upgrade integration and package-feed access;
+  verify the entry point during setup on your laptop or supplied lab.
 - Approval to run unsupported .NET 8 only for isolated training. If disallowed,
   use an approved pre-captured baseline/assessment walkthrough and label the limitation.
+
+**Work laptop or lab:** both need the approved SDKs/runtimes and specialized
+upgrade integration, not just Copilot Chat. Use the lab if your laptop cannot
+run the training baseline under policy; organizers verify lab compatibility.
+The app and all fictional jobs/tests are included. No customer source or data,
+Azure subscription or private files are needed.
 
 The starter already uses ASP.NET Core MVC; it is **not** a .NET Framework,
 Web Forms-to-Blazor, database migration or Azure deployment demonstration.

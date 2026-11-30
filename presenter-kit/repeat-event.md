@@ -2,16 +2,18 @@
 
 Keep the core labs and acceptance evidence consistent. Put event-specific
 logistics in an `events` brief using the same fields as the
-[WA example](../events/wa-state-mod-days.md). Do not put customer-sensitive
+[event setup template](../events/event-setup.md). Do not put customer-sensitive
 decisions in a public repo just because the folder is called presenter/instructor.
+**Attendees do not complete advance preparation.** Everything below is an
+organizer responsibility; choices and access confirmation happen at the event.
 
 ## Two weeks before: decide
 
 - Name sponsor, mission owner, presenter, coaches, access owner and follow-up owner.
 - Confirm audience size/skills, six-hour slot, accommodations, team formation,
   demo capacity and communication/support channel.
-- Select which of the four exercises to offer and collect team choices; prepare
-  ready starters/fallbacks for participants without code or a strong use case.
+- Select which of the four exercises to offer and prepare enough lab capacity
+  for day-of choices. Do not require attendees to supply code, data or a use case.
 - Confirm GitHub owner/host, visibility, redistribution rights and license,
   contribution model (template/copy/fork/branch), and attendee authorization.
 - Approve the legacy-runtime exercise or prepare/rehearse a supported variant.
@@ -22,18 +24,26 @@ decisions in a public repo just because the folder is called presenter/instructo
   those paths; local .NET paths need no Azure subscription. No production access
   is required. Migration remains a separate optional extension.
 
-## One week before: rehearse and publish prework
+## One week before: rehearse the environment and publish the start link
 
 - Walk the workshop on an attendee-equivalent device/account and approved feeds.
-- Publish one verified start URL and prework link; do not distribute machine-local
-  paths or personal SharePoint planning links as participant dependencies.
+- Publish one verified start URL and explain that no advance setup is needed.
+  Point invitations to the chooser, not an attendee installation assignment.
+  Do not distribute machine-local paths or personal planning links.
+- Provision the lab's editors, Copilot integration, Git, path runtimes/tooling,
+  team repo workflow and assigned cloud targets for all offered exercises.
+  Check identity/entitlement/network access, not only installed software.
+- Rehearse the same day-of check on a typical restricted work laptop and the
+  supplied lab; have lab/approved pairing capacity for missing laptop dependencies.
+- For .NET remote labs, test the app and browser inside the assigned desktop.
+  Do not depend on disabling loopback-only protection to support a remote preview.
 - Confirm fictional fixtures and reviewed public snapshots stay clearly labeled,
   attribution is present and third-party notices remain intact.
 - Freeze a reviewed starter version. Once the remote exists, use a named release
   or tag so teams and presenters can reproduce the same baseline; no tag is
   created by this iteration.
-- Run a setup clinic; capture unresolved access blockers in an approved private
-  channel, not a public issue with tenant/account identifiers.
+- Rehearse sign-in and session assignment with the access owner; capture blockers
+  privately. Do not assign attendees a setup clinic or personal-data upload.
 - Prepare an alternate demo and a recovery plan that does not require sharing
   passwords, disabling controls, or resetting participants' work.
 
@@ -56,7 +66,10 @@ Resolve blockers before promising a hands-on experience.
 ## Day of and afterward
 
 Deliver the [canonical six-hour agenda](Day2-Track3-Plan.md). Keep a private
-blocker log and adapt scope, not the data/permission boundary. End with owned
+blocker log and adapt scope, not the data/permission boundary. Reserve the opening
+35 minutes for choice, environment/access confirmation and the short demo; coaches
+handle setup while the lead demonstrates. If blocked for ten minutes, use a ready
+lab/approved paired station or help select another enabled path. End with owned
 30/60/90-day decisions. Confirm local app processes are stopped, optional
 resources cleaned up by their owners, and artifact/account lifecycle followed.
 
@@ -65,10 +78,12 @@ review, and an owned follow-up. Use aggregate feedback about setup friction,
 learning and confidence. Do not collect sensitive prompts or claim causal ROI
 from one day's self-reported time estimates.
 
-## Creating the GitHub remote
+## Confirming the GitHub destination
 
-No remote owner or visibility has been selected in this repo. After the above
-gates and owner approval, create the destination in the approved GitHub host,
+This workshop has a private review repository. For each new event, confirm its
+approved GitHub host/owner, sharing model, visibility and writable team targets;
+do not assume participants can push to the shared workshop source.
+If a new destination is needed, obtain owner approval,
 review the file list and ignore rules, and push only approved content.
 Do not bulk-stage internal decks, registrations, `.env` files, databases, reports,
 or personal planning material. Confirm the result with an attendee-equivalent

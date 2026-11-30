@@ -5,51 +5,61 @@ Choose one Copilot-led exercise: publish a public-data website, build and releas
 a Foundry agent, upgrade a .NET app, or modernize a workflow with tests and CI.
 Leave with one evidenced result and a practical adoption plan.
 
-Originally prepared for **WA State Mod Days - Day 2, Track 3**. The core workshop
-is state-neutral; local event decisions live in the [event brief](events/wa-state-mod-days.md).
-This is a proposed workshop adaptation of published Microsoft/GitHub guidance,
-not an official Microsoft certification, compliance checklist, or mandated hackathon standard.
+**No advance preparation or customer data is required.** Choose an exercise when
+you arrive, then use your approved work laptop or the organizer-provided lab
+environment. Starters, public sample information and fictional test data are
+provided; you do not need your own application, files or agency datasets.
 
-| I am here to... | Start here |
+## 1. Choose one exercise
+
+The exercises are alternatives, not a sequence. Choose by what you want to learn
+and check that the required access is available in your chosen environment.
+
+| Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
+|---|---|---|---|
+| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | PowerShell 7; Python 3 or approved static server; Azure Static Web Apps scope/plan, GitHub integration and Actions |
+| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Sample-compatible Python/Foundry tooling; approved project/model, tracing, quota and preconfigured CI identity |
+| [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
+| [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) - C#/testing path | Search/filters, regression tests, human review and GitHub CI | Included MVC app, fictional jobs, tests and inactive CI example | Approved sample SDK/runtime; package-feed access; GitHub Actions runner permissions |
+
+**Not sure?** Start with 1 for web development and publishing, or 4 for C# and
+testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
+For 2, ask a coach to confirm the lab's Foundry project/model and CI identity
+are ready; creating tenant infrastructure is not an attendee setup task.
+
+## 2. Open your environment and check shared dependencies
+
+| Your environment | What to do when you arrive |
 |---|---|
-| Participate and follow along | [Participant guide](labs/README.md) |
-| Prepare my laptop | [Prework and readiness check](labs/00-prework.md) |
-| Present this workshop | [Presenter run of show and talk track](presenter-kit/Day2-Track3-Plan.md) |
-| Coach teams or handle blockers | [Instructor guide](instructor-kit/facilitation-guide.md) |
-| Choose one of four exercises | [Exercise chooser](labs/README.md) |
-| Run the copied .NET app | [Starter app](starter-apps/EcologyJobs/README.md) |
-| Repeat the event for another account/state | [Repeat-event checklist](presenter-kit/repeat-event.md) |
-| Understand the guidance behind this design | [Sources and scope](presenter-kit/sources.md) |
+| **Your work laptop** | Use your approved GitHub/Copilot identity and editor. Check tools, network and permissions for your chosen exercise with a coach. Existing Copilot access does not automatically include GitHub repo write access, Azure or Foundry permissions. Use the lab if a dependency cannot be resolved through approved channels. |
+| **Provided lab environment** | Open the organizer's lab link and assigned session. The lab supplies the tools for its offered exercises; use its approved identity/repo/cloud instructions. Your personal files and agency data will not be present or needed. Confirm access in the lab rather than assuming your laptop sign-in carries over. |
 
-## What teams leave with
+**Common to all exercises:** approved GitHub/Copilot access, an editor with the
+appropriate Copilot integration, Git, an approved writable workspace/team repo,
+and network access to GitHub/Copilot and the chosen sample/package sources.
+GitHub Actions permissions are needed where the exercise runs CI or deploys.
+Organizers may supply these through the lab; you do not need to bring your own
+Azure subscription or dataset when an approved lab target is provided.
 
-One working, reviewed application/agent result with before/after evidence and checks;
-a short demo; and a team handoff covering migration or hybrid intent, Copilot
-rollout, governance, cost controls, and an owned 30/60/90-day backlog.
-Use the [team workbook](templates/team-workbook.md) throughout the day.
+Complete the short **[day-of setup check](labs/00-setup.md)** during the opening
+session. Check only your chosen exercise's dependencies, then open its numbered
+guide above. Ask for help after ten minutes blocked; pair on an approved station
+or use the lab rather than spend the day installing tools.
 
-## Choose your customer path
+## 3. Follow your guide and show the result
 
-| Exercise | What you accomplish with GitHub Copilot | Starting point / destination |
-|---|---|---|
-| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) | Plan, generate and review accessible HTML/CSS/JS; publish and update through GitHub Actions | Included minimal site + real attributed USGS snapshot -> Azure Static Web Apps |
-| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) | Customize a real hosted-agent sample, evaluate it, review a PR and automate a release | Official Python/Responses sample + included instruction/evaluation brief -> Microsoft Foundry |
-| [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) | Use **GitHub Copilot upgrade** for guided assessment, plan, changes and validation | Included legacy .NET 8 app + tests -> approved .NET 10 LTS target |
-| [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) | Characterize behavior, add search/filters, review code and automate build/tests | Included MVC app + tests -> reviewed GitHub PR and CI result |
-
-Each guide has prerequisites, numbered steps, copy/paste Copilot prompts,
-expected checkpoints, completion evidence, troubleshooting and cleanup.
-Choose **one**, not all four. Website/Foundry cloud outcomes require approved
-Azure access; local .NET paths do not. No path requires production access.
-The [chooser](labs/README.md) explains readiness and local-only fallbacks.
-ADO migration remains an [optional extension](labs/optional-migration.md), not a
-required cutover.
+Each exercise includes numbered steps, copy/paste Copilot prompts, checks and
+release evidence. Use the [participant guide](labs/README.md) for team roles and
+the [team workbook](templates/team-workbook.md) for observed results and follow-up
+decisions. Use supplied public/sample content, not your own data.
+Cloud access blocked? A local-only result is useful learning, but not a completed
+Azure/Foundry deployment. No path requires production access.
 
 ## The six-hour experience
 
 | Elapsed | Activity |
 |---|---|
-| 0:00-0:35 | Mission framing, rules, and a short Copilot demo |
+| 0:00-0:35 | Choose an exercise, check laptop/lab access, safety rules and short Copilot demo |
 | 0:35-1:00 | Selected exercise: plan and establish baseline |
 | 1:00-1:10 | Break |
 | 1:10-2:00 | Selected exercise: scaffold/build and establish checks |
@@ -67,11 +77,11 @@ required cutover.
 Use approved identities, repositories, Copilot access and either approved public
 data or fictional fixtures for the selected path. Do not bring secrets, resident/applicant records,
 restricted code, or production credentials. Generated output must be reviewed.
-Follow the [public-sector guardrails](labs/00-prework.md#public-sector-rules-of-engagement).
+Follow the [public-sector guardrails](labs/00-setup.md#public-sector-rules-of-engagement).
 AI is assisting software development; this workshop does not implement AI hiring
 or resident-service decisions.
 
-**Legacy-runtime notice:** the exercise preserves .NET 8 as an explicit upgrade
+**Legacy-runtime notice for exercises 3/4:** the starter preserves .NET 8 as an explicit upgrade
 candidate; it is out of support as of November 2026. Local training only, subject
 to organizer approval. See [starter limitations](starter-apps/EcologyJobs/README.md).
 
@@ -79,8 +89,23 @@ to organizer approval. See [starter limitations](starter-apps/EcologyJobs/README
 presenter links above to review the customer experience in GitHub. Keep the repo
 private until redistribution rights/license, approved training runtime, event
 access and public-release review are resolved. No public website or GitHub Pages
-deployment is enabled by this repository. The internal planning deck and
-registrations are not bundled.
+deployment is enabled by this repository.
 The four guides are authored; event-specific Azure/Foundry/OIDC deployment has
 not been executed or certified by writing these instructions. Rehearse the chosen
 cloud sample, account permissions and deployment paths before customer delivery.
+
+## Presenter and coach resources
+
+Attendees do not complete advance setup. Organizers prepare and rehearse the lab,
+cloud resources and access so participants can choose and begin in the room.
+
+| Resource | Purpose |
+|---|---|
+| [Presenter run of show](presenter-kit/Day2-Track3-Plan.md) | Six-hour agenda, talk track and demonstration |
+| [Exercise coaching](presenter-kit/exercise-coaching.md) / [instructor guide](instructor-kit/facilitation-guide.md) | Path-specific checkpoints and safe recovery |
+| [Repeat-event checklist](presenter-kit/repeat-event.md) / [event setup template](events/event-setup.md) | Organizer-only preparation and environment decisions |
+| [Sources and scope](presenter-kit/sources.md) | Published guidance and limitations |
+
+This is a proposed workshop adaptation of published Microsoft/GitHub guidance,
+not an official certification, compliance checklist or mandated hackathon standard.
+ADO migration is an [optional extension](labs/optional-migration.md), not a required cutover.

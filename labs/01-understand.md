@@ -3,8 +3,13 @@
 This is a local building block for [Exercise 4](exercises/04-safe-change-ci.md),
 not a prerequisite for the other three exercises.
 
-**Time:** 25 minutes. **Entry:** prework complete and starter running.
+**Time:** 25 minutes. **Entry:** [day-of setup](00-setup.md) confirmed on your work
+laptop or assigned lab; approved .NET runtime and package-feed access.
 **Exit:** a verified request map, baseline evidence, and one bounded challenge.
+
+Use the [included starter's run instructions](../starter-apps/EcologyJobs/README.md#run-from-the-repository-root-in-powershell)
+to restore/test and launch the app in your chosen environment. No private source
+or data is needed. Confirm six fictional jobs load before continuing.
 
 1. Copy the [team workbook](../templates/team-workbook.md) to an approved workspace.
    Record your chosen scenario, user pain, baseline branch/commit if available,
