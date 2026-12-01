@@ -7,7 +7,7 @@
 A one-day hackathon for state and public-sector teams. Build with GitHub Copilot,
 review the result, and leave with evidence and a practical adoption plan.
 
-[Explore exercises](#1-choose-exercise) | [Day-of setup](labs/00-setup.md) | [Participant guide](labs/README.md) | [Safety](#safety-and-readiness) | [Presenters and coaches](#presenter-and-coach-resources)
+[Explore exercises](#1-choose-exercise) | [Day-of setup](labs/00-setup.md) | [Participant guide](labs/README.md) | [Safety](#safety-and-readiness)
 
 > [!NOTE]
 > **No advance preparation or customer data is required.** Choose an exercise when
@@ -85,9 +85,8 @@ access. **You create a new group, Foundry project and model deployment inside th
 exercise**, with an authorized owner performing grants you cannot make.
 Use Foundry Toolkit with your Azure login to create and save agent versions;
 GitHub CI needs no Azure credentials.
-The [Foundry preparation responsibilities](presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when)
-separate access/policy checks from day-of creation. No cloud resources are
-pre-created. GitHub credentials/Copilot alone do not provide Azure permissions.
+Access and policy checks are separate from day-of creation. No cloud resources
+are pre-created. GitHub credentials/Copilot alone do not provide Azure permissions.
 
 ## 2. Start in three steps
 
@@ -151,30 +150,12 @@ The four guides are authored; event-specific Azure/Foundry/OIDC deployment has
 not been executed or certified by writing these instructions. Rehearse the chosen
 cloud sample, account permissions and deployment paths before customer delivery.
 
-## Presenter and coach resources
-
-Open the **[presenter kit](presenter-kit/README.md)** for the complete set of
-planning, facilitation and coaching guides.
-
-Attendees do not complete advance setup. Organizers verify accounts, permissions,
-policy and installation channels, and rehearse using separate disposable
-resources. Attendees create their own lab resources during the selected exercise;
-presenter preparation does not mean pre-provisioned participant projects.
-
-| Resource | Purpose |
-|---|---|
-| [Presenter run of show](presenter-kit/Day2-Track3-Plan.md) | Adaptable facilitation flow, talk track and demonstration |
-| [Exercise coaching](presenter-kit/exercise-coaching.md) / [instructor guide](instructor-kit/facilitation-guide.md) | Path-specific checkpoints and safe recovery |
-| [Repeat-event checklist](presenter-kit/repeat-event.md) / [event setup template](events/event-setup.md) | Organizer-only preparation and environment decisions |
-| [Sources and scope](presenter-kit/sources.md) | Published guidance and limitations |
-
 <details>
 <summary>Preview the visual workshop guides locally</summary>
 
-After cloning, open `index.html` in a browser.
-Its navigation also opens the presenter and coach pages. GitHub displays HTML
-files as source; use GitHub or your editor's Markdown preview for the linked
-exercise guides.
+After cloning, open `index.html` in a browser. GitHub displays HTML files as
+source; use GitHub or your editor's Markdown preview for the linked exercise
+guides.
 
 </details>
 
