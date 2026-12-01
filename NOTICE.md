@@ -29,7 +29,7 @@ This does not license USGS branding, third-party media or all linked content.
 The separate synthetic fixture is fictional, not USGS observations.
 Refresh and review the public snapshot and its attribution before each event.
 
-The Foundry core uses the current official prompt-agent SDK example as a reference;
-the advanced hosted-agent alternative scaffolds an official sample.
+The Foundry core follows Microsoft's Foundry Toolkit for VS Code Agent Builder
+documentation. The advanced hosted-agent alternative scaffolds an official sample.
 Preserve actual license/notices when bringing sample code into a team repo;
 the workshop input brief alone does not grant rights to every external sample.

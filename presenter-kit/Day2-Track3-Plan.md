@@ -38,9 +38,10 @@ rehearsed supported-runtime variant. Do not advertise a completed runtime upgrad
 
 Exercise 2's smaller prompt-agent core targets **120 minutes + 40 minutes of buffer**
 inside the 160-minute block. It creates resources from scratch, uses offline
-GitHub validation CI and publishes with the attendee's Azure login; automated
-deployment is optional stretch. Rehearse actual installs/provisioning and protect
-the buffer. Preserve this six-hour agenda; do not confuse file CI with agent quality.
+GitHub validation CI and Foundry Toolkit to create/test/save agent versions.
+Automated deployment is optional stretch. Rehearse actual installs/provisioning
+and protect the buffer. Preserve this six-hour agenda; do not confuse file CI
+with agent quality.
 
 ## Six-hour run of show
 
@@ -50,7 +51,7 @@ the buffer. Preserve this six-hour agenda; do not confuse file CI with agent qua
 | 0:15-0:35 / 20 | Lead gives short plan/code/review/check demo while coaches help with approved installs/access. | Create/clone own repo, open guide/Chat and confirm selected dependencies. | After ten minutes blocked, get authorized help, use approved pairing or switch path; no assumed ready-made resources. |
 | 0:35-1:00 / 25 | Open the [exercise chooser](../labs/README.md); coach each guide's plan/baseline step. | Plan selected website/agent/upgrade/app-change outcome with Copilot. | Verified baseline/source/target; small acceptance condition. |
 | 1:00-1:10 / 10 | Break. | Break. | Coaches triage without consuming the next lab. |
-| 1:10-2:00 / 50 | Coach build/assessment, new resource creation and checks; see path matrix. | Build website, create Foundry resources and small prompt-agent scripts, assess upgrade, or characterize app behavior. | Source/resources and acceptance criteria reviewed; restricted owners available for scoped grants. |
+| 1:10-2:00 / 50 | Coach build/assessment, new resource creation and checks; see path matrix. | Build website, create Foundry resources and review agent files, assess upgrade, or characterize app behavior. | Source/resources and acceptance criteria reviewed; restricted owners available for scoped grants. |
 | 2:00-2:45 / 45 | Coach incremental changes and explicit approval of cloud/release steps. | Continue selected guide; get a working increment or reviewed upgrade progress. | Happy path or bounded partial result before lunch; no surprise tenant administration. |
 | 2:45-3:30 / 45 | Lunch. | Lunch. | Do not depend on working lunch to finish. |
 | 3:30-4:10 / 40 | Coach validation, PR review and approved deployment/CI for the selected path. | Complete path evidence, including actual run/endpoint for cloud paths. | No local-only result mislabeled as cloud deployment; disclose gaps. |
@@ -75,7 +76,8 @@ the buffer. Preserve this six-hour agenda; do not confuse file CI with agent qua
 > path now, then a coach can help check its tools and access.
 > No cloud project is waiting for you: your guide creates the resources with
 > Copilot, your Azure login and authorized access assignments. The Foundry core
-> uses simple file-validation CI, not a separate Azure deployment identity.
+> uses Foundry Toolkit to create/test agent versions and file-validation CI, not
+> a separate Azure deployment identity.
 
 > We will use Copilot throughout, including reviewed terminal commands for
 > GitHub and Azure. Manual walkthroughs are there if you prefer them. You still

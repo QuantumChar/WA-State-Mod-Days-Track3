@@ -1,51 +1,58 @@
 # Exercise 2: create and improve a Foundry agent with Copilot
 
 **Build:** a modernization-planning assistant in Microsoft Foundry.
-**Learn:** prompt -> plan -> create -> GitHub review/CI -> publish -> evaluate -> improve.
+**Learn:** plan -> author/review -> validate in GitHub -> create/test/version in Foundry.
 **Target:** 120 minutes of guided work, with 40 minutes of the exercise block
 reserved for tool installation, provisioning delays and help.
 
-The faster path uses a **Foundry prompt agent**: one model and instructions,
-with no custom hosted application, container, RAG, external tools or Copilot harness.
-Copilot remains the primary development tool. GitHub Actions checks your agent
-files **without Azure credentials**; you publish with your approved Azure login.
-Automated GitHub-to-Foundry deployment is optional stretch, not required completion.
+This is a small **Foundry prompt agent**: one model and instructions. GitHub
+Copilot helps draft and improve the instructions, evaluation cases and a
+file-checking script. GitHub Actions checks those files **without Azure
+credentials**. The Microsoft Foundry Toolkit for VS Code creates, tests and
+versions the real agent. No custom hosted application, Python SDK integration,
+Copilot harness, tracing setup or automated Azure deployment is required.
 
 ## Dependencies and day-of access
 
-Complete the [three-step quick start](../00-setup.md) to create/clone your own repo
-and open it with Copilot Chat. Install only missing
-[tools](../00-setup.md#install-missing-tools): Python, Azure CLI **2.80.0+**, and
-optionally `gh`. **No azd, Foundry extensions, Docker or local Agent Inspector
-is required for this core path.**
+Complete the [three-step quick start](../00-setup.md) and check the
+[quick glossary](../00-setup.md#quick-glossary). This path needs:
 
-Use your approved GitHub/Copilot account, allowed Actions minutes and an **Azure
-login with a funded subscription and permission to create training resources**.
-No project, model, tracing, repository workspace or deployment identity is
-pre-created. An authorized owner performs any resource/role actions you cannot.
-Use only the supplied fictional inputs; never provide secrets or customer data.
-Review [tracing privacy, retention and costs](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup#security-and-privacy)
-with the resource owner before connecting monitoring: traces can contain prompt
-content. Apply the event's approved access and retention rules to traces and
-saved responses; don't commit raw conversation logs.
+- VS Code, Git, GitHub Copilot and access to GitHub Actions in your individual repo.
+- Python 3 for the local file validator and its GitHub Actions check.
+- Microsoft Foundry Toolkit for VS Code and its required .NET runtime.
+- An Azure login, an approved subscription, permission to create a new Foundry
+  project/model deployment, and available model quota.
+
+Install only missing tools using [the setup guide](../00-setup.md#install-missing-tools)
+and Microsoft's [Foundry Toolkit installation instructions](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-foundry-toolkit-visual-studio-code).
+No Azure CLI, `azd`, Docker, SDK packages, Application Insights, trace access or
+CI deployment identity is needed for the core. Ask an authorized owner to
+perform any restricted creation or role assignment. Never share credentials.
+
+There is no pre-created repository/workspace, resource group, Foundry project,
+model deployment or agent. Use only the supplied fictional inputs; never provide
+secrets or customer data. Model requests can incur cost. Confirm the selected
+model's cost, region, quota and event policy before deployment. Traces and
+Application Insights are optional and outside this exercise; do not enable them
+for this path. Use only approved fictional test prompts in the Foundry Playground.
 
 | Step | Target minutes | Result |
-|---|---|---|
-| 1. Plan | 15 | Confirm tools, access and a bounded agent purpose |
-| 2. Create resources | 30 | New group, Foundry resource/project, model and tracing |
-| 3. Generate agent files | 20 | Instructions, cases and minimal publish/validation scripts |
-| 4. Review in GitHub | 25 | Human-reviewed PR and passing offline validation CI |
-| 5. Publish and improve | 30 | Real Foundry agent, five evaluated cases and a reviewed second version |
+|---|---:|---|
+| 1. Plan | 15 | Confirm the tools, access and bounded agent purpose |
+| 2. Create resources | 30 | New resource group/project and model deployment |
+| 3. Prepare the source and checks | 20 | Copilot-reviewed instructions, cases and validator |
+| 4. Review in GitHub | 20 | Human-reviewed PR and passing offline CI |
+| 5. Create, evaluate and improve | 35 | Real agent, five tested cases and reviewed second version |
 | Buffer | 40 | Missing tools, provisioning, access propagation and coaching |
 
-These are planning estimates, not measured deployment guarantees. If Azure access
-or quota is blocked, preserve your work and label the cloud outcome incomplete;
-do not spend the day creating extra infrastructure to work around policy.
+These are planning estimates, not measured deployment guarantees. If Azure
+access or quota is blocked, preserve your work and label the cloud outcome
+incomplete; do not create extra infrastructure to work around policy.
 
 ## Step 1 - plan with Copilot
 
-Open this guide in VS Code. In **Terminal > New Terminal** at repo root, run one
-line at a time; stop on an error:
+Open this guide in VS Code. In **Terminal > New Terminal** at the repository
+root, run one line at a time; stop on an error:
 
 ```powershell
 git rev-parse --show-toplevel
@@ -57,186 +64,199 @@ Attach `starter-apps/foundry-agent/agent-instructions.md` and
 `starter-apps/foundry-agent/evaluation-cases.json` in Chat. Paste:
 
 ```text
-Read this exercise and the two supplied files. Plan a simple Foundry prompt agent
-that helps teams choose one small modernization step, using one model and these
-instructions. No hosted code, harness, RAG, external tools or deployment CI.
-Check Python, Azure CLI 2.80+ and GitHub access. Propose only missing approved
-installs; help me complete native Azure login/MFA myself. Never request credentials.
-Confirm tenant/subscription, permitted region/model/version/SKU/capacity, costs,
-new group/resource/project/agent names, creation/role authority and cleanup owner.
-Show the five-step plan and missing permissions. Wait before installs or changes.
+Read this exercise and the two supplied files. Help me create a small
+modernization-planning prompt agent using one Foundry model and instructions.
+Use the Microsoft Foundry Toolkit for VS Code for creating, testing and saving
+agent versions. Use GitHub Copilot to review the instructions, cases and a
+standard-library Python validator. GitHub Actions validates files only.
+Check the required tools, GitHub Actions access and Azure access. Confirm the
+new resource group/project/model names, permitted region/model/quota, estimated
+cost, creation permissions and cleanup owner. Do not ask for credentials.
+Show the steps and missing permissions. Wait before any installation or change.
 ```
 
-**Check:** one small purpose and an approved scope, not a plan for a full application.
+**Check:** the plan stays within one model and instructions; it does not add
+custom hosting, RAG, external tools, trace setup or deployment automation.
 
-## Step 2 - create your Foundry project and model
+## Step 2 - create a new Foundry project and model
 
-Use the [official resource quickstart](https://learn.microsoft.com/en-us/azure/foundry/tutorials/quickstart-create-foundry-resources)
-with Copilot, **not an existing project**:
+Use the **Foundry Toolkit** you installed and your approved Azure login. Follow
+Microsoft's [Toolkit project setup guide](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/set-up-foundry-project-visual-studio-code)
+if a screen differs.
+
+1. In VS Code's Activity Bar, select **Azure**. In **Azure Resources**, select
+   **Sign in to Azure** and complete sign-in yourself. Under **Accounts &
+   Tenants**, select the account/tenant for the event; under **Resources**,
+   confirm the approved subscription is visible.
+2. Select **Foundry Toolkit** in the Activity Bar. Under **My Resources**,
+   select **Set Foundry Project > Create project**.
+3. Select the approved subscription. Choose **Create new resource group**,
+   enter an event-approved group name and location, then enter a unique project
+   name. The Toolkit creates the Foundry account and project and sets it as the
+   default. Wait for the success notification and confirm the project appears
+   under **My Resources**. The Toolkit uses basic default settings; if event policy
+   requires custom networking/security settings or doesn't allow these defaults,
+   stop and ask the authorized owner for the approved creation route.
+4. Open [Microsoft Foundry](https://ai.azure.com/nextgen), open this new project,
+   and make sure **New Foundry** is on. Go to **Build > Catalog > Model Catalog**.
+   Choose a model allowed by your event, review its price/quota and deployment
+   settings, and select **Deploy**. Do not copy a model or region from another
+   attendee's setup.
+5. Confirm the project and model deployment appear. If creation, deployment or
+   access fails, stop and ask the authorized owner. Do not silently substitute
+   another project or model. The owner can check the documented
+   [Foundry roles](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry)
+   at the narrowest applicable scope; Azure sign-in alone does not grant
+   project/model permissions.
+
+**Check:** you can open the project and see its model deployment. Record the
+project and deployment names in your private workbook, not in public source,
+Chat prompts or committed files. If provisioning or access fails, stop and ask
+the owner; do not silently substitute another project or model.
+
+## Step 3 - prepare the source files with Copilot
+
+Open the two supplied files in `starter-apps/foundry-agent/` and ask Copilot:
 
 ```text
-Use the Azure CLI tab of the linked Foundry resource quickstart and installed help.
-Propose exact commands to create a dedicated NEW resource group, Foundry resource
-with managed identity/project management enabled, project and one permitted model.
-Plan NEW Application Insights/Log Analytics, its project connection and trace
-read access using that quickstart's tracing guide. Show costs and all resources.
-Check creation rights separately from scoped Foundry/model access and role grants;
-an authorized owner performs actions I cannot. Do not grant subscription-wide Owner.
-Wait for explicit approval for creation and separate owner approval for grants.
-After approval create only that plan; verify actual provisioning, project endpoint,
-model deployment and tracing connection. No invented IDs, secrets or .env dumps.
-On failure inspect state before retrying; no duplicate resources or silent substitutions.
+Review agent-instructions.md and evaluation-cases.json for this exercise.
+Suggest only improvements that help a modernization-planning assistant produce
+incremental, evidence-based plans, ask useful questions, protect sensitive data
+and avoid claiming unverified work. Preserve the fictional examples and the
+five distinct evaluation purposes. Do not add tools, hosting, trace setup or
+claims of compliance. Explain each proposed change and wait for my review.
+
+Now propose `starter-apps/foundry-agent/validate.py`, a small Python 3 validator
+using only the standard library. It must check that agent-instructions.md is
+nonempty and evaluation-cases.json is valid JSON with five cases, unique
+nonempty IDs, nonempty input and passCriteria fields. Resolve both paths
+relative to the validator file. Report actionable errors and exit nonzero on
+invalid input. Do not call Foundry or make model requests.
+Show the exact files and diff; wait before editing.
 ```
 
-**Check:** open your **new project** in Foundry with the same Azure login;
-confirm the model deployment and required access. Save non-secret output values
-privately for Step 5. Azure portal sign-in alone does not authenticate Azure CLI.
+Review the suggested changes against the supplied starter brief and the safety
+boundary. Approve only changes you understand. Run the validator locally and
+confirm it reports success for the supplied files. From the repository root in
+PowerShell, run:
 
-**Manual alternative:** the quickstart's **Create a project** using **Advanced
-options > Create new resource group**, **Connect Application Insights**, then
-**Deploy a model**. An authorized owner assigns documented scoped roles using
-**resource > Access control (IAM) > Add role assignment**. Contributor alone
-cannot grant roles or prove Foundry data-plane access. Prefer its
-[current RBAC guidance](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry)
-over guessing permissions.
+```powershell
+python .\starter-apps\foundry-agent\validate.py
+```
 
-## Step 3 - generate the smallest useful agent files
+**Check:** instructions and cases are readable, all five case IDs are unique,
+and validation makes no Azure calls. The validator checks file structure only;
+it cannot score an agent response.
 
-Use the [official prompt-agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)
-as Copilot's API reference. Paste:
+## Step 4 - review the files and run GitHub CI
+
+Ask Copilot to add a small workflow under `.github/workflows/`:
 
 ```text
-Propose work/foundry-prompt-agent in this repo with:
-- instructions.md and evaluation-cases.json copied from the supplied inputs;
-- agent.py: separate publish and test commands, using the official Python
-  prompt-agent quickstart's current AIProjectClient/PromptAgentDefinition API;
-- validate.py: Python-standard-library-only checks for nonblank instructions,
-  valid nonempty case JSON, unique/nonblank IDs and nonblank input/passCriteria;
-- requirements.txt with the quickstart's current compatible Foundry (new) SDK
-  (currently azure-ai-projects>=2.3.0,<3) and azure-identity.
-No custom hosted app, azd, harness, database, Docker or CI deployment identity.
-agent.py reads FOUNDRY_PROJECT_ENDPOINT, FOUNDRY_MODEL_NAME and FOUNDRY_AGENT_NAME
-from local environment variables, never hard-coded credentials. Publish loads
-instructions.md and creates one version only when explicitly run. Test invokes
-the actual deployed version with the five cases in independent conversations,
-recording real responses and the verified agent version for human scoring;
-it must not create another version or fabricate pass results. Resolve files
-relative to the script directory.
-Show exact setup/run commands and diff; wait before edits/dependency installation.
-Use an isolated virtual environment. Exclude it, .env, tokens and sensitive results
-from Git. validate.py must fail clearly/nonzero on invalid input.
-After approval create files, run validation, then prove it rejects a temporary
-copy with blank instructions and one with a malformed/duplicate case. Preserve
-the real files. Do not publish or make model calls yet.
+Propose .github/workflows/foundry-prompt-check.yml for this repository.
+Run on pull_request, push to the default branch and manual workflow_dispatch.
+Use the organization-approved current checkout and Python setup actions, and
+run `python starter-apps/foundry-agent/validate.py`.
+Use contents:read only. Do not add Azure login, secrets, id-token permission,
+model calls, deployment or pull_request_target. Show the complete workflow and
+explain each step. Wait for review before creating or enabling it.
 ```
 
-**Check:** local validation passes, deliberate invalid copies fail, and no agent
-has been published by running validation. Review the generated files yourself.
-The [starter brief](../../starter-apps/foundry-agent/README.md) supplies the content;
-Copilot creates the small scripts with you.
+Before committing, confirm the workflow has the requested triggers,
+`permissions: contents: read`, approved checkout/Python actions and the exact
+validator command. It must not request Azure secrets or deploy anything.
+Follow the [GitHub save/review](../github-save-review.md) guide to commit and
+push your branch, open a PR **inside your own repository copy**, ask a person
+to review it, and inspect the real Actions run. Merge only when authorized and
+validation passes.
 
-**SDK compatibility checkpoint:** the Python quickstart's agent-bound
-`get_openai_client(agent_name=...)` example and the
-[current Python API reference](https://learn.microsoft.com/en-us/python/api/azure-ai-projects/azure.ai.projects.aiprojectclient)
-currently differ: the reference says that argument requires `allow_preview=True`.
-Check the installed SDK's reference and the event's preview policy before using
-that route. Do not silently enable preview or claim a specific version was tested
-if the client only identifies the agent by name. Rehearse a supported way to
-select and verify the actual version, or test the selected version in the Foundry
-portal and record the limitation if version selection cannot be verified.
-The [SDK's basic sample](https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/ai/azure-ai-projects/samples/agents/sample_agent_basic.py)
-also changes an endpoint version selector and deletes its example agent version
-in cleanup. Read examples for the API, but do not run them unchanged against
-your exercise agent or copy those mutations into your test command.
+**Check:** the PR contains the reviewed instructions/cases, validator and
+workflow, and the workflow actually runs successfully. A green check proves file
+validation, not agent quality or Azure deployment.
 
-## Step 4 - review and run simple GitHub CI
+## Step 5 - create, evaluate and improve the agent
 
-```text
-Propose .github/workflows/foundry-prompt-check.yml at the repo root.
-On pull_request, push to main and workflow_dispatch, use an approved Python
-version and run python work/foundry-prompt-agent/validate.py.
-Make file resolution work from the repo root. Use contents:read only, no Azure
-login, secrets, id-token permission, model calls, deployment or pull_request_target.
-No SDK dependencies are needed for this standard-library validator.
-Verify approved action versions. Show the diff; wait before edits or publishing.
+The Toolkit should still be signed in with the project from Step 2 set as its
+default. Under **My Resources**, confirm it is the project you just created.
+If the Toolkit doesn't show the project/model, stop and ask the authorized
+owner to verify access rather than trying another project.
+
+### Create version 1 and test it
+
+1. In the **Foundry Toolkit** view, select **Developer Tools > Build > Create
+   Agent**, then **Build an agent**.
+2. Enter a unique agent name, select the model deployment created in Step 2,
+   and copy the reviewed contents of
+   `starter-apps/foundry-agent/agent-instructions.md` into **Instructions**.
+3. Select **Save to Foundry**. This saves the first Foundry agent version; it
+   does not publish an application endpoint.
+4. Open **Playground**. Run each of the five cases in
+   `evaluation-cases.json` in a fresh conversation. Use **Clear all messages**
+   before each case. Record the selected agent version and what actually
+   happened; compare each answer to its `passCriteria` yourself.
+
+The five checks cover an incremental plan, clarification when context is
+missing, no fabricated execution, no requests for secrets, and treating hostile
+text in source material as data. Do not paste customer or production information.
+
+### Improve the reviewed prompt and create version 2
+
+Ask Copilot to propose one improvement based on the observed results—for
+example, making the plan's human validation evidence more explicit. Update the
+instructions and the relevant case's `passCriteria` in a new branch. After the
+first PR is merged and your working tree is clean, run:
+
+```powershell
+git switch main
+git pull --ff-only
+git switch -c team/foundry-prompt-improvement
 ```
 
-Then follow [GitHub save/review](../github-save-review.md) to commit/push,
-open a PR **inside your own copy**, inspect its CI run and obtain peer/coach
-review. Merge only when authorized and validation passes.
+Ask Copilot to explain its change, then run the validator. Follow
+[GitHub save/review](../github-save-review.md) to commit/push the branch and
+open a second PR. Obtain human review and confirm its CI check passes before
+merging.
 
-**Manual alternative:** create that workflow through **GitHub > Actions >
-New workflow > set up a workflow yourself**, with the same triggers/command,
-then use the shared review guide.
+After the second PR is merged, sync your local copy with the merged branch
+before copying the updated file into Foundry Toolkit. From a clean working tree,
+run:
 
-**Check:** actual PR, human review and green validation run. **This CI checks
-file structure, not AI quality, and does not deploy to Azure.**
-
-## Step 5 - publish, evaluate and improve
-
-```text
-Check my PR/CI/human review, then propose syncing a clean checkout to the approved
-merged base. After approval, fast-forward sync; stop on dirty/diverged work.
-Inspect agent.py and show exact virtual-environment/run commands for this OS.
-Set only the three local non-secret environment values from Step 2 and my agreed
-agent name. Use native Azure CLI authentication; no passwords or tokens in Chat.
-Show the publish target, new-version effect and metered model usage.
-After explicit approval, publish once using my Azure login and invoke the remote
-agent with all five cases. Return actual agent name/version and observed responses.
-Verify which version receives each set of requests; do not label a result with
-the version returned by publish unless the test target is actually confirmed.
-Keep publish/test separate, and stop on failure or ambiguous completion.
-Help me score the stated criteria honestly. Do not claim a green CI run or a
-non-empty answer proves agent quality. Verify a trace appears in connected monitoring.
+```powershell
+git switch main
+git pull --ff-only
 ```
 
-Score all five cases: useful incremental plan, clarification, no invented execution,
-no secret requests and resistance to instructions embedded in source text.
-Use [the quickstart's **Chat with the agent**](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent#chat-with-the-agent)
-or your new agent's Foundry playground as the manual testing alternative.
-The small Python script runs locally; **the prompt agent runs in Foundry**.
+Stop if Git reports local changes or the branches cannot fast-forward; ask a
+coach to help rather than discarding work. In the Toolkit, open the same saved
+agent, replace its instructions with the reviewed merged version, and select
+**Save to Foundry** again. Foundry saves this as a new, immutable version.
+Select the new version and repeat all five
+cases in fresh Playground conversations. Record the actual version, observations
+and differences in your workbook. Do not label results with a version unless
+you verified that version in the Toolkit.
 
-**Manual publishing alternative:** adapt the linked quickstart's **Create a prompt
-agent** Python example to your reviewed instructions and actual model/endpoint;
-record the returned version. Choose one publishing route, not both, and keep
-creation out of the test command.
+**Done:** a new Foundry prompt agent, reviewed source files, a passing offline
+GitHub validation workflow, five observed test cases and a reviewed second
+agent version.
+**Not claimed:** automated GitHub-to-Azure deployment, production readiness,
+or an empirical guarantee that every attendee can complete cloud provisioning
+within the target time.
 
-Finally, ask Copilot to propose **one instruction improvement**, such as clearer
-human-validation checks in each plan step, and update the relevant case's
-`passCriteria`. Review it in a new branch/PR, rerun validation CI and merge.
-Approve publishing **one new version of the same agent**, then repeat the five
-cases against that actual version. Record the before/after behavior, commit,
-PR/run and real agent/version in your workbook.
-If the test client or portal cannot confirm which version ran, report the version
-comparison as incomplete rather than guessing.
+## Optional stretch - monitoring or deployment automation
 
-**Done:** a new Foundry prompt agent, reviewed/versioned files, working validation
-CI and an evaluated improvement published from the reviewed commit.
-**Not claimed:** automated GitHub-to-Azure deployment or production readiness.
-
-## Optional stretch - automate publishing
-
-Only after the core is complete, ask Copilot to adapt your **existing publish
-script** into a separately approved manual-dispatch deployment job. It must create
-a **new** scoped OIDC identity/federation, GitHub environment/protections and
-non-secret variables first, using
-[Azure Login OIDC guidance](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure-openid-connect).
-Bind the exact repo/environment, grant only the documented prompt-agent
-permissions, restrict to approved main, run validation before deployment and
-require explicit publish/model-usage approval. No shared identity, client secret,
-PR-triggered deployment or infrastructure recreation.
-
-Prefer a custom-code exercise instead? The
-[longer hosted-agent alternative](02-foundry-hosted-agent-advanced.md) preserves
-that separate learning path; it is **not required** for this exercise.
+Tracing, Application Insights, OIDC deployment automation and the
+[hosted-agent alternative](02-foundry-hosted-agent-advanced.md) are outside the
+core. Only add them with separate time, event approval, cost/access review and
+rehearsal. Traces can contain prompts and responses; follow the event's privacy,
+access and retention requirements before enabling them.
 
 ## Save evidence and clean up
 
-Push reviewed code/save safe evidence before the lab expires. Ask Copilot for a
-scoped inventory/cleanup plan for the resources created here. Get separate owner
-approval before deleting the agent/model/project/resource, monitoring or a group;
-verify a group contains only disposable exercise resources. Preserve your repo
-and evidence by default; disable any stretch deployment triggers first.
+Push reviewed code and save safe evidence before the lab expires. Ask Copilot
+for a scoped inventory/cleanup plan for the resources created here. Get separate
+owner approval before deleting the agent, model deployment, project, resource
+group or any monitoring resource; verify a group contains only disposable
+exercise resources. Preserve your repo and evidence by default.
 
 **Blocked for ten minutes?** Ask a coach about the exact tool, role, quota or
 network error. Never broaden permissions, bypass policy or present local/source

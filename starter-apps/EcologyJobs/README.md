@@ -64,9 +64,9 @@ access. It does not provide authentication or isolate users on the same machine.
 | `EcologyJobs.Tests\WorkshopBaselineTests.cs` | Baseline persistence and invalid-input tests |
 
 Start with the [participant guide](../../labs/README.md).
-[Exercise 4](../../labs/exercises/04-safe-change-ci.md) adds title search/region
-filtering and CI; [Exercise 3](../../labs/exercises/03-dotnet-upgrade.md) is the
-separate guided runtime-upgrade path. Neither requires completing the other.
+[Optional Labs 01-03](../../labs/01-understand.md) explore a local feature;
+[Exercise 3](../../labs/exercises/03-dotnet-upgrade.md) is the guided
+runtime-upgrade path and does not require the optional labs.
 This starter has not already been upgraded.
 No live hiring, applicant screening, eligibility decisions, cloud deployment,
 or real migration is performed by this starter.

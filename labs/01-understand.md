@@ -1,7 +1,6 @@
 # Lab 01: understand before changing
 
-This is a local building block for [Exercise 4](exercises/04-safe-change-ci.md),
-not a prerequisite for the other three exercises.
+This is an optional .NET reference lab, not a prerequisite for the four exercises.
 
 **Time:** 25 minutes. **Entry:** [day-of setup](00-setup.md) confirmed on your work
 laptop or assigned lab; approved .NET runtime and package-feed access.
@@ -33,8 +32,8 @@ or data is needed. Confirm six fictional jobs load before continuing.
    Record what persisted and where. No search or region filter exists yet.
 3. Use the prompt below. Inspect the referenced files yourself and correct at
    least one assumption or document that you verified the explanation.
-4. Confirm Exercise 4's title-search/region-filter scope. If you intended another
-   path, return to the [chooser](README.md) instead of completing these local labs.
+4. Confirm the optional title-search/region-filter scope. For a numbered exercise,
+   return to the [chooser](README.md).
    Write scope, non-goals, and acceptance checks before asking for edits.
 
 ```text

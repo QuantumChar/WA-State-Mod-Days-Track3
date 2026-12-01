@@ -149,8 +149,9 @@ same checks/review and deployment approval.
 
 Merge only if authorized and required checks/approvals pass. For the website,
 merging to its deployment branch can publish content. For the Foundry path,
-core CI validates files only; publishing is a separate approved local command
-using the attendee's Azure login. Only optional automated deployments use a
+core CI validates files only; Foundry Toolkit uses the attendee's Azure login
+to create and save agent versions. This does not publish an application endpoint.
+Only optional automated deployments use a
 separately created OIDC identity/environment and approved manual dispatch.
 For local .NET paths, the quality workflow only builds/tests; it does not deploy.
 

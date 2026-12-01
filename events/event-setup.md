@@ -18,10 +18,10 @@ paths use public/sample content or fictional fixtures, not attendees' private da
 | Work laptop route | Approved editors/Copilot, Git, package sources, network and path-specific runtimes; no unapproved installation workaround |
 | Lab route | Blank individual session with GitHub credentials and Copilot license; inventory editor/Git/runtime tools and approved setup channels, not a pre-created repo/workspace |
 | GitHub/Copilot access | Approved account can use the public template to create its own repo; approved visibility, private Actions limits/budget, PR/reviewer access and runners |
-| Copilot-led tooling | Local file/terminal tools, optional gh, az for cloud creation and Python for the Foundry core; no azd/Inspector required; CLI sign-in verified separately |
-| Supplied content | Reviewed public snapshot/attribution, fictional fixtures, official agent sample/version and evaluation inputs |
+| Copilot-led tooling | Local file/terminal tools, optional gh, Python validator and Foundry Toolkit/.NET runtime for Exercise 2; Azure CLI only for Exercise 1; no azd/Inspector required |
+| Supplied content | Reviewed public snapshot/attribution, fictional fixtures, agent instructions and evaluation cases |
 | Website publication | Authorized funded subscription, permitted creation scope/plan, integration/public-content approval and cleanup owner; group/site/workflow created during exercise |
-| Foundry/CI | Use the [preparation responsibility matrix](../presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when): new group/project/model/tracing and scoped grants; core CI validates files without Azure credentials, publishing uses attendee Azure login; OIDC identity/environment only for optional stretch |
+| Foundry/CI | Use the [preparation responsibility matrix](../presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when): new group/project/model and scoped access; attendees create/test/version in Foundry Toolkit; core CI validates files without Azure credentials; OIDC only for optional stretch |
 | .NET training | Approval for legacy .NET 8 or rehearsed supported variant; SDKs/runtimes and package feeds |
 | Day-of flow | Opening 35 minutes for choice, access confirmation and short demo; access coaches handle blockers |
 | Beginner route | Same template-copy/clone/open/Chat flow in every environment; PRs and workflows target the attendee's copy, never upstream |

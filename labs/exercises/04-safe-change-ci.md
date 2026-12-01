@@ -1,11 +1,14 @@
-# Exercise 4: modernize a workflow with tests and GitHub CI
+# Retired exercise: modernize a workflow with tests and GitHub CI
 
-**Choose this for:** customers learning safe code change, tests, Copilot review
+This guide is retained as optional reference, not a selectable workshop path.
+The current [Exercise 4 is the WA public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md).
+
+**Reference use:** learning safe code change, tests, Copilot review
 and pull-request quality automation before adopting cloud deployment.
 **Build:** title search/region filtering in the copied MVC app, with regression
 tests and a GitHub Actions build/test workflow.
 **Finish:** a working change, human-reviewed PR and a successful relevant CI run.
-This is a full customer path, not a requirement to first finish Exercises 1-3.
+This retired guide is not a requirement for any current exercise.
 
 Use the copied [EcologyJobs app](../../starter-apps/EcologyJobs/README.md).
 It has fictional jobs, SQLite applied-state persistence and baseline tests.
@@ -73,11 +76,14 @@ applied markers and anti-forgery handling. Keep edits in a small reviewable diff
 **Check:** one real query works before lunch. Do not add a new framework,
 live data source, authentication system or cloud deployment.
 
-## Step 4 - validate, review and add CI (40 minutes after lunch)
+## Step 4
 
-Spend the first 20 minutes running the acceptance matrix in Lab 03, especially
-case/whitespace, combined filters, unknown region, empty results and persistence.
-Record actual results, not just expected values.
+**Add GitHub CI after Lab 03 (20 minutes).**
+
+First complete Lab 03, including its 20-minute post-lunch validation and
+evidence review. Then return here for this final 20-minute CI block; do not
+repeat the Lab 03 acceptance checks. If Lab 03 is incomplete, record which
+behavior remains unverified before continuing.
 
 Then open `templates\workflows\dotnet-quality.yml.example` with Copilot:
 
@@ -130,8 +136,9 @@ branch policy just to merge a workshop PR.
 
 Show one successful filter, the saved state after reload, the focused test,
 one human-reviewed Copilot suggestion, and the actual PR/CI result.
-Use [Lab 04](../04-adopt.md) and the [workbook](../../templates/team-workbook.md)
-for common adoption/demo time; do not add more features.
+Now use [Lab 04](../04-adopt.md) and the
+[workbook](../../templates/team-workbook.md) for common adoption/demo time; do
+not add more features or leave the CI path unfinished to start Lab 04.
 
 If CI was blocked, record "local behavior complete; hosted CI blocked" with the
 actual cause. A local `dotnet test` run is not proof GitHub Actions succeeded.

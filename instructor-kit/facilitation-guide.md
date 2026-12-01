@@ -11,23 +11,25 @@ count, and a showcase timekeeper. One coach per two or three teams is a suggeste
 planning ratio, not a Microsoft requirement. Small events can combine roles.
 Agree who handles platform/security questions that cannot be decided in the room.
 
-Rehearse the full attendee journey from a blank session: create a repository
-from the public template under the attendee's account, clone/open that copy,
+Rehearse the full attendee journey from a blank session: for paths 1-3 create a
+repository from the public template; for path 4 create a public fork of the
+linked WA repository under the attendee's account. Clone/open that copy,
 run its starter, get a Copilot response, complete checks and the specified
 release outcome, and deliver the four-minute demo.
 Have a separate presenter copy so demonstration edits do not pre-solve the team starter.
 Confirm the unsupported .NET 8 training decision and approved installation route,
 plus cloud creation/role authority and permitted scope before opening the room.
 There is **no attendee advance preparation** or pre-created repo/workspace,
-resource group, Foundry project/model, tracing, CI identity or workflow.
+resource group, Foundry project/model, CI identity or workflow.
 Blank labs provide GitHub credentials and a Copilot license; inventory tools and
 approved setup channels separately. Organizers rehearse new resource creation in
 separate disposable scopes; attendees create their own resources inside the guides.
 Keep an authorized owner available for restricted role/identity actions.
 The smaller Foundry core targets 120 minutes plus 40 minutes of buffer within
-the exercise block. It uses a prompt agent, offline file-validation CI and approved
-publishing with the attendee's Azure login. OIDC deployment/custom hosting is
-optional, not a core blocker. Rehearse timing and label unfinished outcomes honestly.
+the exercise block. It uses Foundry Toolkit for agent creation/testing/versioning,
+offline file-validation CI and the attendee's Azure login. OIDC deployment/custom
+hosting is optional, not a core blocker. Rehearse timing and label unfinished
+outcomes honestly.
 Attendees create their individual copy and choose an exercise on arrival.
 Have the shared [day-of setup check](../labs/00-setup.md) open for both work
 laptops and lab sessions. No customer datasets, files or source code are needed.

@@ -1,10 +1,8 @@
 # Lab 03: modernize one useful slice
 
-**Time:** 45 minutes before lunch + 20 after lunch; Exercise 4 uses the remaining
-20 minutes of its post-lunch block for CI.
+**Time:** 45 minutes before lunch + 20 minutes after lunch.
 **Entry:** scope and safety net agreed. **Exit:** working change with reviewed evidence.
-This walkthrough is the local feature work for [Exercise 4](exercises/04-safe-change-ci.md).
-Other teams follow their selected numbered exercise instead.
+This is optional .NET reference material. Teams follow their selected numbered exercise instead.
 
 ## 1. Plan before editing (10 minutes)
 
@@ -95,5 +93,4 @@ your team's reviewed changes if permitted; do not run `git add .` indiscriminate
 
 Stop adding features. Stretch ideas belong in the backlog until this slice is done.
 No cloud deployment or production readiness is implied by passing these checks.
-
-Next: [Lab 04](04-adopt.md).
+This completes the optional local work. Use [Lab 04](04-adopt.md) in the shared closing block.

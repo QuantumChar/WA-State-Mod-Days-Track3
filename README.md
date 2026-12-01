@@ -1,8 +1,8 @@
 # Mission-led app modernization with GitHub Copilot
 
 **A one-day, six-hour hackathon for state and public-sector teams.**
-Choose one Copilot-led exercise: publish a public-data website, build and release
-a Foundry agent, upgrade a .NET app, or modernize a workflow with tests and CI.
+Choose one Copilot-led exercise: publish a public-data website, create and version
+a Foundry agent, upgrade a .NET app, or improve a public-service assistant.
 Leave with one evidenced result and a practical adoption plan.
 
 **No advance preparation or customer data is required.** Choose an exercise when
@@ -17,16 +17,17 @@ Choose by what you want to learn; each guide lists its requirements.
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
 | [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | Install PowerShell 7, Python/static server and Azure CLI; authorized Azure subscription to create the group/site and GitHub integration/Actions |
-| [2. Foundry agent + GitHub review/CI](labs/exercises/02-foundry-agent-cicd.md) - focused AI/DevOps path | Prompt agent, reviewed files, offline validation CI and an evaluated second version | Supplied instructions/five cases; Copilot generates small scripts using the official SDK guide | Python, Azure CLI 2.80+, Actions access and authorized Azure creation/model quota; no azd, custom hosting or CI deployment identity required |
+| [2. Foundry agent + GitHub review/CI](labs/exercises/02-foundry-agent-cicd.md) - focused AI/DevOps path | Prompt agent, reviewed files, offline validation CI and an evaluated second version | Supplied instructions/five cases; Copilot helps author/review them, and Foundry Toolkit creates/tests versions | Python validator, Foundry Toolkit for VS Code/.NET runtime, Actions access and authorized Azure creation/model quota; no Azure CLI, SDK, custom hosting or CI deployment identity |
 | [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
-| [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) - C#/testing path | Search/filters, regression tests, human review and GitHub CI | Included MVC app, fictional jobs, tests and inactive CI example | Approved sample SDK/runtime; package-feed access; GitHub Actions runner permissions |
+| [4. Washington public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) - Copilot and AI prototype path | Review and improve a mock constituent-services example; test and open a PR | Separate fork of Sean Gayle's hackathon use cases; WA license-renewal mock | Your own GitHub fork, Python 3.11+ and approved package-feed access; no Azure for core |
 
-**Not sure?** Start with 1 for web development and publishing, or 4 for C# and
-testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
+**Not sure?** Start with 1 for web development and publishing, or 4 for a
+mock public-service assistant. No Azure access? Choose 4, or 3 if its sample runtime is approved.
 For 2, use your Azure login and confirm permission to create resources and assign
-access. **You create the group, Foundry project/model and tracing inside the
+access. **You create a new group, Foundry project and model deployment inside the
 exercise**, with an authorized owner performing grants you cannot make.
-Publish with your Azure login; GitHub CI needs no Azure credentials.
+Use Foundry Toolkit with your Azure login to create and save agent versions;
+GitHub CI needs no Azure credentials.
 The [Foundry preparation responsibilities](presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when)
 separate access/policy checks from day-of creation. No cloud resources are
 pre-created. GitHub credentials/Copilot alone do not provide Azure permissions.
@@ -44,7 +45,8 @@ Copilot checks only your selected path; expandable installation instructions
 cover missing tools. Coaches help with authorized setup/access.
 Detailed clicks, dependencies and troubleshooting are expandable help, not
 additional required steps. Everyone uses supplied samples, not personal files.
-No pre-created repository, workspace, project or deployment identity is needed.
+Exercise 4 uses a separate fork and its own setup instructions instead of the
+workshop template. No pre-created repository, workspace, project or deployment identity is needed.
 Each attendee works in their
 own copy (called the **team repo** in the exercises); PRs and Actions stay there.
 GitHub credentials/Copilot licensing do not imply an installed editor, Git,
@@ -59,6 +61,7 @@ walkthroughs remain clearly labeled alternatives. Use GitHub CLI (`gh`) or
 approved connected tools for Copilot-driven PRs/runs; use browser alternatives
 if those tools are unavailable. A prompt never replaces sign-in, permissions
 or human approval.
+New to Git or cloud terms? Use the [quick glossary](labs/00-setup.md#quick-glossary).
 Use the [participant guide](labs/README.md) for team roles and
 the [team workbook](templates/team-workbook.md) for observed results and follow-up
 decisions. Use supplied public/sample content, not your own data.
@@ -96,7 +99,7 @@ Follow the [public-sector guardrails](labs/00-setup.md#public-sector-rules-of-en
 AI is assisting software development; this workshop does not implement AI hiring
 or resident-service decisions.
 
-**Legacy-runtime notice for exercises 3/4:** the starter preserves .NET 8 as an explicit upgrade
+**Legacy-runtime notice for exercise 3:** the starter preserves .NET 8 as an explicit upgrade
 candidate; it is out of support as of November 2026. Local training only, subject
 to organizer approval. See [starter limitations](starter-apps/EcologyJobs/README.md).
 

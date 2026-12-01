@@ -10,15 +10,17 @@ work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-
 Blank individual labs supply GitHub credentials and a Copilot license, not a
 pre-created repo/workspace or cloud assets. The guide creates all resources.
 Verify tools and creation/role authority separately. The smaller Foundry core
-targets 120 minutes plus 40 minutes of buffer, with credential-free validation
-CI and approved publishing using the attendee's Azure login. Deployment automation
-is stretch, not a condition of core completion. Rehearse actual cold-start timing.
+targets 120 minutes plus 40 minutes of buffer, with Foundry Toolkit agent
+creation/testing/versioning and credential-free validation CI. Deployment
+automation is stretch, not a condition of core completion. Rehearse actual
+cold-start timing.
 
 ## Teach the Copilot-first pattern
 
-Demonstrate only the [three-step quick start](../labs/00-setup.md):
+Demonstrate the [three-step quick start](../labs/00-setup.md) for paths 1-3:
 create an individual repo with **Use this template**, clone/open that copy with
-the chosen guide and Chat, paste the readiness prompt. Explain that later
+the chosen guide and Chat, paste the readiness prompt. Path 4 instead creates an
+individual public fork of the linked WA repository. Explain that later
 "team repo" references mean their own copy. Keep PRs and workflows in that copy.
 Do not read the expandable reference sections aloud or turn them into another checklist;
 coaches use them for individual blockers. Rehearse this with one beginner from a
@@ -35,9 +37,9 @@ boundaries. Never interpret a planning prompt as deployment authorization.
 | Path | Explain up front | Before lunch | At showcase |
 |---|---|---|---|
 | [1 - Website](../labs/exercises/01-public-data-website.md) | Copilot builds the app; USGS is a documented public API; publishing a private repo's static content can still make the website public | Reviewed snapshot/source, accessible page and working filters; deployment integration ready | Actual Azure URL + GitHub run/commit + second-release proof |
-| [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Ordinary prompt agent, not custom hosted code/harness; CI checks files only and never deploys | New project/model, instructions/scripts, validation PR/run and first approved publish underway | Real agent/version + five-case evaluation + reviewed improvement and second version; no OIDC required |
+| [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Ordinary prompt agent, not custom hosted code/harness; Foundry Toolkit creates/tests versions; CI checks files only | New project/model, reviewed instructions/cases and validation PR/run | Real agent, five observed cases and reviewed second version; no OIDC required |
 | [3 - Upgrade](../labs/exercises/03-dotnet-upgrade.md) | Current name is **GitHub Copilot upgrade**; host may label entry **Upgrade** or **Modernize** | Baseline, real tool assessment/plan and bounded execution underway | Both app/tests on approved .NET 10 target + preserved workflow + upgrade PR |
-| [4 - Safe change/CI](../labs/exercises/04-safe-change-ci.md) | Modernize one user workflow with a test safety net; CI is not deployment | Reviewed regression test and first search/filter behavior | Working behavior + focused tests + human-reviewed PR + relevant CI run |
+| [4 - WA public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | The WA license example is a fixed mock; other upstream examples remain New York material | Personal fork, baseline mock and reviewed improvement plan | Improved mock, actual tests and human-reviewed PR; no live Foundry claim |
 
 ## Rehearse what you will actually offer
 
@@ -48,13 +50,14 @@ no-build settings and actual release.
 Check the manual portal fallback too, without creating duplicate resources.
 Do not use a screenshot's earthquake count as a fixed expected result.
 
-Foundry: rehearse the **prompt-agent** SDK recipe, Python/Azure CLI setup,
-new group/resource/project/model/tracing, scoped grants, small script generation,
-offline validation CI and interactive publish/test/improvement. Do not add a hosted
-app, azd, Inspector, RAG, tools or Azure CI identity to the core.
-Green CI validates file structure, not model quality. Require the five real
-semantic cases and verify a trace. Use the 40-minute buffer for genuine blockers,
-not extra features. The inputs are not a prebuilt agent or pre-created project.
+Foundry: rehearse the **Foundry Toolkit for VS Code** installation (including its
+.NET runtime requirement), new group/project/model creation, scoped access,
+offline validation CI, agent creation, Playground tests and a saved second
+version. Do not add SDK scripts, a hosted app, azd, Inspector, RAG, tools,
+tracing or Azure CI identity to the core. Green CI validates file structure, not
+model quality. Require the five observed cases and verify the selected version
+in the Toolkit. Use the 40-minute buffer for genuine blockers, not extra features.
+The inputs are not a prebuilt agent or pre-created project.
 The [Foundry preparation responsibility matrix](repeat-event.md#foundry-preparation-who-does-what-and-when)
 names the Azure, identity, GitHub and tooling owners, evidence due before the
 event, and the day-of core creation steps versus optional identity automation.
@@ -66,8 +69,9 @@ Upgrade: verify the current host entry point and tool installation using the
 official install guide. Rehearse upgrading the two-project sample without
 silently swapping to a generic agent or a manual framework-string edit.
 
-Safe change: rehearse acceptance tests and enabling the inactive quality
-workflow only in a team repo. Runtime approval and Actions policy must be ready.
+WA assistant: rehearse personal fork creation, package installation and the
+local mock/tests. Budget for the inherited dependencies; use an approved
+alternate path if installation or public-fork policy blocks the exercise.
 
 ## Differentiation and safe recovery
 

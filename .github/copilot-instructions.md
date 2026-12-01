@@ -17,17 +17,18 @@
   Blank individual labs have only GitHub credentials and a Copilot license;
   do not assume a pre-created repo/workspace or installed tools/cloud access.
   Document approved installation of missing selected-path tools. Create resource
-  groups, Foundry accounts/projects/models, tracing, access assignments and new
+  groups, Foundry accounts/projects/models, access assignments and new
   workflows during the exercise, in order. New CI identities/federation/deployment
   environments are created only when the selected optional automation requires them.
   Never replace those steps with presenter pre-provisioning. Existing funded
   subscription/login/creation authority remain explicit access prerequisites;
   an authorized owner performs grants the attendee cannot make. Disclose cold-start
   timing limits without claiming source-only work completes a cloud/CI outcome.
-  Exercise 2's faster core is an ordinary Foundry prompt agent, small SDK scripts,
-  credential-free file-validation CI and approved interactive publish/evaluation:
-  target 120 minutes plus 40 minutes of buffer. Do not reintroduce custom hosting,
-  azd/Inspector or OIDC deployment as required work; keep automation as stretch.
+  Exercise 2's faster core is an ordinary Foundry prompt agent created/tested/
+  versioned in Foundry Toolkit for VS Code, with credential-free file-validation
+  CI: target 120 minutes plus 40 minutes of buffer. Do not reintroduce SDK scripts,
+  tracing, custom hosting, azd/Inspector or OIDC deployment as required work;
+  keep automation as stretch.
   Use the public template for independent participant copies; explain public
   fork/PR-target limitations as an alternative. "Team repo" means that individual
   copy. Keep PRs/Actions in it, never the source. Reuse an existing correct copy.

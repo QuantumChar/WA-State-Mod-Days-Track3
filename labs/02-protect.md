@@ -17,7 +17,7 @@ security assessment. Add protection relevant to the change you plan to make.
    language. These tests invoke the controller directly; they do not prove
    HTTP anti-forgery middleware, browser JavaScript, or keyboard behavior.
 3. Ask Copilot to propose a characterization test for an existing behavior.
-   For Exercise 4, a good addition checks that loading the list does not change
+   For this optional sample, a good addition checks that loading the list does not change
    an unrelated job's applied state. Use an isolated in-memory SQLite database,
    not your demo database or an external endpoint.
 4. Review the expected result independently of the generated implementation.
