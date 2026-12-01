@@ -9,7 +9,6 @@
 > - **Build:** an accessible earthquake-data explorer from a documented public API.
 > - **Finish:** reviewed code in your team GitHub repo, a successful deployment run,
 >   and an HTTPS Azure Static Web Apps URL displaying the reviewed snapshot.
-> - **Not:** a Fabric/data-platform lab, emergency service, or arbitrary web-scraping exercise.
 
 Work in this path only; do not complete the .NET labs first. Suggested planning
 estimates are 25 minutes for plan/data review, 50 for build/test, and 85 for
