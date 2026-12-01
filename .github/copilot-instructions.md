@@ -1,7 +1,7 @@
 # Workshop contribution guidance
 
-- This is a six-hour public-sector app modernization workshop. Keep core content
-  state-neutral; isolate event-specific logistics under `events`.
+- This is a public-sector app modernization workshop with an adaptable schedule.
+  Keep core content state-neutral; isolate event-specific logistics under `events`.
 - Attendees choose an exercise on arrival, with no advance preparation or own
   data/code required. Keep shared day-of access checks and each exercise's
   dependencies clear for both work laptops and the provided lab. Organizer
@@ -47,5 +47,6 @@
   commands without review.
 - Run project-specific build/test commands from the starter README. Report observed
   outcomes and limitations; do not claim unsupported legacy code is production-ready.
-- Keep timing in the presenter plan canonical. HTML pages should link to the
-  Markdown guides instead of introducing conflicting schedules or lab instructions.
+- Keep the facilitation flow in the presenter plan; organizers choose event timing.
+  HTML pages should link to the Markdown guides instead of introducing conflicting
+  schedules or lab instructions.

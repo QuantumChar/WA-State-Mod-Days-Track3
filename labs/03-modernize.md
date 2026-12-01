@@ -1,6 +1,6 @@
 # Lab 03: modernize one useful slice
 
-**Time:** 45 minutes before lunch + 20 minutes after lunch.
+**Suggested time:** 65 minutes.
 **Entry:** scope and safety net agreed. **Exit:** working change with reviewed evidence.
 This is optional .NET reference material. Teams follow their selected numbered exercise instead.
 
@@ -40,10 +40,10 @@ upgrade. Stop on failing checks or any proposal outside this slice.
 ```
 
 Run relevant tests between changes. Read the actual diff; reject unrelated edits.
-Checkpoint before lunch: at least one real query works and the app still runs.
+Checkpoint during implementation: at least one real query works and the app still runs.
 If behind, finish title search first and mark region filtering incomplete.
 
-## 3. Validate after lunch (15 minutes)
+## 3. Validate the change (15 minutes)
 
 Expected results use the unmodified synthetic fixture:
 

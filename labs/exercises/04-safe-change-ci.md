@@ -73,14 +73,14 @@ Use the planning and implementation prompts in [Lab 03](../03-modernize.md).
 Add title search and exact region filtering with clear/empty states, preserving
 applied markers and anti-forgery handling. Keep edits in a small reviewable diff.
 
-**Check:** one real query works before lunch. Do not add a new framework,
+**Check:** one real query works. Do not add a new framework,
 live data source, authentication system or cloud deployment.
 
 ## Step 4
 
 **Add GitHub CI after Lab 03 (20 minutes).**
 
-First complete Lab 03, including its 20-minute post-lunch validation and
+First complete Lab 03, including its 20-minute validation and
 evidence review. Then return here for this final 20-minute CI block; do not
 repeat the Lab 03 acceptance checks. If Lab 03 is incomplete, record which
 behavior remains unverified before continuing.

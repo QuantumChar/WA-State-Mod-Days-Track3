@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose a GitHub Copilot modernization exercise.">
+  <title>Mission-led modernization | Participant playbook</title>
+  <link rel="stylesheet" href="assets/workshop.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="README.md">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>GitHub Copilot</span><span class="brand-context"> / Modernization workshop</span>
+      </a>
+      <a class="source-link" href="https://github.com/QuantumChar/WA-State-Mod-Days-Track3">View on GitHub &#8599;</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <header class="repo-header">
+      <p class="repo-path"><a href="README.md">Modernization workshop</a>
+        <span class="repo-separator" aria-hidden="true">/</span>
+        <strong>Participant playbook</strong> <span class="pill">Guide</span></p>
+      <nav class="repo-tabs" aria-label="Workshop navigation">
+        <a href="index.html" aria-current="page">Paths</a>
+        <a href="labs/00-setup.md">Setup</a>
+        <a href="presenter-kit/Day2-Track3-Plan.html">Presenter</a>
+        <a href="instructor-kit/Track3-Instructor-Guide.html">Coach</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">Learn by building</p>
+        <h1>Choose your path. Build it with Copilot.</h1>
+        <p class="lead">Explore application modernization through one hands-on
+          exercise. Build, review and test with GitHub Copilot, then share what you learned.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#exercises">Explore exercises</a>
+          <a class="button" href="labs/00-setup.md">Open setup guide</a>
+        </div>
+        <p class="helper">No advance preparation or customer data is needed.
+          Bring an approved work laptop or use the provided lab and supplied samples.</p>
+      </section>
+
+      <section class="content-section" id="exercises">
+        <div class="section-heading"><h2>Choose one exercise</h2><span class="pill">4 paths</span></div>
+        <p class="section-intro">Each path is independent. Choose the outcome and
+          prerequisites that fit your team.</p>
+        <div class="grid">
+          <article class="card">
+            <p class="card-kind"><span class="dot dot-web" aria-hidden="true"></span> Web + Azure</p>
+            <h3><a href="labs/exercises/01-public-data-website.md">1. Public data to Azure website</a></h3>
+            <p>Build an accessible website from a reviewed public snapshot, then
+              publish and update it through GitHub and Azure.</p>
+            <p class="card-note">Requires approved Azure access and GitHub integration.</p>
+          </article>
+          <article class="card">
+            <p class="card-kind"><span class="dot dot-ai" aria-hidden="true"></span> AI + GitHub CI</p>
+            <h3><a href="labs/exercises/02-foundry-agent-cicd.md">2. Foundry agent with GitHub review</a></h3>
+            <p>Create, test and version a prompt agent in Foundry. Review its
+              files with Copilot and offline GitHub Actions checks.</p>
+            <p class="card-note">Requires approved Foundry creation and model access.</p>
+          </article>
+          <article class="card">
+            <p class="card-kind"><span class="dot dot-dotnet" aria-hidden="true"></span> .NET upgrade</p>
+            <h3><a href="labs/exercises/03-dotnet-upgrade.md">3. Upgrade a .NET application</a></h3>
+            <p>Use GitHub Copilot upgrade to assess, upgrade and validate the
+              supplied app while preserving its behavior.</p>
+            <p class="card-note">Requires approved .NET 8 training and .NET 10 tooling.</p>
+          </article>
+          <article class="card">
+            <p class="card-kind"><span class="dot dot-mock" aria-hidden="true"></span> Local prototypes</p>
+            <h3><a href="https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md">4. Washington public-service prototypes</a></h3>
+            <p>Fork the separate examples, improve one of seven training
+              scenarios with Copilot, and test a local mock.</p>
+            <p class="card-note">No Azure required for the core mock exercise.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading"><h2>Start with your own copy</h2></div>
+        <ol>
+          <li>Pick one exercise and check its tools and access requirements.</li>
+          <li>For paths 1-3, create a repository from the workshop template.
+            For path 4, create a fork using its separate guide.</li>
+          <li>Clone your copy, open the selected guide and Copilot Chat, then
+            follow the prompts and review each result.</li>
+        </ol>
+        <p><a href="labs/00-setup.md">Open the day-of setup guide</a> or
+          <a href="labs/README.md">compare the participant paths</a>.</p>
+        <div class="note">
+          <p><strong>Legacy training baseline:</strong> Exercise 3 retains
+            out-of-support .NET 8 as modernization debt. Run it only in an
+            organizer-approved local training environment; do not deploy it unchanged.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading"><h2>Show your work, not just the output</h2></div>
+        <p>Capture the reviewed diff, relevant checks, an honest limitation and a
+          human decision about Copilot's suggestion. Use the
+          <a href="templates/team-workbook.md">team workbook</a> to record evidence
+          and next steps. A local mock is not a live Foundry deployment.</p>
+        <p>Use approved public data or fictional fixtures. Never paste secrets,
+          restricted code or real resident data into a prompt.
+          <a href="labs/00-setup.md#public-sector-rules-of-engagement">Read the rules of engagement</a>.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a href="README.md">Repository home</a> | <a href="presenter-kit/sources.md">Sources and adaptation</a>
+      <p>Reusable across states and accounts. Local requirements and approvals still apply.</p>
+    </footer>
+  </div>
+</body>
+</html>

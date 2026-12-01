@@ -12,7 +12,7 @@ not supplying pre-created participant tools, repositories or cloud resources.
 ## Two weeks before: decide
 
 - Name sponsor, mission owner, presenter, coaches, access owner and follow-up owner.
-- Confirm audience size/skills, six-hour slot, accommodations, team formation,
+- Confirm audience size/skills, event schedule, accommodations, team formation,
   demo capacity and communication/support channel.
 - Select which of the four exercises to offer and prepare enough lab capacity
   for day-of choices. Do not require attendees to supply code, data or a use case.
@@ -112,8 +112,8 @@ push reviewed work and save safe evidence to approved persistent storage.
 **Exercise 2 now has a smaller core:** one Foundry prompt agent created, tested
 and versioned in Foundry Toolkit for VS Code; Copilot helps author/review
 instructions, evaluation cases and a file validator; GitHub Actions validates
-those files without Azure credentials. Target 120 guided minutes plus 40 minutes
-of buffer in the existing 160-minute exercise block. Custom hosted code, SDK
+those files without Azure credentials. Estimate 120 guided minutes plus 40 minutes
+of buffer; adapt the event schedule after rehearsal. Custom hosted code, SDK
 scripts, tracing, azd/Inspector and Azure deployment automation are not required.
 
 **Nothing is pre-created for participants.** They create their repo/workspace,
@@ -138,7 +138,7 @@ Use Microsoft's [Foundry resource quickstart](https://learn.microsoft.com/en-us/
 and [prompt-agent Agent Builder guide](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/create-prompt-agent-visual-studio-code)
 for current creation, access and versioning requirements. Rehearsal assets are
 separate and disposable; do not hand them to attendees as existing targets.
-Preserve the six-hour agenda; stop adding scope if the buffer is being consumed.
+Protect time for the planned outcomes; stop adding scope if the buffer is being consumed.
 Rehearse that **Save to Foundry** creates a saved agent version, not a published
 application with a stable endpoint. Verify the selected version in the Toolkit
 before recording each set of test results. Tracing is not part of the core.
@@ -170,9 +170,9 @@ become an unbounded queue.
 
 ## Day of and afterward
 
-Deliver the [canonical six-hour agenda](Day2-Track3-Plan.md). Keep a private
+Adapt the [presenter flow](Day2-Track3-Plan.md) to the event schedule. Keep a private
 blocker log and adapt scope, not the data/permission boundary. Reserve the opening
-35 minutes for choice, environment/access confirmation and the short demo; coaches
+session for choice, environment/access confirmation and the short demo; coaches
 handle approved installations/access while the lead demonstrates. If blocked
 for ten minutes, use approved pairing or help select another enabled path;
 do not assume a replacement blank lab already has resources. End with owned

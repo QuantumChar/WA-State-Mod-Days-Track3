@@ -6,11 +6,11 @@
 and an HTTPS Azure Static Web Apps URL displaying the reviewed snapshot.
 **Not:** a Fabric/data-platform lab, emergency service, or arbitrary web-scraping exercise.
 
-Work in this path only; do not complete the .NET labs first. The six-hour event
-provides 160 minutes of exercise time plus shared adoption/demo time. Allocate
-25 minutes to plan/data review, 50 to build/test, and 85 to review/create/publish/verify.
-Missing-tool installation, Azure provisioning and sign-in delays may need more
-time; preserve the last working checkpoint instead of claiming an unfinished deployment.
+Work in this path only; do not complete the .NET labs first. Suggested planning
+estimates are 25 minutes for plan/data review, 50 for build/test, and 85 for
+review/create/publish/verify. Missing-tool installation, Azure provisioning and
+sign-in delays may need more time; preserve the last working checkpoint instead
+of claiming an unfinished deployment.
 Cloud creation and publication require the organizer's approval before execution.
 
 ## Before you begin

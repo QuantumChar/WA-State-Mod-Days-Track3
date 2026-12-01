@@ -1,28 +1,35 @@
 # Mission-led app modernization with GitHub Copilot
 
-**A one-day, six-hour hackathon for state and public-sector teams.**
+**A one-day hackathon for state and public-sector teams.**
 Choose one Copilot-led exercise: publish a public-data website, create and version
 a Foundry agent, upgrade a .NET app, or improve a public-service prototype.
 Leave with one evidenced result and a practical adoption plan.
 
-**No advance preparation or customer data is required.** Choose an exercise when
-you arrive, then use your approved work laptop or the organizer-provided lab
-environment. Starters, public sample information and fictional test data are
-provided; you do not need your own application, files or agency datasets.
+**Four paths. One selected outcome. Human review throughout.**
+
+[Exercises](#1-choose-exercise) | [Get started](#2-start-in-three-steps) |
+[Safety](#safety-and-readiness) | [Presenter resources](#presenter-and-coach-resources)
+
+> [!NOTE]
+> **No advance preparation or customer data is required.** Choose an exercise when
+> you arrive, then use your approved work laptop or the organizer-provided lab.
+> Starters, public sample information and fictional test data are supplied.
 
 ## 1. Choose exercise
 
 Choose by what you want to learn; each guide lists its requirements.
 
-| Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
-|---|---|---|---|
-| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | Install PowerShell 7, Python/static server and Azure CLI; authorized Azure subscription to create the group/site and GitHub integration/Actions |
-| [2. Foundry agent + GitHub review/CI](labs/exercises/02-foundry-agent-cicd.md) - focused AI/DevOps path | Prompt agent, reviewed files, offline validation CI and an evaluated second version | Supplied instructions/five cases; Copilot helps author/review them, and Foundry Toolkit creates/tests versions | Python validator, Foundry Toolkit for VS Code/.NET runtime, Actions access and authorized Azure creation/model quota; no Azure CLI, SDK, custom hosting or CI deployment identity |
-| [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
-| [4. Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) - Copilot and local mock path | Improve one of seven training examples; test and open a PR | Separate fork of Sean Gayle's hackathon use cases, with Washington scenarios and source pointers | Your own GitHub fork; Python 3.14 and approved package feed for six paths; .NET 10 SDK for the .NET path; no Azure for core |
+| Exercise | Build with Copilot and supplied starters | Tools and access |
+|---|---|---|
+| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) | Build and publish an accessible HTML/CSS/JS site using a minimal starter, attributed USGS snapshot and fictional fixture. | PowerShell 7, Python/static server, Azure CLI, an authorized Azure subscription, and GitHub integration/Actions |
+| [2. Foundry agent + GitHub review/CI](labs/exercises/02-foundry-agent-cicd.md) | Create and evaluate a prompt agent using supplied instructions and five cases; review files with offline CI and save a second version. | Python validator, Foundry Toolkit for VS Code/.NET runtime, Actions and authorized Azure creation/model quota; no Azure CLI, SDK, custom hosting or CI deployment identity |
+| [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) | Assess and upgrade the included MVC app to .NET 10, preserve behavior and review a PR. Fictional jobs and tests are included. | Approved .NET 8 training baseline, .NET 10 SDK/runtime, GitHub Copilot upgrade and package-feed access |
+| [4. Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Improve one of seven training examples in a separate fork of Sean Gayle's hackathon use cases; test a local mock and open a PR. | Your own GitHub fork; Python 3.14 and approved package feed for six paths, or .NET 10 SDK for the .NET path; no Azure for core |
 
-**Not sure?** Start with 1 for web development and publishing, or 4 for a
-mock public-service prototype. No Azure access? Choose 4, or 3 if its sample runtime is approved.
+> [!TIP]
+> **Not sure?** Start with 1 for web development and publishing, or 4 for a
+> mock public-service prototype. No Azure access? Choose 4, or 3 if its sample runtime is approved.
+
 For 2, use your Azure login and confirm permission to create resources and assign
 access. **You create a new group, Foundry project and model deployment inside the
 exercise**, with an authorized owner performing grants you cannot make.
@@ -68,27 +75,10 @@ decisions. Use supplied public/sample content, not your own data.
 Cloud access blocked? A local-only result is useful learning, but not a completed
 Azure/Foundry deployment. No path requires production access.
 The guides start from scratch, including missing tools and cloud resource
-creation. The shorter Foundry core targets **120 minutes plus 40 minutes of buffer**
-inside the exercise block. Automated Azure deployment is optional stretch;
+creation. The shorter Foundry core estimates **120 minutes plus 40 minutes of buffer**.
+Automated Azure deployment is optional stretch;
 the longer hosted-agent route is an advanced alternative, not a day-of requirement.
 Cloud timing still depends on access/capacity; save the last proven checkpoint.
-
-## The six-hour experience
-
-| Elapsed | Activity |
-|---|---|
-| 0:00-0:35 | Choose an exercise, check laptop/lab access, safety rules and short Copilot demo |
-| 0:35-1:00 | Selected exercise: plan and establish baseline |
-| 1:00-1:10 | Break |
-| 1:10-2:00 | Selected exercise: scaffold/build and establish checks |
-| 2:00-2:45 | Selected exercise: implement or upgrade |
-| 2:45-3:30 | Lunch |
-| 3:30-4:10 | Selected exercise: validate, review and release where approved |
-| 4:10-4:20 | Break |
-| 4:20-4:50 | Lab 04: migration, rollout, governance, and cost decisions |
-| 4:50-5:10 | Package evidence and prepare demos |
-| 5:10-5:50 | Team demos and feedback |
-| 5:50-6:00 | Commit next steps and close |
 
 ## Safety and readiness
 
@@ -120,10 +110,20 @@ presenter preparation does not mean pre-provisioned participant projects.
 
 | Resource | Purpose |
 |---|---|
-| [Presenter run of show](presenter-kit/Day2-Track3-Plan.md) | Six-hour agenda, talk track and demonstration |
+| [Presenter run of show](presenter-kit/Day2-Track3-Plan.md) | Adaptable facilitation flow, talk track and demonstration |
 | [Exercise coaching](presenter-kit/exercise-coaching.md) / [instructor guide](instructor-kit/facilitation-guide.md) | Path-specific checkpoints and safe recovery |
 | [Repeat-event checklist](presenter-kit/repeat-event.md) / [event setup template](events/event-setup.md) | Organizer-only preparation and environment decisions |
 | [Sources and scope](presenter-kit/sources.md) | Published guidance and limitations |
+
+<details>
+<summary>Preview the visual workshop guides locally</summary>
+
+After cloning, open `index.html` in a browser.
+Its navigation also opens the presenter and coach pages. GitHub displays HTML
+files as source; use GitHub or your editor's Markdown preview for the linked
+exercise guides.
+
+</details>
 
 This is a proposed workshop adaptation of published Microsoft/GitHub guidance,
 not an official certification, compliance checklist or mandated hackathon standard.

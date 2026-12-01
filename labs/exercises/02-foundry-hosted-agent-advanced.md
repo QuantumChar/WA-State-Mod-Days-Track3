@@ -12,8 +12,9 @@ GitHub update. Copilot is your development assistant; Foundry hosts the agent.
 
 **Nothing is pre-created.** These five steps include the project/model, tracing,
 access assignments and CI identity. Expand detailed help only when you reach it.
-Allow 160 minutes of exercise time; installs, provisioning and CI setup may need
-continuation. Save your last working checkpoint rather than claiming completion.
+Allow additional time beyond the shorter core for installation, provisioning and
+CI setup; rehearse the actual timing. Save your last working checkpoint rather
+than claiming completion.
 
 ## Dependencies and day-of access
 

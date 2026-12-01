@@ -29,7 +29,7 @@ This repo is a workshop design, not an official Microsoft hackathon standard.
 
 ## Workshop-specific choices, not sourced mandates
 
-The six-hour timing, suggested team size/coach ratio, synthetic sample, scenario
+The event timing, suggested team size/coach ratio, synthetic sample, scenario
 menu, evidence rubric and workbook are proposed facilitation decisions. Agency
 data classification, accessibility, records retention, software approval,
 procurement, identity and cloud controls must be validated by the actual owners.
@@ -37,7 +37,7 @@ Nothing in this repo establishes any state's compliance.
 
 The expanded menu intentionally includes public-data website creation and Foundry
 agent delivery as application/tool-learning paths, alongside .NET upgrade and
-safe app-change paths. A documented public API and snapshot replace unbounded
+local public-service prototype paths. A documented public API and snapshot replace unbounded
 scraping. No customer source code, private knowledge base or dataset is needed
 for the supplied exercises. Organizer environment preparation is separate from
 day-of attendee access checks; attendees have no advance preparation requirement.

@@ -1,12 +1,13 @@
 # Presenter quick reference: four selectable customer paths
 
-Use the [canonical six-hour agenda](Day2-Track3-Plan.md) and
+Use the [adaptable presenter flow](Day2-Track3-Plan.md) and
 [customer chooser](../labs/README.md). Each team completes **one** exercise, not
-four rotations. Exercise work gets 160 minutes; common adoption/demo time follows.
+four rotations. Organizers set the schedule and reserve time for exercise work,
+adoption decisions and demos.
 Attendees arrive without advance preparation or personal data/code. Organizers
 rehearse approved tool installation and new cloud-resource creation; the opening
-35 minutes include exercise choice,
-work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-setup.md).
+includes exercise choice, work-laptop/lab access checks and the short demo.
+Use [day-of setup](../labs/00-setup.md).
 Blank individual labs supply GitHub credentials and a Copilot license, not a
 pre-created repo/workspace or cloud assets. The guide creates all resources.
 Verify tools and creation/role authority separately. The smaller Foundry core
@@ -34,7 +35,7 @@ boundaries. Never interpret a planning prompt as deployment authorization.
 
 ## What to say and check
 
-| Path | Explain up front | Before lunch | At showcase |
+| Path | Explain up front | During the exercise | At showcase |
 |---|---|---|---|
 | [1 - Website](../labs/exercises/01-public-data-website.md) | Copilot builds the app; USGS is a documented public API; publishing a private repo's static content can still make the website public | Reviewed snapshot/source, accessible page and working filters; deployment integration ready | Actual Azure URL + GitHub run/commit + second-release proof |
 | [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Ordinary prompt agent, not custom hosted code/harness; Foundry Toolkit creates/tests versions; CI checks files only | New project/model, reviewed instructions/cases and validation PR/run | Real agent, five observed cases and reviewed second version; no OIDC required |
@@ -70,8 +71,8 @@ official install guide. Rehearse upgrading the two-project sample without
 silently swapping to a generic agent or a manual framework-string edit.
 
 WA prototypes: rehearse personal fork creation, package installation and the
-chosen local mock/tests. Six paths use Python; the .NET 9 path requires an
-approved isolated training exception. Use an approved alternate path if
+chosen local mock/tests. Six paths use Python; the .NET path uses .NET 10.
+Use an approved alternate path if
 installation, runtime, or public-fork policy blocks the exercise.
 
 ## Differentiation and safe recovery

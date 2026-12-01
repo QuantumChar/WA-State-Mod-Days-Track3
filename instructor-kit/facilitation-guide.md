@@ -2,7 +2,8 @@
 
 For facilitators; this folder is **not access-controlled**. Keep confidential
 planning, real account details, registrations and tokens out of the repo.
-The [presenter plan](../presenter-kit/Day2-Track3-Plan.md) owns timing and talk tracks.
+The [presenter plan](../presenter-kit/Day2-Track3-Plan.md) provides the flow and
+talk tracks; organizers set event timing.
 
 ## Roles and preparation
 
@@ -25,8 +26,8 @@ Blank labs provide GitHub credentials and a Copilot license; inventory tools and
 approved setup channels separately. Organizers rehearse new resource creation in
 separate disposable scopes; attendees create their own resources inside the guides.
 Keep an authorized owner available for restricted role/identity actions.
-The smaller Foundry core targets 120 minutes plus 40 minutes of buffer within
-the exercise block. It uses Foundry Toolkit for agent creation/testing/versioning,
+The smaller Foundry core estimates 120 minutes plus 40 minutes of buffer.
+It uses Foundry Toolkit for agent creation/testing/versioning,
 offline file-validation CI and the attendee's Azure login. OIDC deployment/custom
 hosting is optional, not a core blocker. Rehearse timing and label unfinished
 outcomes honestly.
@@ -46,15 +47,15 @@ require normal approval, or use a permitted on-screen review.
 
 ## Coach the checkpoints
 
-| Elapsed | Evidence to ask for | If absent |
+| Checkpoint | Evidence to ask for | If absent |
 |---|---|---|
-| 0:35 | Path selected; individual repo/Chat ready or missing-tool installation underway | Coach helps with approved installation/access or pairing/path change; no pre-created cloud targets |
-| 1:00 | Selected path, verified baseline/source/target, one acceptance condition | Pair or select a path whose prerequisites are ready |
-| 2:00 | Working scaffold/assessment and reviewed checks for that path | Reduce to one behavior; coach expected results, not more scaffolding |
-| 2:45 | First working increment | Drop stretch goals; preserve build and state |
-| 4:10 | Path-specific acceptance, PR/deployment/CI evidence and limitation | Stop new coding and package honest partial results |
-| 4:50 | Four adoption cards with owner roles | Use N/A where appropriate; do not invent customer architecture |
-| 5:10 | Rehearsed demo and permitted evidence | Use screenshots/recording and test log; no penalty for live-demo failure |
+| Setup | Path selected; individual repo/Chat ready or missing-tool installation underway | Coach helps with approved installation/access or pairing/path change; no pre-created cloud targets |
+| Plan | Selected path, verified baseline/source/target, one acceptance condition | Pair or select a path whose prerequisites are ready |
+| Build | Working scaffold/assessment and reviewed checks for that path | Reduce to one behavior; coach expected results, not more scaffolding |
+| Increment | First working increment | Drop stretch goals; preserve build and state |
+| Review | Path-specific acceptance, PR/deployment/CI evidence and limitation | Stop new coding and package honest partial results |
+| Adoption | Four adoption cards with owner roles | Use N/A where appropriate; do not invent customer architecture |
+| Showcase | Rehearsed demo and permitted evidence | Use screenshots/recording and test log; no penalty for live-demo failure |
 
 Ask "What behavior are you protecting?" before "What prompt did you use?"
 Help the team verify source files and test expectations. Avoid taking over the

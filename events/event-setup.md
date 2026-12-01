@@ -12,7 +12,7 @@ paths use public/sample content or fictional fixtures, not attendees' private da
 
 | Decision | Organizer records / verifies |
 |---|---|
-| Date, actual start/end and venue/channel | Six-hour slot including lunch/breaks; use elapsed agenda in the presenter plan |
+| Date, actual start/end and venue/channel | Choose the event schedule, including appropriate breaks; adapt the presenter flow |
 | Roles and help | Lead, access/lab owner, path coaches, showcase timekeeper and support channel |
 | Offered exercises | Which of 1-4 are enabled; blank lab capacity, cold-start timing and approved pairing/fallback |
 | Work laptop route | Approved editors/Copilot, Git, package sources, network and path-specific runtimes; no unapproved installation workaround |
@@ -23,14 +23,14 @@ paths use public/sample content or fictional fixtures, not attendees' private da
 | Website publication | Authorized funded subscription, permitted creation scope/plan, integration/public-content approval and cleanup owner; group/site/workflow created during exercise |
 | Foundry/CI | Use the [preparation responsibility matrix](../presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when): new group/project/model and scoped access; attendees create/test/version in Foundry Toolkit; core CI validates files without Azure credentials; OIDC only for optional stretch |
 | .NET training | Approval for legacy .NET 8 or rehearsed supported variant; SDKs/runtimes and package feeds |
-| Day-of flow | Opening 35 minutes for choice, access confirmation and short demo; access coaches handle blockers |
+| Day-of flow | Reserve time for choice, access confirmation and a short demo; access coaches handle blockers |
 | Beginner route | Same template-copy/clone/open/Chat flow in every environment; PRs and workflows target the attendee's copy, never upstream |
 | Fallbacks | Authorized setup help, approved pairing or another enabled path after ten minutes blocked; Foundry core targets 120 minutes + 40 buffer, subject to access/capacity; partial results labeled honestly |
 | Showcase and follow-up | Demo capacity, permitted evidence, retention/cleanup, pilot owners and review dates |
 | Expiring labs | Push reviewed work to the attendee's copy and save safe evidence before expiry; never commit secrets or local cloud state |
 
 Use the [repeat-event checklist](../presenter-kit/repeat-event.md) and
-[canonical agenda](../presenter-kit/Day2-Track3-Plan.md). Rehearse each offered
+[presenter flow](../presenter-kit/Day2-Track3-Plan.md). Rehearse each offered
 exercise end-to-end using attendee-equivalent access before advertising its
 deployment outcome. Installed software alone is not proof of working identities,
 model access, GitHub integrations or cloud deployment.

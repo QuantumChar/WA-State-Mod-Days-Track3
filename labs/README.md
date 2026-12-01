@@ -38,12 +38,11 @@ separate repository and clone it. Public forks are public; use only safe sample 
 Then follow **only your chosen exercise's Step 1 onward**. Use the
 [team workbook](../templates/team-workbook.md) when recording results.
 
-The shared event gives you 160 minutes of exercise time split around breaks/lunch,
-then 30 minutes for [adoption decisions](04-adopt.md), demo preparation and sharing.
-The [presenter agenda](../presenter-kit/Day2-Track3-Plan.md) owns timing.
-Setup/access confirmation starts in the opening session, not before attendance.
-Cold-start installs, provisioning and access propagation count against the timebox;
-the Foundry core reserves 40 minutes for these within the 160-minute block.
+Your organizer will set the schedule and allow time for your exercise,
+[adoption decisions](04-adopt.md), demo preparation and sharing.
+Setup/access confirmation starts at the event, not before attendance.
+Cold-start installs, provisioning and access propagation take time; the Foundry
+core suggests a 40-minute buffer for these in addition to its guided work.
 Exercise 4's core runs a mock locally, not a deployed agent or live model. Record the last
 working checkpoint if blocked; do not imply the mock invokes Foundry.
 If blocked, get authorized setup help, use an approved paired station or change
@@ -62,7 +61,7 @@ resource creation. If tools or sign-in are missing, Copilot should report that,
 not pretend it ran a command.
 
 Suggested roles: driver, reviewer, mission owner and storyteller; roles can
-overlap. Rotate the driver after lunch. Ask for help after ten minutes blocked.
+overlap. Rotate the driver during the exercise. Ask for help after ten minutes blocked.
 Pair on an approved station rather than share passwords or bypass policy.
 
 ## A common definition of done
