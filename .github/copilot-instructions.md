@@ -50,3 +50,7 @@
 - Keep the facilitation flow in the presenter plan; organizers choose event timing.
   HTML pages should link to the Markdown guides instead of introducing conflicting
   schedules or lab instructions.
+- Keep workshop documents easy to navigate on GitHub: preserve existing heading
+  anchors, use relative breadcrumb links and GitHub-native Markdown/callouts,
+  and do not rely on custom CSS rendering on repository pages. Keep the README's
+  four current paths and the presenter's index consistent with their guides.

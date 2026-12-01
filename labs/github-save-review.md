@@ -1,9 +1,14 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **GitHub save and review**
+
 # Shared step: save, review and release through GitHub
 
-Use this after your selected exercise's local checks. Your **team repo** is the
-individual copy you created during setup, with its own origin and default branch
-(usually `main`). You do not need an organizer-created repo.
-Do not push workshop changes to another customer's or the shared source repo.
+> [!IMPORTANT]
+> Your **team repo** is the individual copy you created during setup, with its
+> own origin and default branch (usually `main`). You do not need an
+> organizer-created repo. Do not push workshop changes to another customer's
+> or the shared source repo.
+
+Use this after your selected exercise's local checks.
 The template route is recommended; the documented fork alternative is allowed
 only under event policy, never as a workaround for denied access.
 Workspace/Chat not ready? Complete the [three-step quick start](00-setup.md)

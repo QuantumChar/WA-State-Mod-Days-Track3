@@ -1,8 +1,11 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Optional extension**
+
 # Optional extension: ADO-to-GitHub pilot rehearsal
 
-**Only for preapproved, prepared platform teams.** This does not add time to
-the agenda: replace a stretch activity or arrange separate office hours.
-All teams still complete the adoption cards. No production cutover is required.
+> [!IMPORTANT]
+> **Only for preapproved, prepared platform teams.** This does not add time to
+> the agenda: replace a stretch activity or arrange separate office hours.
+> All teams still complete the adoption cards. No production cutover is required.
 
 ## Readiness gate
 

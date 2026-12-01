@@ -1,3 +1,5 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Mission use cases**
+
 # Mission use cases and exercise mapping
 
 Choose one [complete exercise](README.md), then adapt its mission framing if

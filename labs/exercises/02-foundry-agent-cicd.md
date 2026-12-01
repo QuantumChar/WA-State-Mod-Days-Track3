@@ -1,9 +1,14 @@
+[Workshop home](../../README.md) / [All exercises](../README.md) / **Exercise 2**
+
 # Exercise 2: create and improve a Foundry agent with Copilot
 
-**Build:** a modernization-planning assistant in Microsoft Foundry.
-**Learn:** plan -> author/review -> validate in GitHub -> create/test/version in Foundry.
-**Estimate:** 120 minutes of guided work, plus a suggested 40-minute buffer
-for tool installation, provisioning delays and help.
+> [!NOTE]
+> **Path 2 | AI + GitHub CI**
+>
+> - **Build:** a modernization-planning assistant in Microsoft Foundry.
+> - **Learn:** plan -> author/review -> validate in GitHub -> create/test/version in Foundry.
+> - **Estimate:** 120 minutes of guided work, plus a suggested 40-minute buffer
+>   for tool installation, provisioning delays and help.
 
 This is a small **Foundry prompt agent**: one model and instructions. GitHub
 Copilot helps draft and improve the instructions, evaluation cases and a
@@ -261,3 +266,7 @@ exercise resources. Preserve your repo and evidence by default.
 **Blocked for ten minutes?** Ask a coach about the exact tool, role, quota or
 network error. Never broaden permissions, bypass policy or present local/source
 work as a deployed agent. Cloud capacity and access must be checked in rehearsal.
+
+---
+
+[All exercises](../README.md) | [Day-of setup](../00-setup.md) | [Team workbook](../../templates/team-workbook.md) | [Workshop home](../../README.md)

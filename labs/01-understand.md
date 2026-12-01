@@ -1,6 +1,9 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Optional .NET reference**
+
 # Lab 01: understand before changing
 
-This is an optional .NET reference lab, not a prerequisite for the four exercises.
+> [!NOTE]
+> This is an optional .NET reference lab, not a prerequisite for the four exercises.
 
 **Time:** 25 minutes. **Entry:** [day-of setup](00-setup.md) confirmed on your work
 laptop or assigned lab; approved .NET runtime and package-feed access.

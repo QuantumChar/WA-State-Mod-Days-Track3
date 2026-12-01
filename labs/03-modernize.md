@@ -1,8 +1,12 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Optional .NET reference**
+
 # Lab 03: modernize one useful slice
 
 **Suggested time:** 65 minutes.
 **Entry:** scope and safety net agreed. **Exit:** working change with reviewed evidence.
-This is optional .NET reference material. Teams follow their selected numbered exercise instead.
+
+> [!NOTE]
+> This is optional .NET reference material. Teams follow their selected numbered exercise instead.
 
 ## 1. Plan before editing (10 minutes)
 

@@ -1,3 +1,5 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Adoption plan**
+
 # Lab 04: turn the change into an adoption plan
 
 **Time:** 30 minutes. **Entry:** working slice or an honestly documented partial result.

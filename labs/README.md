@@ -1,21 +1,46 @@
+[Workshop home](../README.md) / **Participant guide**
+
 # Start here: choose one Copilot-led exercise
 
-No advance preparation, application or customer data is required. Choose at
-the event and use your approved **work laptop or provided lab environment**.
+> [!NOTE]
+> **Choose one independent path at the event.** No advance preparation,
+> application or customer data is required. Use your approved **work laptop
+> or provided lab environment**.
+
 This repo supplies .NET and website starters plus a Foundry agent brief and
 evaluation cases. Public/sample content and fictional fixtures work without
-files from your laptop, including in the lab. Pick **one path** for the day;
-they are alternatives, not prerequisites for one another.
+files from your laptop, including in the lab. The paths are alternatives, not
+prerequisites for one another.
 New to Git or cloud terms? See the [quick glossary](00-setup.md#quick-glossary).
 
 ## Which path fits me?
 
-| Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
-|---|---|---|---|
-| [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Azure CLI for the Copilot route; approved Static Web Apps/GitHub integration, PowerShell 7 and local static server |
-| [2. Foundry agent + GitHub review/CI](exercises/02-foundry-agent-cicd.md) | Focused AI/DevOps introduction; 120-minute core + 40-minute buffer | New project/model, prompt agent, reviewed files, offline CI and evaluated second version | Python validator, Foundry Toolkit for VS Code/.NET runtime, Actions access and authorized Azure creation/model quota; no custom hosting or CI identity |
-| [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
-| [4. Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Teams exploring one of seven local training examples with Copilot | Reviewed mock improvement, tests and PR in their own fork | Public fork; Python 3.14 and approved package feed for six paths, or .NET 10 SDK for the .NET path |
+### [1. Public data -> Azure website](exercises/01-public-data-website.md)
+
+- **Best fit:** beginner-intermediate web builders learning plan/code/review/publish.
+- **Outcome:** public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL.
+- **Tools and access:** Azure CLI for the Copilot route; approved Static Web Apps/GitHub
+  integration, PowerShell 7 and local static server.
+
+### [2. Foundry agent + GitHub review/CI](exercises/02-foundry-agent-cicd.md)
+
+- **Best fit:** a focused AI/DevOps introduction; 120-minute core + 40-minute buffer.
+- **Outcome:** new project/model, prompt agent, reviewed files, offline CI and evaluated second version.
+- **Tools and access:** Python validator, Foundry Toolkit for VS Code/.NET runtime,
+  Actions access and authorized Azure creation/model quota; no custom hosting or CI identity.
+
+### [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md)
+
+- **Best fit:** .NET teams learning specialized upgrade tooling.
+- **Outcome:** upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR.
+- **Tools and access:** approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade**.
+
+### [4. Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md)
+
+- **Best fit:** teams exploring one of seven local training examples with Copilot.
+- **Outcome:** reviewed mock improvement, tests and PR in your own fork.
+- **Tools and access:** public fork; Python 3.14 and approved package feed for six paths,
+  or .NET 10 SDK for the .NET path.
 
 **New to the tools and approved for Azure?** Choose 1.
 **No Azure access?** Choose 4, or 3 if its .NET training runtime is approved.

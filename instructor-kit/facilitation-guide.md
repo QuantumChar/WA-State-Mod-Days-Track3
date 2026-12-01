@@ -1,7 +1,11 @@
+[Workshop home](../README.md) / [Presenter kit](../presenter-kit/README.md) / **Coach guide**
+
 # Instructor and coach guide
 
-For facilitators; this folder is **not access-controlled**. Keep confidential
-planning, real account details, registrations and tokens out of the repo.
+> [!IMPORTANT]
+> For facilitators; this folder is **not access-controlled**. Keep confidential
+> planning, real account details, registrations and tokens out of the repo.
+
 The [presenter plan](../presenter-kit/Day2-Track3-Plan.md) provides the flow and
 talk tracks; organizers set event timing.
 

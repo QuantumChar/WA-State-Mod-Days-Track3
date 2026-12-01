@@ -1,4 +1,9 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Optional .NET reference**
+
 # Lab 02: build a safety net
+
+> [!NOTE]
+> This is an optional .NET reference lab, not a prerequisite for the four exercises.
 
 **Time:** 50 minutes. **Entry:** selected scope and baseline recorded.
 **Exit:** a reviewed regression test that demonstrably detects a behavior change.

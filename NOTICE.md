@@ -1,3 +1,5 @@
+[Workshop home](README.md) / **Publication notices**
+
 # Publication and third-party notices
 
 This working repository includes an exercise copy of the owner's existing

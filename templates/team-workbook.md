@@ -1,7 +1,10 @@
+[Workshop home](../README.md) / [Participant guide](../labs/README.md) / **Team workbook**
+
 # Team handoff workbook
 
-Copy to your approved team workspace. Replace bracketed fields; do not enter
-confidential agency information in a shared/public workshop repository.
+> [!IMPORTANT]
+> Copy to your approved team workspace. Replace bracketed fields; do not enter
+> confidential agency information in a shared/public workshop repository.
 
 ## Team and mission
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
+  <title id="title">GitHub Copilot modernization workshop</title>
+  <desc id="description">Choose your path. Build it with Copilot. Four paths, one selected outcome, and human review throughout.</desc>
+  <rect width="1000" height="300" rx="12" fill="#0d1117"/>
+  <path d="M12 0h976a12 12 0 0 1 12 12v39H0V12A12 12 0 0 1 12 0z" fill="#010409"/>
+  <path d="M0 51h1000" stroke="#30363d"/>
+  <circle cx="40" cy="25" r="14" fill="#161b22" stroke="#6e7681"/>
+  <path d="m36 21-4 4 4 4m8-8 4 4-4 4m-3-10-3 12" fill="none" stroke="#e6edf3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <text x="66" y="30" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">GitHub Copilot</text>
+  <text x="184" y="30" fill="#9da7b3" font-family="Segoe UI, Arial, sans-serif" font-size="15">/ Modernization workshop</text>
+  <rect x="24" y="72" width="952" height="204" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="52" y="111" fill="#79c0ff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">LEARN BY BUILDING</text>
+  <text x="52" y="159" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">Choose your path.</text>
+  <text x="52" y="205" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">Build it with Copilot.</text>
+  <text x="53" y="240" fill="#b1bac4" font-family="Segoe UI, Arial, sans-serif" font-size="14">Four paths. One selected outcome. Human review throughout.</text>
+  <rect x="735" y="101" width="195" height="141" rx="7" fill="#0d1117" stroke="#30363d"/>
+  <path d="M735 130h195" stroke="#30363d"/>
+  <circle cx="752" cy="116" r="3" fill="#3fb950"/>
+  <circle cx="765" cy="116" r="3" fill="#bc8cff"/>
+  <circle cx="778" cy="116" r="3" fill="#d29922"/>
+  <path d="M754 151h50m-50 17h110m-110 17h86m-86 17h125" stroke="#6e7681" stroke-linecap="round" stroke-width="5"/>
+  <path d="M754 151h24m-24 34h36" stroke="#58a6ff" stroke-linecap="round" stroke-width="5"/>
+  <path d="M754 218h64" stroke="#3fb950" stroke-linecap="round" stroke-width="5"/>
+</svg>

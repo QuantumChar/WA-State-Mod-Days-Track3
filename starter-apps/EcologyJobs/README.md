@@ -1,15 +1,18 @@
+[Workshop home](../../README.md) / [Exercise 3](../../labs/exercises/03-dotnet-upgrade.md) / **.NET starter**
+
 # Public Service Jobs: workshop exercise copy
 
 This is an isolated adaptation of the existing Ecology Jobs ASP.NET Core MVC app.
 The original source folder is not modified. Code namespaces retain `EcologyJobs`
 for traceability; the experience and fictional agencies are state-neutral.
 
-**Local training only.** The inherited .NET 8 target and EF Core 8.0.11 dependency
-are intentionally visible modernization debt, not a recommended deployment baseline.
-.NET 8 reached end of support on November 10, 2026. Use only in an approved training
-environment; an organizer must approve this legacy runtime or prepare and rehearse a
-supported-runtime variant before inviting participants. Do not expose it to a network.
-See the [.NET support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
+> [!WARNING]
+> **Local training only.** The inherited .NET 8 target and EF Core 8.0.11 dependency
+> are intentionally visible modernization debt, not a recommended deployment baseline.
+> .NET 8 reached end of support on November 10, 2026. Use only in an approved training
+> environment; an organizer must approve this legacy runtime or prepare and rehearse a
+> supported-runtime variant before inviting participants. Do not expose it to a network.
+> See the [.NET support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
 
 ## What changed for the exercise
 

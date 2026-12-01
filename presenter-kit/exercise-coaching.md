@@ -1,3 +1,5 @@
+[Workshop home](../README.md) / [Presenter kit](README.md) / **Exercise coaching**
+
 # Presenter quick reference: four selectable customer paths
 
 Use the [adaptable presenter flow](Day2-Track3-Plan.md) and

@@ -1,8 +1,12 @@
+[Workshop home](../README.md) / [Participant guide](README.md) / **Day-of setup**
+
 # Day-of setup: three steps to start
 
-**No advance preparation, personal app or customer data is needed.**
-Choose [one exercise](../README.md#1-choose-exercise), then complete these steps
-once. Use the expandable help below **only if you need it**.
+> [!NOTE]
+> **No advance preparation, personal app or customer data is needed.**
+> Choose [one exercise](../README.md#1-choose-exercise), then complete these
+> steps once. Use the expandable help below **only if you need it**.
+
 For Exercise 4, use its [separate fork and setup guide](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md)
 instead of the workshop-template steps below.
 No repositories, workspaces, Azure resource groups, Foundry projects/models,

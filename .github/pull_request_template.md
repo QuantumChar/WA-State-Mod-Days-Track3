@@ -1,3 +1,7 @@
+> [!NOTE]
+> Use approved public or fictional data. Record observed evidence without
+> secrets, resident data or restricted information.
+
 ## Mission and bounded change
 
 <!-- Who benefits, what behavior changed, and what stayed out of scope? -->

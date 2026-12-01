@@ -1,10 +1,15 @@
+[Workshop home](../../README.md) / [All exercises](../README.md) / **Exercise 1**
+
 # Exercise 1: public data to an Azure website
 
-**Choose this for:** an approachable GitHub Copilot + web + Azure publishing experience.
-**Build:** an accessible earthquake-data explorer from a documented public API.
-**Finish:** reviewed code in your team GitHub repo, a successful deployment run,
-and an HTTPS Azure Static Web Apps URL displaying the reviewed snapshot.
-**Not:** a Fabric/data-platform lab, emergency service, or arbitrary web-scraping exercise.
+> [!NOTE]
+> **Path 1 | Web + Azure**
+>
+> - **Choose this for:** an approachable GitHub Copilot + web + Azure publishing experience.
+> - **Build:** an accessible earthquake-data explorer from a documented public API.
+> - **Finish:** reviewed code in your team GitHub repo, a successful deployment run,
+>   and an HTTPS Azure Static Web Apps URL displaying the reviewed snapshot.
+> - **Not:** a Fabric/data-platform lab, emergency service, or arbitrary web-scraping exercise.
 
 Work in this path only; do not complete the .NET labs first. Suggested planning
 estimates are 25 minutes for plan/data review, 50 for build/test, and 85 for
@@ -366,3 +371,7 @@ that exact deletion. Never delete a shared group or unrelated resources.
 Ask Copilot to inventory only this exercise's group/app/workflow and propose exact cleanup
 actions, costs and consequences first. Deletion or credential revocation needs
 separate owner approval; generating a cleanup plan does not authorize running it.
+
+---
+
+[All exercises](../README.md) | [Day-of setup](../00-setup.md) | [Team workbook](../../templates/team-workbook.md) | [Workshop home](../../README.md)

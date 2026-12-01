@@ -1,10 +1,15 @@
+[Workshop home](../../README.md) / [All exercises](../README.md) / **Exercise 3**
+
 # Exercise 3: upgrade the legacy .NET app with GitHub Copilot upgrade
 
-**Choose this for:** existing .NET teams learning a guided framework/dependency upgrade.
-**Build:** an upgraded copy of the supplied MVC app and test project.
-**Finish:** both projects on the approved .NET 10 LTS target, reviewed dependencies,
-passing behavior checks, and an upgrade PR with assessment/plan/evidence.
-Azure deployment is not required for this exercise.
+> [!NOTE]
+> **Path 3 | .NET upgrade**
+>
+> - **Choose this for:** existing .NET teams learning a guided framework/dependency upgrade.
+> - **Build:** an upgraded copy of the supplied MVC app and test project.
+> - **Finish:** both projects on the approved .NET 10 LTS target, reviewed dependencies,
+>   passing behavior checks, and an upgrade PR with assessment/plan/evidence.
+> - **Azure deployment:** not required for this exercise.
 
 ## Confirmed tool name
 
@@ -257,3 +262,7 @@ Stop your local app. Keep approved source/evidence and remove only your disposab
 demo database if required by retention rules. No cloud cleanup is needed.
 Propose one owned supported-runtime pilot for the 30-day backlog; production
 architecture, identity, data migration and Azure deployment require separate approval.
+
+---
+
+[All exercises](../README.md) | [Day-of setup](../00-setup.md) | [Team workbook](../../templates/team-workbook.md) | [Workshop home](../../README.md)

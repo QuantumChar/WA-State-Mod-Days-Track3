@@ -1,9 +1,15 @@
+[Workshop home](../README.md) / [Presenter kit](README.md) / **Repeat the workshop**
+
 # Repeat this workshop for another state or account
 
 Keep the core labs and acceptance evidence consistent. Put event-specific
 logistics in an `events` brief using the same fields as the
-[event setup template](../events/event-setup.md). Do not put customer-sensitive
-decisions in a public repo just because the folder is called presenter/instructor.
+[event setup template](../events/event-setup.md).
+
+> [!IMPORTANT]
+> Do not put customer-sensitive decisions in a public repo just because the
+> folder is called presenter/instructor.
+
 **Attendees do not complete advance preparation.** Everything below is an
 organizer responsibility; choices and access confirmation happen at the event.
 Preparation means verifying permissions/policy and rehearsing a blank start,

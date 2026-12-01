@@ -1,7 +1,10 @@
+[Workshop home](../../README.md) / [All exercises](../README.md) / **Retired reference**
+
 # Retired exercise: modernize a workflow with tests and GitHub CI
 
-This guide is retained as optional reference, not a selectable workshop path.
-The current [Exercise 4 offers WA public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md).
+> [!WARNING]
+> This guide is retained as optional reference, not a selectable workshop path.
+> The current [Exercise 4 offers WA public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md).
 
 **Reference use:** learning safe code change, tests, Copilot review
 and pull-request quality automation before adopting cloud deployment.

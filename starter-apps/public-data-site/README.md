@@ -1,3 +1,5 @@
+[Workshop home](../../README.md) / [Exercise 1](../../labs/exercises/01-public-data-website.md) / **Website starter**
+
 # Public-data website starter
 
 Follow [Exercise 1](../../labs/exercises/01-public-data-website.md).

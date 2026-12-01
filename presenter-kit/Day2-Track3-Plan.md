@@ -1,8 +1,15 @@
+[Workshop home](../README.md) / [Presenter kit](README.md) / **Run of show**
+
 # Presenter run of show
 
-**Audience:** developers, application owners, platform/security leads, and
-mission stakeholders. **Duration:** set by the organizer for the event.
-**Working promise:** one useful, evidenced improvement, not a production-ready rewrite.
+> [!NOTE]
+> **Audience:** developers, application owners, platform/security leads, and
+> mission stakeholders.
+>
+> **Duration:** set by the organizer for the event.
+>
+> **Working promise:** one useful, evidenced improvement, not a production-ready rewrite.
+
 Use this file as the facilitation flow. Choose and communicate local timing,
 including setup, breaks, exercise work, demos and follow-up.
 

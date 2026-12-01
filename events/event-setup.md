@@ -1,8 +1,13 @@
+[Workshop home](../README.md) / [Presenter kit](../presenter-kit/README.md) / **Event setup**
+
 # Event setup template for organizers
 
 Use this to prepare any delivery of the workshop without changing the core
-exercise guides. Keep completed account-specific or sensitive logistics in an
-approved private location; a presenter folder is not an access boundary.
+exercise guides.
+
+> [!IMPORTANT]
+> Keep completed account-specific or sensitive logistics in an approved private
+> location; a presenter folder is not an access boundary.
 
 **No attendee advance preparation is required.** Organizers prepare the offered
 permissions, policy decisions and approved installation routes; participants

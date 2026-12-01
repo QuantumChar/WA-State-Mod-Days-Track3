@@ -1,3 +1,5 @@
+[Workshop home](../README.md) / [Presenter kit](README.md) / **Sources and scope**
+
 # Sources, adaptation and scope
 
 Reviewed November 30, 2026. Product access, supported versions and feature

@@ -1,10 +1,13 @@
+[Workshop home](../../README.md) / [All exercises](../README.md) / **Advanced alternative**
+
 # Advanced alternative: hosted agent and automated Foundry releases
 
-This is **not the required day-of path**. Start with the shorter
-[Exercise 2: prompt agent + GitHub review/CI](02-foundry-agent-cicd.md).
-This separate, longer alternative adds custom hosted code and Azure deployment
-automation. It creates a different agent type; do not convert the core prompt
-agent in place. Use a separately approved scope/name and allow additional time.
+> [!IMPORTANT]
+> This is **not the required day-of path**. Start with the shorter
+> [Exercise 2: prompt agent + GitHub review/CI](02-foundry-agent-cicd.md).
+> This separate, longer alternative adds custom hosted code and Azure deployment
+> automation. It creates a different agent type; do not convert the core prompt
+> agent in place. Use a separately approved scope/name and allow additional time.
 
 **Build:** a modernization-planning assistant using an official Python hosted-agent
 sample. **Flow:** scaffold -> create Azure resources -> customize/test -> deploy ->

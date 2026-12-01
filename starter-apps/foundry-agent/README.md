@@ -1,3 +1,5 @@
+[Workshop home](../../README.md) / [Exercise 2](../../labs/exercises/02-foundry-agent-cicd.md) / **Foundry inputs**
+
 # Foundry exercise inputs
 
 Follow [Exercise 2](../../labs/exercises/02-foundry-agent-cicd.md).
