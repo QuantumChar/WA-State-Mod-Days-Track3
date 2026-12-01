@@ -7,7 +7,7 @@ need not bring source code or data, including when using the lab environment.
 | Mission outcome | Exercise | Bounded result |
 |---|---|---|
 | Make public information easier to use | [1 - Public-data website](exercises/01-public-data-website.md) | USGS snapshot -> accessible web explorer -> GitHub/Static Web Apps release |
-| Help teams plan a small modernization step | [2 - Foundry agent CI/CD](exercises/02-foundry-agent-cicd.md) | Model-backed planning assistant -> reviewed/evaluated code -> Foundry release from GitHub |
+| Help teams plan a small modernization step | [2 - Foundry agent + GitHub review/CI](exercises/02-foundry-agent-cicd.md) | Prompt agent -> reviewed instructions/scripts and offline CI -> approved Foundry publish/evaluation; deployment automation is optional |
 | Keep applications supportable | [3 - .NET upgrade](exercises/03-dotnet-upgrade.md) | Supplied legacy app/tests -> approved .NET 10 target with GitHub Copilot upgrade |
 | Find relevant opportunities without losing saved state | [4 - Safe change + CI](exercises/04-safe-change-ci.md) | Supplied MVC workflow -> tested title/region filters -> GitHub quality checks |
 | Plan an ADO-to-GitHub move | [Optional migration extension](optional-migration.md) | Prepared disposable rehearsal or explicitly labeled plan; not an enterprise cutover |

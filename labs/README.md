@@ -4,7 +4,7 @@ No advance preparation, application or customer data is required. Choose at
 the event and use your approved **work laptop or provided lab environment**.
 This repo supplies .NET and
 website starters plus a Foundry brief and a guided route to the current official
-agent sample. Public/sample content and fictional fixtures work without files
+prompt-agent SDK example. Public/sample content and fictional fixtures work without files
 from your laptop, including in the lab. Pick **one path** for the day; they are alternatives, not prerequisites
 for one another.
 
@@ -13,13 +13,14 @@ for one another.
 | Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
 |---|---|---|---|
 | [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Azure CLI for the Copilot route; approved Static Web Apps/GitHub integration, PowerShell 7 and local static server |
-| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners building from scratch | New Foundry project/model, model-backed hosted agent and GitHub-driven release | Install Python, Azure CLI and azd/Foundry tooling; authorized funded Azure subscription, creation/role-assignment permissions and quota; create OIDC identity in the guide |
+| [2. Foundry agent + GitHub review/CI](exercises/02-foundry-agent-cicd.md) | Focused AI/DevOps introduction; 120-minute core + 40-minute buffer | New project/model, prompt agent, reviewed files, offline CI and evaluated second version | Python, Azure CLI 2.80+, Actions access and authorized funded Azure subscription/creation permissions/quota; no custom hosting or CI identity for the core |
 | [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
 | [4. Safe app change -> GitHub CI](exercises/04-safe-change-ci.md) | C# teams learning tests, review and quality automation | Search/filter slice with regression tests, reviewed PR and CI run | Approved legacy/supported sample runtime, GitHub Actions runner access |
 
 **New to the tools and approved for Azure?** Choose 1.
 **No Azure access?** Choose 3 or 4 if its .NET training runtime is approved.
-**Want Foundry?** Choose 2 only after the organizer checks its advanced prerequisites.
+**Want Foundry?** Choose 2 after checking Azure creation/model access.
+Deployment automation and custom hosted code are optional, not core requirements.
 A local-only/walkthrough fallback is useful learning but not a completed cloud deployment.
 
 ## Get started
@@ -40,7 +41,8 @@ then 30 minutes for [adoption decisions](04-adopt.md), demo preparation and shar
 The [presenter agenda](../presenter-kit/Day2-Track3-Plan.md) owns timing.
 Setup/access confirmation starts in the opening session, not before attendance.
 Cold-start installs, provisioning and access propagation count against the timebox;
-full Foundry plus CI can need follow-up. Record the last working checkpoint.
+the Foundry core reserves 40 minutes for these within the 160-minute block.
+Record the last working checkpoint if blocked; do not imply the CI deploys the agent.
 If blocked, get authorized setup help, use an approved paired station or change
 to an enabled path; never assume another lab already has a project or identity.
 

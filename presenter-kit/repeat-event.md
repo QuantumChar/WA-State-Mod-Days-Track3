@@ -40,7 +40,8 @@ not supplying pre-created participant tools, repositories or cloud resources.
   achievable in the available time, including approved tool installation and
   resource creation. Do not repair timing by pre-provisioning participant projects.
 - Verify local Copilot file/terminal tools, GitHub CLI for PRs/variables/runs,
-  Azure CLI for website creation and azd/Foundry extensions for the agent route.
+  Azure CLI for cloud creation and Python for the prompt-agent core.
+  azd/Foundry extensions are only needed for the advanced hosted-agent alternative.
   Complete native sign-in under the approved identity model; editor Chat sign-in
   alone is not proof CLI identities work.
 - Rehearse the same day-of check on a typical restricted work laptop and the
@@ -68,7 +69,7 @@ Resolve blockers before promising a hands-on experience.
 | Access | Participant-equivalent template creation, clone and Copilot interaction work; approved private-repo Actions plan/limits checked |
 | Runtime | Training exception or supported variant approved; day-of SDK/runtime install route tested |
 | Exercises | Each offered path rehearsed end-to-end using its actual starter/versions |
-| Cloud paths | Website publish/update and Foundry deploy/invoke/OIDC redeploy evidenced on attendee-equivalent access |
+| Cloud paths | Website publish/update and Foundry prompt-agent publish/invoke/improvement plus offline GitHub CI evidenced on attendee-equivalent access; OIDC rehearsal only if offering deployment stretch |
 | Facilitation | Presenter rehearsal complete; coaches, timing and fallback confirmed |
 | Adoption | Migration/governance/cost escalation owners and follow-up format agreed |
 | Event | Date, actual start/end, room/channel and showcase format confirmed |
@@ -94,10 +95,10 @@ OIDC federation. Check new copies have only the intended inactive workflow
 examples before participants add CI. Do not copy caches, `.env`, `.azure`,
 credentials or local databases. Preserve notices and complete owner rights review.
 
-For Foundry, rehearse creating a **new** managed identity and least-privilege
-binding for **each new owner/repo/environment** during Exercise 2 Step 7.
-No deployment identity is handed out. Do not claim CI readiness before creation,
-federation and role checks.
+For Foundry, core CI validates files offline and needs no Azure identity.
+Publishing uses the attendee's approved Azure login. Only if offering optional
+deployment automation, rehearse creating a **new** managed identity and exact
+owner/repo/environment federation with scoped roles; no shared identity is supplied.
 Website teams authorize their own copy's GitHub integration at the deployment step.
 Never bulk-grant org access or reuse another attendee's deployment secrets.
 
@@ -107,55 +108,57 @@ push reviewed work and save safe evidence to approved persistent storage.
 
 ## Foundry preparation: who does what and when
 
-For **Exercise 2**, preparation means arranging authorized account access, policy
-decisions and a rehearsal. **Nothing is pre-created for participants**: no
-workspace/repo, resource group, Foundry account/project/model, tracing, CI identity,
-federation or workflow. The guide creates all of these during the event.
-The presenter need not be an administrator. Name an authorized owner who can
-perform restricted actions during the exercise; do not make attendees invent access.
+**Exercise 2 now has a smaller core:** one Foundry prompt agent, reviewed
+instructions/scripts, credential-free GitHub validation CI and a separately
+approved publish using the attendee's Azure login. Target 120 guided minutes
+plus 40 minutes of buffer in the existing 160-minute exercise block.
+Custom hosted code, azd/Inspector and Azure deployment automation are not required.
+
+**Nothing is pre-created for participants.** They create their repo/workspace,
+group, Foundry resource/project/model, monitoring, grants and validation workflow.
+There is **no CI Azure identity in the core**. The presenter coordinates access;
+an authorized owner performs restricted creation/grant actions during the guide.
 
 ### Before the event: verify permissions and rehearse, without populating attendee labs
 
 | What must be ready | Responsible role | Evidence / handoff |
 |---|---|---|
 | Azure subscription and costs | Azure resource owner and event lead | Confirm funded subscription, permitted creation boundary, region/cloud, exposure/network, quota, budget and cleanup owner. Do not create a participant group/project/model. Budget alerts are not a hard cap. |
-| Creation and role authority | Authorized Azure/RBAC owner | Confirm who can create a group, Foundry resources/model, monitoring and managed identity/federation, and who can grant scoped roles. Make that owner available during Steps 3/7. No blanket subscription Owner grant. |
-| Azure login and networking | Access/network owner | Verify provided login/tenant/subscription eligibility and approved network path. Project/model/trace roles are assigned only after those resources are created during the exercise. Portal, CLI and azd sign-in are distinct. |
-| Missing-tool installation | Lab/tooling owner | Rehearse official approved installs of VS Code/Copilot, Git, Python, Azure CLI and azd/Foundry extensions on a blank station. A license does not install software; include installation time. |
-| CI identity creation policy | Identity/RBAC owner | Verify that a new user-assigned managed identity, exact repo/environment federation and project-scoped grants can be created during the exercise. No prepared shared identity or client secret. |
-| GitHub policy and reviewers | GitHub/account owner and coach | Verify template-copy permission, Actions runners/budget, permitted action versions and reviewer access. Confirm the chosen GitHub plan supports required environment approval rules, especially for private copies; do not promise an unavailable protection. |
-| Rehearsed delivery and timing | Foundry coach | In a separate disposable scope, rehearse tool installs, new resource creation, scaffold/provision/local testing/deploy/invoke and new OIDC CI. Record actual versions, elapsed time and evidence. Clean up rehearsal assets; never hand them to attendees as an assumed target. |
+| Creation and role authority | Authorized Azure/RBAC owner | Confirm group/resource/project/model/monitoring creation and scoped role grants. Be available during Step 2. No blanket subscription Owner grant or participant tenant administration. |
+| Azure login and networking | Access/network owner | Verify provided login/tenant/subscription and network path. Grant project/model/trace roles after creation. Portal login does not authenticate Azure CLI. |
+| Missing-tool installation | Lab/tooling owner | Rehearse approved VS Code/Copilot, Git, Python and Azure CLI 2.80+ installs. No azd/Foundry extensions or Inspector for the core. |
+| GitHub policy and reviewers | GitHub/account owner and coach | Verify template-copy permission, Actions minutes/runners, approved actions and peer/coach review. Core workflow has contents:read only, no Azure credentials, model calls or deployment. |
+| Rehearsed delivery and timing | Foundry coach | In a separate disposable scope, rehearse the five core steps and capture actual timings, model responses, trace, PR/run and second version. These estimates need rehearsal, not a guarantee of cloud availability. |
+| Optional automation only | Identity/RBAC and GitHub owners | If explicitly offering stretch, verify new OIDC identity/federation, project-scoped agent permissions and supported environment protections. Do not make this a core readiness gate. |
 
-Use the [hosted-agent prerequisites](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent#prerequisites)
-and [CI/CD permissions/configuration](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent)
-for the selected deploy mode, rather than inventing role requirements.
-The 160-minute block is not a guaranteed cold-start completion time. If rehearsal
-shows full Foundry plus CI will exceed it, announce the checkpoint/continuation
-plan before participants choose. Keep the six-hour agenda and all end-to-end
-instructions; do not label source-only or first-deploy results as CI completion.
+Use the [resource quickstart](https://learn.microsoft.com/en-us/azure/foundry/tutorials/quickstart-create-foundry-resources)
+and [prompt-agent SDK quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)
+for current creation/access requirements. Rehearsal assets are separate and
+disposable; do not hand them to attendees as existing targets.
+Preserve the six-hour agenda; stop adding scope if the buffer is being consumed.
 
 ### During the event: create resources and access in dependency order
 
 | Exercise stage | Attendee / Copilot action | Authorized owner / coach action |
 |---|---|---|
 | Shared setup / Step 1 | Create/clone own repo; install missing tools; sign in using the approved Azure login; confirm new names, scope and costs | Help with approved installs/sign-in and exact creation permissions; no credential sharing |
-| Step 2 | Scaffold official sample choosing a **new** Foundry project | Review real sample/model declarations; no existing project handoff |
-| Step 3 | Review/approve creation of group, account/project, model and tracing | Create/grant only actions attendee cannot perform; assign scoped user/group/agent roles after resources exist; verify actual outputs |
-| Steps 4-6 | Customize, offline/local-model tests, review/save, deploy/invoke first agent | Verify first deployment and five semantic cases; this is before CI |
-| Step 7 | Create GitHub environment, new CI identity/federation, verified variables | Authorize/perform restricted identity/role actions; bind only exact owner/repo/environment; no wildcard or shared identity |
-| Step 8 | Review/merge workflow, approve run, verify redeploy and second release | Confirm enforced protections, actual commit/run/version and semantic evidence; no bypass of unavailable controls |
+| Step 2 | Approve/create new group, resource/project, model and tracing | Perform restricted grants/creation; verify actual outputs and access |
+| Step 3 | Generate small agent publish/test and standard-library validator scripts using official SDK reference | Keep scope to one model/instructions; verify validator rejects invalid copies; no cloud calls during validation |
+| Step 4 | Create validation workflow, PR, human review and merge | Confirm green run and no Azure login, secrets, id-token or deployment in CI |
+| Step 5 | Publish from reviewed commit using Azure login; evaluate five cases, improve/review and publish second version | Verify real remote responses/version and trace; green file validation alone is not agent quality |
+| Optional stretch | Add separately approved OIDC deployment job, or choose the longer hosted-agent alternative | Requires extra time and scoped identity/protections; not a core completion requirement |
 | Close | Save safe evidence and request scoped cleanup | Verify exact owned resources, separately approve cleanup/access removal and disable future deployment triggers |
 
-Use the [exercise's creation/access check](../labs/exercises/02-foundry-agent-cicd.md#sign-in-to-azure-and-confirm-creation-permissions).
+Use the [exercise's creation/access check](../labs/exercises/02-foundry-agent-cicd.md#dependencies-and-day-of-access).
 An Azure login authenticates the attendee; documented scoped assignments authorize
-Foundry use. The new GitHub Actions OIDC identity is separate. Values are captured
-from **this exercise's outputs**, not supplied as a pre-created configuration pack.
+Foundry use. Interactive publishing is separate from GitHub validation CI.
+Values are captured from **this exercise's outputs**, not a pre-created pack.
 Do not post account-specific values or credentials in the public source.
 
 GitHub credentials/Copilot alone cannot fund or authorize Azure creation.
 If access or quota is unavailable, state the blocker and preserve offline/source
-work or select another enabled path. Even local model testing needs the project
-and model created in Step 3. Plan restricted-owner availability so grants do not
+work or select another enabled path. Remote model testing needs the project
+and model created in Step 2. Plan restricted-owner availability so grants do not
 become an unbounded queue.
 
 ## Day of and afterward

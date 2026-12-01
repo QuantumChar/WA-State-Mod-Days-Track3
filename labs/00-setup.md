@@ -4,8 +4,9 @@
 Choose [one exercise](../README.md#1-choose-exercise), then complete these steps
 once. Use the expandable help below **only if you need it**.
 No repositories, workspaces, Azure resource groups, Foundry projects/models,
-CI identities or workflows are pre-created for you. Create them in the selected
-exercise. Existing login credentials, licenses and permission to use a funded
+CI identities or workflows are pre-created for you. Create only what your selected
+path requires; the Foundry core needs no CI Azure identity.
+Existing login credentials, licenses and permission to use a funded
 Azure subscription are access prerequisites, not supplied lab infrastructure.
 
 ## 1. Create your own repository copy
@@ -106,9 +107,9 @@ authorized owner to perform that specific installation during setup.
 |---|---|---|
 | All, optional GitHub CLI for Copilot-driven PRs/runs | [GitHub CLI](https://cli.github.com/) or browser GitHub alternatives | `gh --version`; complete approved interactive sign-in, then `gh auth status` |
 | 1: PowerShell 7 | [Install PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell) | `pwsh --version`; select that terminal profile for snapshot commands |
-| 1: Python static server; 2: sample-compatible Python | [Python downloads](https://www.python.org/downloads/); for 2 use the current sample's Python version (currently 3.13+) | `python --version`; ensure this is the intended interpreter |
-| 1/2: Azure CLI | [Install Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) | `az version`; complete your approved Azure browser login |
-| 2: azd and Foundry extensions | [Foundry Dev Pack](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-cli-sdk#install-foundry-devpack) | `azd version`; `azd ai agent --help` responds after approved extension setup |
+| 1: Python static server; 2: Python SDK/validation scripts | [Python downloads](https://www.python.org/downloads/); use an approved current SDK-compatible version, such as 3.13 | `python --version`; ensure this is the intended interpreter |
+| 1/2: Azure CLI | [Install Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli); Exercise 2 requires 2.80.0+ | `az version`; complete your approved Azure browser login |
+| Optional advanced hosted-agent alternative only: azd/Foundry extensions | [Foundry Dev Pack](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-cli-sdk#install-foundry-devpack); not required for Exercise 2's prompt-agent core | `azd version`; `azd ai agent --help` responds after approved extension setup |
 | 3: .NET 8 training baseline and .NET 10 target; 4: sample runtime | [.NET downloads](https://dotnet.microsoft.com/en-us/download/dotnet); install SDKs and required ASP.NET Core runtimes, not only an editor extension | `dotnet --list-sdks`; `dotnet --list-runtimes`; .NET 8 requires the documented isolated-training approval |
 | 3: specialized upgrade integration | [GitHub Copilot upgrade installation](https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-upgrade/install) for your chosen host | Confirm its actual Upgrade/Modernize entry before starting the assessment |
 
@@ -247,7 +248,7 @@ Check **only** the chosen guide's dependencies:
 | Exercise | Path-specific requirements |
 |---|---|
 | [1 - Website](exercises/01-public-data-website.md#before-you-begin) | PowerShell 7; Python 3/approved static server; Azure CLI for the Copilot route; approved Static Web Apps scope/plan, public content and GitHub/Actions integration |
-| [2 - Foundry](exercises/02-foundry-agent-cicd.md#dependencies-and-day-of-access) | Install sample-compatible Python, azd/Foundry extensions and Azure CLI; use an authorized Azure subscription to create the group/project/model, tracing, roles and CI OIDC identity during the exercise |
+| [2 - Foundry](exercises/02-foundry-agent-cicd.md#dependencies-and-day-of-access) | Python, Azure CLI 2.80+ and Actions; create group/project/model/tracing and scoped access, then publish with your Azure login. Core CI validates files only, with no Azure identity; automation is optional stretch |
 | [3 - Upgrade](exercises/03-dotnet-upgrade.md#before-you-begin) | Approved .NET 8 training baseline and .NET 10 SDK/runtime; specialized GitHub Copilot upgrade integration; approved package feeds |
 | [4 - Safe change](exercises/04-safe-change-ci.md#dependencies-and-supplied-content) | Approved sample SDK/runtime and package feeds; GitHub Actions runner permissions; no Azure access needed |
 
@@ -270,8 +271,10 @@ the attendee cannot make. No project/model/group or deployment identity is suppl
 Do not silently sign up for paid services or assume a personal subscription.
 Migration extensions need separately approved source/destination creation.
 The new repo does not inherit Azure integration, Actions secrets, environments
-or OIDC federation. Exercise 2 creates a new CI managed identity, its project
-roles and exact repo/environment federation before running deployment CI.
+or OIDC federation. Exercise 2's core CI uses **no Azure identity or secrets**;
+publishing uses the attendee's approved Azure login. Only optional deployment
+automation creates a new CI identity, scoped roles and exact repo/environment
+federation before it runs; none is assumed ready.
 Private repositories can have Actions usage/plan limits; confirm runner availability
 and the approved budget rather than changing visibility to work around a limit.
 

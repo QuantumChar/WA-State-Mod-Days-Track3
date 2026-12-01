@@ -141,8 +141,9 @@ same checks/review and deployment approval.
 
 Merge only if authorized and required checks/approvals pass. For the website,
 merging to its deployment branch can publish content. For the Foundry path,
-the first hosted deployment uses reviewed local source; later CI redeployments
-are manually dispatched behind the environment created in that exercise.
+core CI validates files only; publishing is a separate approved local command
+using the attendee's Azure login. Only optional automated deployments use a
+separately created OIDC identity/environment and approved manual dispatch.
 For local .NET paths, the quality workflow only builds/tests; it does not deploy.
 
 Record the actual PR/commit and relevant run URL. If you cannot push or merge,

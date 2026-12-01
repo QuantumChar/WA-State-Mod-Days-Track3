@@ -24,8 +24,10 @@ Blank labs provide GitHub credentials and a Copilot license; inventory tools and
 approved setup channels separately. Organizers rehearse new resource creation in
 separate disposable scopes; attendees create their own resources inside the guides.
 Keep an authorized owner available for restricted role/identity actions.
-Full Foundry cold-start plus CI can exceed the 160-minute exercise block; label
-partial checkpoints and continuation work honestly.
+The smaller Foundry core targets 120 minutes plus 40 minutes of buffer within
+the exercise block. It uses a prompt agent, offline file-validation CI and approved
+publishing with the attendee's Azure login. OIDC deployment/custom hosting is
+optional, not a core blocker. Rehearse timing and label unfinished outcomes honestly.
 Attendees create their individual copy and choose an exercise on arrival.
 Have the shared [day-of setup check](../labs/00-setup.md) open for both work
 laptops and lab sessions. No customer datasets, files or source code are needed.

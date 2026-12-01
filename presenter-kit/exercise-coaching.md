@@ -9,9 +9,10 @@ rehearse approved tool installation and new cloud-resource creation; the opening
 work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-setup.md).
 Blank individual labs supply GitHub credentials and a Copilot license, not a
 pre-created repo/workspace or cloud assets. The guide creates all resources.
-Verify tools and creation/role authority separately. The complete Foundry
-cold-start plus CI can exceed the 160-minute block; disclose the proven checkpoint
-and continuation plan rather than promising every participant a full deployment.
+Verify tools and creation/role authority separately. The smaller Foundry core
+targets 120 minutes plus 40 minutes of buffer, with credential-free validation
+CI and approved publishing using the attendee's Azure login. Deployment automation
+is stretch, not a condition of core completion. Rehearse actual cold-start timing.
 
 ## Teach the Copilot-first pattern
 
@@ -34,7 +35,7 @@ boundaries. Never interpret a planning prompt as deployment authorization.
 | Path | Explain up front | Before lunch | At showcase |
 |---|---|---|---|
 | [1 - Website](../labs/exercises/01-public-data-website.md) | Copilot builds the app; USGS is a documented public API; publishing a private repo's static content can still make the website public | Reviewed snapshot/source, accessible page and working filters; deployment integration ready | Actual Azure URL + GitHub run/commit + second-release proof |
-| [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Copilot is the developer tool; runtime is a model-backed hosted agent, not an echo sample or a GitHub coding agent | Real sample scaffold, instructions integrated, local model-backed behavior and evaluation criteria | Actual Foundry agent/version + remote evaluation + GitHub redeployment evidence |
+| [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Ordinary prompt agent, not custom hosted code/harness; CI checks files only and never deploys | New project/model, instructions/scripts, validation PR/run and first approved publish underway | Real agent/version + five-case evaluation + reviewed improvement and second version; no OIDC required |
 | [3 - Upgrade](../labs/exercises/03-dotnet-upgrade.md) | Current name is **GitHub Copilot upgrade**; host may label entry **Upgrade** or **Modernize** | Baseline, real tool assessment/plan and bounded execution underway | Both app/tests on approved .NET 10 target + preserved workflow + upgrade PR |
 | [4 - Safe change/CI](../labs/exercises/04-safe-change-ci.md) | Modernize one user workflow with a test safety net; CI is not deployment | Reviewed regression test and first search/filter behavior | Working behavior + focused tests + human-reviewed PR + relevant CI run |
 
@@ -47,16 +48,16 @@ no-build settings and actual release.
 Check the manual portal fallback too, without creating duplicate resources.
 Do not use a screenshot's earthquake count as a fixed expected result.
 
-Foundry: choose and freeze the official sample/version for the event. Rehearse
-tool installation, **new group/account/project/model/tracing provisioning**,
-scoped user/agent grants, local model tests, deploy/invoke and **new CI
-identity/federation/environment** before OIDC CI. Lead with the Copilot/official
-CLI scaffold route; keep the linked official UI alternatives.
-The repo's Foundry inputs are not a prebuilt deployable agent.
-Have a coach who can interpret actual sample and pipeline output.
+Foundry: rehearse the **prompt-agent** SDK recipe, Python/Azure CLI setup,
+new group/resource/project/model/tracing, scoped grants, small script generation,
+offline validation CI and interactive publish/test/improvement. Do not add a hosted
+app, azd, Inspector, RAG, tools or Azure CI identity to the core.
+Green CI validates file structure, not model quality. Require the five real
+semantic cases and verify a trace. Use the 40-minute buffer for genuine blockers,
+not extra features. The inputs are not a prebuilt agent or pre-created project.
 The [Foundry preparation responsibility matrix](repeat-event.md#foundry-preparation-who-does-what-and-when)
 names the Azure, identity, GitHub and tooling owners, evidence due before the
-event, and the resource/identity creation steps performed during the guide.
+event, and the day-of core creation steps versus optional identity automation.
 "Preparation" means checking permission/policy and rehearsing a separate disposable
 scope, not pre-creating participant projects or requiring tenant administration
 by every attendee. Authorized owners make grants the attendee cannot make.

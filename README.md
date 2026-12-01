@@ -17,15 +17,16 @@ Choose by what you want to learn; each guide lists its requirements.
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
 | [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | Install PowerShell 7, Python/static server and Azure CLI; authorized Azure subscription to create the group/site and GitHub integration/Actions |
-| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Install sample-compatible Python, azd/Foundry extensions and Azure CLI; funded Azure subscription, creation/role-assignment authority and model quota |
+| [2. Foundry agent + GitHub review/CI](labs/exercises/02-foundry-agent-cicd.md) - focused AI/DevOps path | Prompt agent, reviewed files, offline validation CI and an evaluated second version | Supplied instructions/five cases; Copilot generates small scripts using the official SDK guide | Python, Azure CLI 2.80+, Actions access and authorized Azure creation/model quota; no azd, custom hosting or CI deployment identity required |
 | [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
 | [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) - C#/testing path | Search/filters, regression tests, human review and GitHub CI | Included MVC app, fictional jobs, tests and inactive CI example | Approved sample SDK/runtime; package-feed access; GitHub Actions runner permissions |
 
 **Not sure?** Start with 1 for web development and publishing, or 4 for C# and
 testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
 For 2, use your Azure login and confirm permission to create resources and assign
-access. **You create the group, Foundry project/model, tracing and CI identity
-inside the exercise**, with an authorized owner performing grants you cannot make.
+access. **You create the group, Foundry project/model and tracing inside the
+exercise**, with an authorized owner performing grants you cannot make.
+Publish with your Azure login; GitHub CI needs no Azure credentials.
 The [Foundry preparation responsibilities](presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when)
 separate access/policy checks from day-of creation. No cloud resources are
 pre-created. GitHub credentials/Copilot alone do not provide Azure permissions.
@@ -64,8 +65,10 @@ decisions. Use supplied public/sample content, not your own data.
 Cloud access blocked? A local-only result is useful learning, but not a completed
 Azure/Foundry deployment. No path requires production access.
 The guides start from scratch, including missing tools and cloud resource
-creation. The 160-minute exercise block is a timebox, not a guarantee: a full
-Foundry cold start plus CI may require follow-up. Save the last proven checkpoint.
+creation. The shorter Foundry core targets **120 minutes plus 40 minutes of buffer**
+inside the exercise block. Automated Azure deployment is optional stretch;
+the longer hosted-agent route is an advanced alternative, not a day-of requirement.
+Cloud timing still depends on access/capacity; save the last proven checkpoint.
 
 ## The six-hour experience
 
