@@ -57,7 +57,7 @@ Open the exercise you chose **inside your copy**:
 [1 - Website](exercises/01-public-data-website.md) /
 [2 - Foundry agent](exercises/02-foundry-agent-cicd.md) /
 [3 - .NET upgrade](exercises/03-dotnet-upgrade.md) /
-[4 - WA public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md).
+[4 - WA public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md).
 
 Open **Chat** from the Copilot/Chat icon in VS Code and sign in if prompted.
 Choose the approved local **Agent** mode if available; otherwise Copilot can
@@ -267,7 +267,7 @@ Check **only** the chosen guide's dependencies:
 | [1 - Website](exercises/01-public-data-website.md#before-you-begin) | PowerShell 7; Python 3/approved static server; Azure CLI for the Copilot route; approved Static Web Apps scope/plan, public content and GitHub/Actions integration |
 | [2 - Foundry](exercises/02-foundry-agent-cicd.md#dependencies-and-day-of-access) | Python validator, Foundry Toolkit and its .NET runtime, Actions, and authorized Azure creation/model access; create a new project/model and create/test versions in Toolkit. Core CI validates files only, with no Azure identity |
 | [3 - Upgrade](exercises/03-dotnet-upgrade.md#before-you-begin) | Approved .NET 8 training baseline and .NET 10 SDK/runtime; specialized GitHub Copilot upgrade integration; approved package feeds |
-| [4 - WA public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Python 3.11+, approved package feed, and permission to create an individual public fork; no Azure access needed |
+| [4 - WA public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Individual public fork; Python 3.11+ and approved package feed for six paths, or an approved isolated .NET 9 training exception for the .NET path; no Azure access needed |
 
 The inherited .NET 8 baseline is out of support. Organizers approve isolated
 legacy-runtime use or supply a rehearsed supported variant. Do not bypass

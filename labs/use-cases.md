@@ -9,7 +9,7 @@ need not bring source code or data, including when using the lab environment.
 | Make public information easier to use | [1 - Public-data website](exercises/01-public-data-website.md) | USGS snapshot -> accessible web explorer -> GitHub/Static Web Apps release |
 | Help teams plan a small modernization step | [2 - Foundry agent + GitHub review/CI](exercises/02-foundry-agent-cicd.md) | Prompt agent -> reviewed instructions/scripts and offline CI -> approved Foundry publish/evaluation; deployment automation is optional |
 | Keep applications supportable | [3 - .NET upgrade](exercises/03-dotnet-upgrade.md) | Supplied legacy app/tests -> approved .NET 10 target with GitHub Copilot upgrade |
-| Make public-service information easier to navigate | [4 - Washington public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Washington license-renewal mock -> Copilot-reviewed improvement -> tests and PR |
+| Explore a public-service modernization scenario | [4 - Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Choose a Washington training mock -> Copilot-reviewed improvement -> tests and PR |
 | Plan an ADO-to-GitHub move | [Optional migration extension](optional-migration.md) | Prepared disposable rehearsal or explicitly labeled plan; not an enterprise cutover |
 
 ## Adaptations for future states/accounts

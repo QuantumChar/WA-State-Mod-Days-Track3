@@ -39,7 +39,7 @@ boundaries. Never interpret a planning prompt as deployment authorization.
 | [1 - Website](../labs/exercises/01-public-data-website.md) | Copilot builds the app; USGS is a documented public API; publishing a private repo's static content can still make the website public | Reviewed snapshot/source, accessible page and working filters; deployment integration ready | Actual Azure URL + GitHub run/commit + second-release proof |
 | [2 - Foundry](../labs/exercises/02-foundry-agent-cicd.md) | Ordinary prompt agent, not custom hosted code/harness; Foundry Toolkit creates/tests versions; CI checks files only | New project/model, reviewed instructions/cases and validation PR/run | Real agent, five observed cases and reviewed second version; no OIDC required |
 | [3 - Upgrade](../labs/exercises/03-dotnet-upgrade.md) | Current name is **GitHub Copilot upgrade**; host may label entry **Upgrade** or **Modernize** | Baseline, real tool assessment/plan and bounded execution underway | Both app/tests on approved .NET 10 target + preserved workflow + upgrade PR |
-| [4 - WA public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | The WA license example is a fixed mock; other upstream examples remain New York material | Personal fork, baseline mock and reviewed improvement plan | Improved mock, actual tests and human-reviewed PR; no live Foundry claim |
+| [4 - WA public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Seven Washington-focused training paths use local mocks, not a live model or Foundry; labeled historical material retains New York examples | Personal fork, chosen baseline mock and reviewed improvement plan | Improved mock, actual tests and human-reviewed PR; no live Foundry claim |
 
 ## Rehearse what you will actually offer
 
@@ -69,9 +69,10 @@ Upgrade: verify the current host entry point and tool installation using the
 official install guide. Rehearse upgrading the two-project sample without
 silently swapping to a generic agent or a manual framework-string edit.
 
-WA assistant: rehearse personal fork creation, package installation and the
-local mock/tests. Budget for the inherited dependencies; use an approved
-alternate path if installation or public-fork policy blocks the exercise.
+WA prototypes: rehearse personal fork creation, package installation and the
+chosen local mock/tests. Six paths use Python; the .NET 9 path requires an
+approved isolated training exception. Use an approved alternate path if
+installation, runtime, or public-fork policy blocks the exercise.
 
 ## Differentiation and safe recovery
 

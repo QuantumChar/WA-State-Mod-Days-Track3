@@ -15,7 +15,7 @@ New to Git or cloud terms? See the [quick glossary](00-setup.md#quick-glossary).
 | [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Azure CLI for the Copilot route; approved Static Web Apps/GitHub integration, PowerShell 7 and local static server |
 | [2. Foundry agent + GitHub review/CI](exercises/02-foundry-agent-cicd.md) | Focused AI/DevOps introduction; 120-minute core + 40-minute buffer | New project/model, prompt agent, reviewed files, offline CI and evaluated second version | Python validator, Foundry Toolkit for VS Code/.NET runtime, Actions access and authorized Azure creation/model quota; no custom hosting or CI identity |
 | [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
-| [4. Washington public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Teams exploring an AI-service prototype with Copilot | Reviewed mock improvement, tests and PR in their own fork | Python 3.11+, approved package feed and permission to create a public fork |
+| [4. Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) | Teams exploring one of seven local training examples with Copilot | Reviewed mock improvement, tests and PR in their own fork | Public fork; Python 3.11+ and approved package feed for six paths, or an approved .NET 9 training exception for the .NET path |
 
 **New to the tools and approved for Azure?** Choose 1.
 **No Azure access?** Choose 4, or 3 if its .NET training runtime is approved.
@@ -44,7 +44,7 @@ The [presenter agenda](../presenter-kit/Day2-Track3-Plan.md) owns timing.
 Setup/access confirmation starts in the opening session, not before attendance.
 Cold-start installs, provisioning and access propagation count against the timebox;
 the Foundry core reserves 40 minutes for these within the 160-minute block.
-Exercise 4's core runs a mock locally, not a deployed agent. Record the last
+Exercise 4's core runs a mock locally, not a deployed agent or live model. Record the last
 working checkpoint if blocked; do not imply the mock invokes Foundry.
 If blocked, get authorized setup help, use an approved paired station or change
 to an enabled path; never assume another lab already has a project or identity.

@@ -2,7 +2,7 @@
 
 **A one-day, six-hour hackathon for state and public-sector teams.**
 Choose one Copilot-led exercise: publish a public-data website, create and version
-a Foundry agent, upgrade a .NET app, or improve a public-service assistant.
+a Foundry agent, upgrade a .NET app, or improve a public-service prototype.
 Leave with one evidenced result and a practical adoption plan.
 
 **No advance preparation or customer data is required.** Choose an exercise when
@@ -19,10 +19,10 @@ Choose by what you want to learn; each guide lists its requirements.
 | [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | Install PowerShell 7, Python/static server and Azure CLI; authorized Azure subscription to create the group/site and GitHub integration/Actions |
 | [2. Foundry agent + GitHub review/CI](labs/exercises/02-foundry-agent-cicd.md) - focused AI/DevOps path | Prompt agent, reviewed files, offline validation CI and an evaluated second version | Supplied instructions/five cases; Copilot helps author/review them, and Foundry Toolkit creates/tests versions | Python validator, Foundry Toolkit for VS Code/.NET runtime, Actions access and authorized Azure creation/model quota; no Azure CLI, SDK, custom hosting or CI deployment identity |
 | [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
-| [4. Washington public-service assistant](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) - Copilot and AI prototype path | Review and improve a mock constituent-services example; test and open a PR | Separate fork of Sean Gayle's hackathon use cases; WA license-renewal mock | Your own GitHub fork, Python 3.11+ and approved package-feed access; no Azure for core |
+| [4. Washington public-service prototypes](https://github.com/QuantumChar/ai-hackathon-use-cases/blob/main/WA-STATE-LAB.md) - Copilot and local mock path | Improve one of seven training examples; test and open a PR | Separate fork of Sean Gayle's hackathon use cases, with Washington scenarios and source pointers | Your own GitHub fork; Python 3.11+ and approved package feed for six paths; .NET 9 exception for the .NET path; no Azure for core |
 
 **Not sure?** Start with 1 for web development and publishing, or 4 for a
-mock public-service assistant. No Azure access? Choose 4, or 3 if its sample runtime is approved.
+mock public-service prototype. No Azure access? Choose 4, or 3 if its sample runtime is approved.
 For 2, use your Azure login and confirm permission to create resources and assign
 access. **You create a new group, Foundry project and model deployment inside the
 exercise**, with an authorized owner performing grants you cannot make.
