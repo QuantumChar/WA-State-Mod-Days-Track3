@@ -13,7 +13,7 @@ for one another.
 | Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
 |---|---|---|---|
 | [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Azure CLI for the Copilot route; approved Static Web Apps/GitHub integration, PowerShell 7 and local static server |
-| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners using an organizer-ready target | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved project/model; Python, Azure CLI, azd/Foundry tooling; metered usage and approved OIDC identity bound to your copy |
+| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners building from scratch | New Foundry project/model, model-backed hosted agent and GitHub-driven release | Install Python, Azure CLI and azd/Foundry tooling; authorized funded Azure subscription, creation/role-assignment permissions and quota; create OIDC identity in the guide |
 | [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
 | [4. Safe app change -> GitHub CI](exercises/04-safe-change-ci.md) | C# teams learning tests, review and quality automation | Search/filter slice with regression tests, reviewed PR and CI run | Approved legacy/supported sample runtime, GitHub Actions runner access |
 
@@ -26,7 +26,8 @@ A local-only/walkthrough fallback is useful learning but not a completed cloud d
 
 Choose one path above, then follow the **[three-step quick start](00-setup.md)**:
 create your own repository from the public template, clone/open it with your
-guide and Chat, and paste one readiness prompt. No repo or workspace is pre-created.
+guide and Chat, and paste one readiness prompt. No repo, workspace or Azure
+resource is pre-created; install missing tools and create path resources as directed.
 Your individual copy is the **team repo** mentioned in the guides. Keep PRs and
 Actions inside it, not the shared source. Expand help only if needed; a coach
 handles access/tooling blockers.
@@ -37,9 +38,11 @@ Then follow **only your chosen exercise's Step 1 onward**. Use the
 The shared event gives you 160 minutes of exercise time split around breaks/lunch,
 then 30 minutes for [adoption decisions](04-adopt.md), demo preparation and sharing.
 The [presenter agenda](../presenter-kit/Day2-Track3-Plan.md) owns timing.
-Setup/access confirmation happens in the opening session, not before attendance.
-If blocked, use a ready lab/approved paired station or change to an enabled path;
-do not spend the day installing tools or resolving tenant administration.
+Setup/access confirmation starts in the opening session, not before attendance.
+Cold-start installs, provisioning and access propagation count against the timebox;
+full Foundry plus CI can need follow-up. Record the last working checkpoint.
+If blocked, get authorized setup help, use an approved paired station or change
+to an enabled path; never assume another lab already has a project or identity.
 
 ## How to use Copilot in every path
 

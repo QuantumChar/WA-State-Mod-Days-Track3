@@ -35,7 +35,11 @@ Do not use the unrelated Azure service/SKU-upgrade workflow for this app exercis
 
 **Work laptop or lab:** both need the approved SDKs/runtimes and specialized
 upgrade integration, not just Copilot Chat. Do not assume a blank lab has those
-tools; a coach confirms approved setup or provides a compatible station/walkthrough.
+tools; a coach helps with approved installation/access rather than assuming a prepared station.
+Install missing SDKs/runtimes and the upgrade integration using
+[Install missing tools](../00-setup.md#install-missing-tools), checking the
+baseline/target versions before Step 1. No running app, local database, test results,
+branch or CI workflow exists until you clone, restore/run and create them here.
 The app and all fictional jobs/tests are included. No customer source or data,
 Azure subscription or private files are needed.
 

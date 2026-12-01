@@ -17,14 +17,16 @@ not only an administrator's machine. Open the repo README, sample app, test outp
 Copilot Chat, and [team workbook](../templates/team-workbook.md).
 Have preapproved clean starters and recorded/screenshot demos available for the
 paths being offered. Enable the offered lab paths and assign coaches before the
-day; attendees choose on arrival. Do not rely on personal datasets or participant
-installation/tenant administration to make a path work.
+day; attendees choose on arrival. Include the documented approved tool installs
+and resource creation during the event. Do not rely on personal datasets,
+pre-provisioned participant resources or attendees holding tenant-admin roles.
 Use the [exercise coaching matrix](exercise-coaching.md).
 Demonstrate one Copilot prompt driving a reviewed local/CLI action, not only
 copying code or navigating a portal. Keep manual Learn/UI routes as alternatives.
 Share the public template URL. Demonstrate **Use this template > Create a new
 repository**, then clone/open that individual copy, guide and Chat. No repo or
-workspace is pre-created. Verify each origin and keep PRs/Actions in that copy.
+workspace or cloud project/model/identity is pre-created. Verify each origin and
+keep PRs/Actions in that copy.
 Only GitHub credentials and Copilot licensing are assumed supplied; check tools
 and cloud access rather than assuming them.
 Do not include real tenant IDs, attendees, or credentials in projected windows.
@@ -34,15 +36,21 @@ app, not a .NET Framework/Web Forms migration demonstration. Be explicit about
 what it proves. Its unsupported runtime requires a training exception or a
 rehearsed supported-runtime variant. Do not advertise a completed runtime upgrade.
 
+Cold-start installs, provisioning, quota and role propagation consume time.
+Exercise 2 documents every creation/CI step but can exceed its 160-minute block.
+Rehearse actual elapsed time and announce which proven checkpoint may need
+continuation. Preserve the six-hour agenda; do not omit creation or call a
+first deployment a completed CI release.
+
 ## Six-hour run of show
 
 | Elapsed / minutes | Lead says or does | Participants do | Checkpoint / coaching action |
 |---|---|---|---|
 | 0:00-0:15 / 15 | Welcome; show chooser, laptop/lab options, supplied content and safety rules. | Choose one path/team and environment; start day-of access checks. | No own data/code required; identify tools/access missing in either environment. |
-| 0:15-0:35 / 20 | Lead gives short plan/code/review/check demo while access coaches resolve setup. | Open selected guide/starter/workbook and confirm Copilot/team repo/path dependencies. | After ten minutes blocked, use ready lab/approved paired station or switch path; no policy bypass. |
+| 0:15-0:35 / 20 | Lead gives short plan/code/review/check demo while coaches help with approved installs/access. | Create/clone own repo, open guide/Chat and confirm selected dependencies. | After ten minutes blocked, get authorized help, use approved pairing or switch path; no assumed ready-made resources. |
 | 0:35-1:00 / 25 | Open the [exercise chooser](../labs/README.md); coach each guide's plan/baseline step. | Plan selected website/agent/upgrade/app-change outcome with Copilot. | Verified baseline/source/target; small acceptance condition. |
 | 1:00-1:10 / 10 | Break. | Break. | Coaches triage without consuming the next lab. |
-| 1:10-2:00 / 50 | Coach selected guide's scaffold/build/assessment and checks; see path matrix. | Build website, scaffold/customize agent, assess/plan upgrade, or characterize app behavior. | Source and proposed change understood; checks/evaluation criteria reviewed. |
+| 1:10-2:00 / 50 | Coach scaffold/build/assessment, new resource creation and checks; see path matrix. | Build website, scaffold/provision new Foundry resources before model testing, assess upgrade, or characterize app behavior. | Source/resources and acceptance criteria reviewed; restricted owners available for scoped grants. |
 | 2:00-2:45 / 45 | Coach incremental changes and explicit approval of cloud/release steps. | Continue selected guide; get a working increment or reviewed upgrade progress. | Happy path or bounded partial result before lunch; no surprise tenant administration. |
 | 2:45-3:30 / 45 | Lunch. | Lunch. | Do not depend on working lunch to finish. |
 | 3:30-4:10 / 40 | Coach validation, PR review and approved deployment/CI for the selected path. | Complete path evidence, including actual run/endpoint for cloud paths. | No local-only result mislabeled as cloud deployment; disclose gaps. |
@@ -65,6 +73,8 @@ rehearsed supported-runtime variant. Do not advertise a completed runtime upgrad
 > laptop or the lab session we provide. Public/sample content and fictional test
 > fixtures are included; your own application and data are not needed. Choose a
 > path now, then a coach can help check its tools and access.
+> No cloud project or deployment identity is waiting for you: your guide creates
+> those with Copilot, your Azure login and authorized access assignments.
 
 > We will use Copilot throughout, including reviewed terminal commands for
 > GitHub and Azure. Manual walkthroughs are there if you prefer them. You still

@@ -16,18 +16,19 @@ Choose by what you want to learn; each guide lists its requirements.
 
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
-| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | PowerShell 7; Python 3/static server; Azure CLI for the Copilot route; Static Web Apps scope/plan, GitHub integration and Actions |
-| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Sample-compatible Python; azd/Foundry extensions and Azure CLI; approved project/model, tracing, quota and CI identity bound to your copy |
+| [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | Install PowerShell 7, Python/static server and Azure CLI; authorized Azure subscription to create the group/site and GitHub integration/Actions |
+| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Install sample-compatible Python, azd/Foundry extensions and Azure CLI; funded Azure subscription, creation/role-assignment authority and model quota |
 | [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
 | [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) - C#/testing path | Search/filters, regression tests, human review and GitHub CI | Included MVC app, fictional jobs, tests and inactive CI example | Approved sample SDK/runtime; package-feed access; GitHub Actions runner permissions |
 
 **Not sure?** Start with 1 for web development and publishing, or 4 for C# and
 testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
-For 2, ask a coach to confirm the assigned Foundry project/model and CI identity
-are ready; creating tenant infrastructure is not an attendee setup task.
+For 2, use your Azure login and confirm permission to create resources and assign
+access. **You create the group, Foundry project/model, tracing and CI identity
+inside the exercise**, with an authorized owner performing grants you cannot make.
 The [Foundry preparation responsibilities](presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when)
-explain what authorized event owners prepare beforehand and bind to your new
-repo during the event; GitHub credentials/Copilot alone do not provide that access.
+separate access/policy checks from day-of creation. No cloud resources are
+pre-created. GitHub credentials/Copilot alone do not provide Azure permissions.
 
 ## 2. Start in three steps
 
@@ -38,11 +39,12 @@ Open the **[day-of quick start](labs/00-setup.md)**:
 2. **Clone your copy and open your exercise and Copilot Chat.**
 3. **Paste the readiness prompt, then begin your exercise.**
 
-No separate installation checklist to work through. Copilot checks only your
-selected path; coaches handle missing access/tools or move you to a ready lab.
+Copilot checks only your selected path; expandable installation instructions
+cover missing tools. Coaches help with authorized setup/access.
 Detailed clicks, dependencies and troubleshooting are expandable help, not
 additional required steps. Everyone uses supplied samples, not personal files.
-No pre-created repository or workspace is needed. Each attendee works in their
+No pre-created repository, workspace, project or deployment identity is needed.
+Each attendee works in their
 own copy (called the **team repo** in the exercises); PRs and Actions stay there.
 GitHub credentials/Copilot licensing do not imply an installed editor, Git,
 runtime tools or Azure access. The quick start checks these rather than assuming them.
@@ -61,6 +63,9 @@ the [team workbook](templates/team-workbook.md) for observed results and follow-
 decisions. Use supplied public/sample content, not your own data.
 Cloud access blocked? A local-only result is useful learning, but not a completed
 Azure/Foundry deployment. No path requires production access.
+The guides start from scratch, including missing tools and cloud resource
+creation. The 160-minute exercise block is a timebox, not a guarantee: a full
+Foundry cold start plus CI may require follow-up. Save the last proven checkpoint.
 
 ## The six-hour experience
 
@@ -102,8 +107,10 @@ cloud sample, account permissions and deployment paths before customer delivery.
 
 ## Presenter and coach resources
 
-Attendees do not complete advance setup. Organizers prepare and rehearse the lab,
-cloud resources and access so participants can choose and begin in the room.
+Attendees do not complete advance setup. Organizers verify accounts, permissions,
+policy and installation channels, and rehearse using separate disposable
+resources. Attendees create their own lab resources during the selected exercise;
+presenter preparation does not mean pre-provisioned participant projects.
 
 | Resource | Purpose |
 |---|---|

@@ -8,7 +8,9 @@ and an HTTPS Azure Static Web Apps URL displaying the reviewed snapshot.
 
 Work in this path only; do not complete the .NET labs first. The six-hour event
 provides 160 minutes of exercise time plus shared adoption/demo time. Allocate
-25 minutes to plan/data review, 50 to build/test, and 85 to review/publish/verify.
+25 minutes to plan/data review, 50 to build/test, and 85 to review/create/publish/verify.
+Missing-tool installation, Azure provisioning and sign-in delays may need more
+time; preserve the last working checkpoint instead of claiming an unfinished deployment.
 Cloud creation and publication require the organizer's approval before execution.
 
 ## Before you begin
@@ -17,12 +19,14 @@ Cloud creation and publication require the organizer's approval before execution
   and create/clone your individual repository copy (the **team repo** below).
   No advance preparation is required.
 - Use VS Code + GitHub Copilot, Git, PowerShell 7, and Python 3 or an approved
-  local static server. You do not need .NET for this path.
+  local static server. Install missing tools using
+  [day-of tool setup](../00-setup.md#install-missing-tools). You do not need .NET.
 - The primary cloud route uses **Azure CLI (`az`)** from Copilot's terminal tools.
   GitHub CLI (`gh`) supports PR/run inspection; manual alternatives remain below.
   Azure tooling/extensions do not come automatically with Copilot Chat.
-- Have an approved Azure subscription/resource scope, Static Web Apps availability,
-  permitted plan, GitHub integration/Actions permissions, and a cleanup owner.
+- Use an approved Azure login with a funded subscription and permission to create
+  a resource group/Static Web App and authorize GitHub integration/Actions.
+  No resource group, website or deployment workflow is pre-created.
 - Approve public access to the **site content** even if source code is private.
   Never publish internal repo folders, prompts, keys, or account configuration.
 - Inspect [USGS feed documentation](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php)
@@ -31,8 +35,8 @@ Cloud creation and publication require the organizer's approval before execution
 
 **Work laptop or lab:** the dependencies above apply in either environment.
 Use your own repository copy in either environment; no workspace is pre-created.
-Check the required tools and approved Azure target rather than assuming a blank
-lab supplies them. A coach confirms repo integration and cloud permissions separately
+Install the required tools and create the Azure resources in Step 7 rather than
+assuming a blank lab supplies them. Confirm creation permissions separately
 from software availability. All source data and test fixtures are supplied;
 you do not need files or datasets from your laptop.
 
@@ -198,7 +202,7 @@ branch only after agreeing that its contents may be public.
 **Check:** your own team repo/branch contains `index.html` in the site directory.
 The shared workshop source repository is not your deployment target.
 
-## Step 7 - create the Azure Static Web App
+## Step 7 - create the resource group and Azure Static Web App
 
 ### Recommended: ask Copilot to create it with Azure CLI
 
@@ -213,7 +217,7 @@ session, not as hard-coded values in the shared workshop:
 
 | Detail | Value to confirm |
 |---|---|
-| Azure subscription and existing resource group | Exact assigned training scope; do not create an unapproved group |
+| Azure subscription and new resource group | Confirm the funded subscription and a new unique group name/region within the permitted creation scope |
 | Static Web App name, region and plan | Team-unique approved name/location/SKU; do not accept a guessed region/default cost |
 | GitHub destination | Actual team repo HTTPS URL and merged deployment branch, usually `main` |
 | Content folder | `starter-apps/public-data-site`; no API or build-output folder |
@@ -227,9 +231,10 @@ Read this exercise and the real files under starter-apps/public-data-site.
 Use the current Azure CLI staticwebapp create reference:
 https://learn.microsoft.com/en-us/cli/azure/staticwebapp?view=azure-cli-latest
 Inspect installed az help, the signed-in account and this repo's origin/base branch.
-Use only the coach-confirmed subscription, existing resource group, app name,
-region, plan and team repo. Ask for missing values; never guess them.
-Check whether the assigned app already exists before proposing creation.
+Use the confirmed subscription and propose a new resource group, app name,
+region and plan with my repo. Ask for missing approvals; never invent existing IDs.
+Using current az group help, propose creating the dedicated group first,
+then the Static Web App inside it. Check for name collisions or partial work.
 If it belongs to another team or has unexpected repo integration, stop.
 For a new app, propose az staticwebapp create with this team's GitHub source
 and deployment branch, app-location starter-apps/public-data-site,
@@ -237,18 +242,20 @@ empty API/output locations, and interactive --login-with-github.
 Verify installed CLI flags/quoting. Do not request or embed a personal access token.
 Explain the Azure CLI GitHub App authorization scope, resource/cost impact,
 public exposure, and that creation can commit a workflow and start deployment.
-Show the exact command and verification plan. Do not create, connect or deploy yet.
+Show both exact commands in order, cost/exposure and the verification plan.
+Do not create the group, connect or deploy yet.
 ```
 
 Review the command with a coach. The signed-in identity/subscription, team repo,
 region, folder and cost/exposure must match. A generated command is not evidence
-the app exists. After approving the **specific** proposed operation, send:
+the app exists. After approving the **specific** proposed operations, send:
 
 ```text
-I approve only the Static Web App creation and GitHub integration we just reviewed,
-within the confirmed training scope. Run that command once.
+I approve only the dedicated resource group, Static Web App creation and GitHub
+integration we just reviewed, within the confirmed scope. Create the group first,
+verify its actual ID/location, then create the reviewed app inside it once.
 Pause for me to complete any browser GitHub authorization myself.
-Do not broaden organization access, create other resources or reveal tokens.
+Do not broaden organization access, create unrelated resources or reveal tokens.
 Verify the actual resource, linked repo/branch, returned hostname and workflow/run.
 If the operation fails or times out, inspect actual state before any retry;
 do not create a duplicate app or claim deployment succeeded.
@@ -256,8 +263,8 @@ do not create a duplicate app or claim deployment succeeded.
 
 The CLI can generate a deployment workflow and secret in the team repo, just
 like the portal integration. Verify the actual result; do not print secret values.
-If an authorized owner already supplied the correctly linked app, inspect and reuse it with
-coach approval instead of creating another. Continue to Step 8 in either case.
+If an earlier attempt created the group/app, inspect that exact state and resume
+with approval instead of creating a duplicate. This is recovery, not a prerequisite.
 
 ### Manual alternative: portal walkthrough
 
@@ -267,7 +274,8 @@ with the choices below **instead of** the CLI creation route. Do not create a
 second app if the Copilot route already succeeded.
 
 1. In Azure portal, choose **Create a resource > Static Web Apps > Create**.
-2. Select the approved subscription and dedicated training resource group/name.
+2. Select the approved subscription and **Create new** resource group; enter
+   the reviewed unique group name and new Static Web App name.
    Choose the organizer-approved plan; Free is suitable only when available and permitted.
 3. Choose **GitHub** as source. Authenticate using your approved identity;
    approve integration access only within the agreed repository scope.
@@ -349,10 +357,12 @@ not merely generated HTML or an Azure resource with a placeholder page.
 | Workflow fails | Review the failing step with Copilot using sanitized logs; never paste deployment secrets |
 | Live refresh unavailable | Use prepared public snapshot and disclose age; never silently relabel synthetic data |
 
-After evidence is retained under the event policy, the authorized owner deletes
-only the specific training Static Web App if no longer needed, disables its
-deployment workflow and removes the now-unneeded deployment secret/integration
-access. Do not delete a shared resource group or unrelated resources.
-Ask Copilot to inventory only this team's app/workflow and propose exact cleanup
+After evidence is retained under the event policy, the authorized owner first
+disables the deployment workflow, then deletes the specific training Static Web
+App if no longer needed and removes its deployment secret/integration access.
+Include the **new resource group** in the inventory; delete it only after verifying
+it contains solely this exercise's disposable resources and separately approving
+that exact deletion. Never delete a shared group or unrelated resources.
+Ask Copilot to inventory only this exercise's group/app/workflow and propose exact cleanup
 actions, costs and consequences first. Deletion or credential revocation needs
 separate owner approval; generating a cleanup plan does not authorize running it.

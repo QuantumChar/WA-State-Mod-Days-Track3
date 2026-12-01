@@ -4,10 +4,14 @@ Use the [canonical six-hour agenda](Day2-Track3-Plan.md) and
 [customer chooser](../labs/README.md). Each team completes **one** exercise, not
 four rotations. Exercise work gets 160 minutes; common adoption/demo time follows.
 Attendees arrive without advance preparation or personal data/code. Organizers
-rehearse tools and any offered cloud targets; the opening 35 minutes include exercise choice,
+rehearse approved tool installation and new cloud-resource creation; the opening
+35 minutes include exercise choice,
 work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-setup.md).
 Blank individual labs supply GitHub credentials and a Copilot license, not a
-pre-created repo/workspace. Verify tools and cloud/CI access separately.
+pre-created repo/workspace or cloud assets. The guide creates all resources.
+Verify tools and creation/role authority separately. The complete Foundry
+cold-start plus CI can exceed the 160-minute block; disclose the proven checkpoint
+and continuation plan rather than promising every participant a full deployment.
 
 ## Teach the Copilot-first pattern
 
@@ -38,20 +42,24 @@ boundaries. Never interpret a planning prompt as deployment authorization.
 
 Website: refresh/review the snapshot; confirm attribution and stale/empty/error
 behavior; rehearse the primary Copilot/Azure CLI create route, interactive GitHub
-authorization, generated workflow sync, no-build settings and actual release.
+authorization, **new resource-group/site creation**, generated workflow sync,
+no-build settings and actual release.
 Check the manual portal fallback too, without creating duplicate resources.
 Do not use a screenshot's earthquake count as a fixed expected result.
 
 Foundry: choose and freeze the official sample/version for the event. Rehearse
-runtime, project/model selection, role/network access, tracing, deploy/invoke
-and OIDC CI. Lead with the Copilot/official CLI scaffold route; keep the Toolkit
-wizard as an alternative. The repo's Foundry inputs are not a prebuilt deployable agent.
+tool installation, **new group/account/project/model/tracing provisioning**,
+scoped user/agent grants, local model tests, deploy/invoke and **new CI
+identity/federation/environment** before OIDC CI. Lead with the Copilot/official
+CLI scaffold route; keep the linked official UI alternatives.
+The repo's Foundry inputs are not a prebuilt deployable agent.
 Have a coach who can interpret actual sample and pipeline output.
 The [Foundry preparation responsibility matrix](repeat-event.md#foundry-preparation-who-does-what-and-when)
 names the Azure, identity, GitHub and tooling owners, evidence due before the
-event, and the per-repo binding/handoff due after each attendee creates a copy.
-"Presenter-managed" means coordinating those owners, not asking attendees to
-administer the tenant or expecting the presenter to hold every role.
+event, and the resource/identity creation steps performed during the guide.
+"Preparation" means checking permission/policy and rehearsing a separate disposable
+scope, not pre-creating participant projects or requiring tenant administration
+by every attendee. Authorized owners make grants the attendee cannot make.
 
 Upgrade: verify the current host entry point and tool installation using the
 official install guide. Rehearse upgrading the two-project sample without
@@ -73,8 +81,10 @@ workflow only in a team repo. Runtime approval and Actions policy must be ready.
 - CI blocked: local test evidence is useful but not proof a hosted workflow ran.
 
 For larger groups, assign coaches by path and publish path-specific help channels.
-Avoid a live plenary demonstration that creates everyone's Azure identities or
-model deployments. Those are pre-event readiness tasks.
+Do not create everyone's resources during the common plenary. Coaches support
+each participant's reviewed creation steps inside the selected exercise, with
+authorized owners available for scoped grants. No projects/models or identities
+are pre-event lab assets.
 
 ## Content readiness vs deployment readiness
 

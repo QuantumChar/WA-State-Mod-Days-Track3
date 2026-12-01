@@ -141,7 +141,8 @@ same checks/review and deployment approval.
 
 Merge only if authorized and required checks/approvals pass. For the website,
 merging to its deployment branch can publish content. For the Foundry path,
-initial deployment is manually dispatched behind the approved environment.
+the first hosted deployment uses reviewed local source; later CI redeployments
+are manually dispatched behind the environment created in that exercise.
 For local .NET paths, the quality workflow only builds/tests; it does not deploy.
 
 Record the actual PR/commit and relevant run URL. If you cannot push or merge,

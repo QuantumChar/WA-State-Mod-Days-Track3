@@ -27,6 +27,10 @@ copy. These dependencies apply on your work laptop **and** in the lab:
 | GitHub Actions | Runner and workflow permissions are available for the hosted CI outcome |
 
 Do not assume a blank lab includes the required tools or a workspace.
+Install the missing SDK/runtime and optional CLI tools using
+[Install missing tools](../00-setup.md#install-missing-tools), then return here.
+The copied source is the starter, not a running app/database or active pipeline:
+restore/run it and create the branch, tests/change and CI workflow in this exercise.
 A coach helps with approved setup/access if a dependency is missing; do not disable policies or install
 unapproved runtimes. The included app, fictional jobs, tests and CI example
 provide all exercise material. No customer application, dataset or laptop files

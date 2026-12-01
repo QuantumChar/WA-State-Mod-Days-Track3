@@ -16,6 +16,13 @@
   expandable help or the selected exercise, not another mandatory checklist.
   Blank individual labs have only GitHub credentials and a Copilot license;
   do not assume a pre-created repo/workspace or installed tools/cloud access.
+  Document approved installation of missing selected-path tools. Create resource
+  groups, Foundry accounts/projects/models, tracing, access assignments and new
+  CI identities/federation/environments/workflows during the exercise, in order.
+  Never replace those steps with presenter pre-provisioning. Existing funded
+  subscription/login/creation authority remain explicit access prerequisites;
+  an authorized owner performs grants the attendee cannot make. Disclose cold-start
+  timing limits without claiming source-only work completes a cloud/CI outcome.
   Use the public template for independent participant copies; explain public
   fork/PR-target limitations as an alternative. "Team repo" means that individual
   copy. Keep PRs/Actions in it, never the source. Reuse an existing correct copy.

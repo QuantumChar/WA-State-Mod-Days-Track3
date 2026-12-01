@@ -3,6 +3,10 @@
 **No advance preparation, personal app or customer data is needed.**
 Choose [one exercise](../README.md#1-choose-exercise), then complete these steps
 once. Use the expandable help below **only if you need it**.
+No repositories, workspaces, Azure resource groups, Foundry projects/models,
+CI identities or workflows are pre-created for you. Create them in the selected
+exercise. Existing login credentials, licenses and permission to use a funded
+Azure subscription are access prerequisites, not supplied lab infrastructure.
 
 ## 1. Create your own repository copy
 
@@ -20,6 +24,8 @@ If account policy blocks creation, ask a coach; do not bypass it.
 
 ## 2. Open your copy, your guide and Copilot Chat
 
+If the editor/Git/Copilot tools are missing, first follow
+[Install missing tools](#install-missing-tools) below, then return here.
 In **your new repository**, select **Code > Local > HTTPS** and copy the URL.
 In VS Code, press `Ctrl+Shift+P`, select **Git: Clone**, paste that URL, choose
 a writable folder, then select **Open**. Complete approved sign-in/trust prompts
@@ -27,8 +33,8 @@ yourself. If your copy is already cloned, use **File > Open Folder** instead.
 
 That folder is your **workspace**. You should see `README.md`, `labs` and
 `starter-apps` in Explorer. Do not clone the shared source as your working copy.
-If VS Code, Git or Copilot is unavailable, ask a coach to help with approved setup;
 GitHub credentials and a Copilot license alone do not install those tools.
+The same installation instructions apply in any approved environment.
 
 Open the exercise you chose **inside your copy**:
 [1 - Website](exercises/01-public-data-website.md) /
@@ -51,8 +57,11 @@ tools using read-only/version commands. Confirm origin is my new exercise copy,
 not QuantumChar/WA-State-Mod-Days-Track3; ask me for my copy's URL if uncertain.
 Report missing sign-ins/permissions separately from missing software; do not
 claim access you could not verify. Never request or reveal credentials.
+Missing software is an installation step, and an absent project/model/identity
+is expected: the exercise creates it. Don't require a pre-created cloud target.
 Do not install, edit, create a branch, commit, push or create cloud resources.
-Tell me either "Ready: start Step 1" or the blocker to take to a coach.
+Tell me "Ready: start Step 1", the next tool-install step, or a genuine
+account/policy/permission blocker. Cloud creation needs its later explicit approval.
 ```
 
 **Ready?** Start **Step 1 of your chosen exercise**. You do not need to read
@@ -60,8 +69,8 @@ the help sections below or set up tools for any other path.
 Copy the [team workbook](../templates/team-workbook.md) when you begin recording
 results; save notes outside the website's publish folder and do not commit private notes.
 
-**Blocked?** Raise your hand or use the event's help channel. A coach can fix
-access, move you to a ready lab/approved paired station, or suggest another
+**Blocked?** Raise your hand or use the event's help channel. A coach can help
+with approved installation/access, pairing, or suggest another
 enabled exercise. Do not spend more than ten minutes troubleshooting alone.
 
 ## Public-sector rules of engagement
@@ -70,6 +79,65 @@ Use the supplied fictional samples or approved public data, never resident
 records, restricted code or secrets. Review Copilot's commands and edits.
 Sign-in/MFA, human review and cloud publication/resource approvals remain human
 actions; this readiness prompt authorizes none of them.
+
+<details>
+<summary>Starting without tools? Install the editor, Git and only your exercise's tools</summary>
+
+### Install missing tools
+
+These are day-of steps, not attendee homework. Reuse an installed compatible
+tool instead of reinstalling. Use approved software channels; do not bypass
+device restrictions. If installation needs administrator approval, ask the
+authorized owner to perform that specific installation during setup.
+
+1. **Editor:** download/install [VS Code](https://code.visualstudio.com/docs/setup/setup-overview)
+   for your OS, then open it. On Windows, use the approved User Installer when
+   permitted. If extensions require approval, obtain it rather than sideloading.
+2. **Git:** install [Git for your OS](https://git-scm.com/downloads), restart
+   VS Code/its terminal and run `git --version`. Then use **Git: Clone** in Step 2.
+3. **Copilot:** follow [VS Code Copilot setup](https://code.visualstudio.com/docs/copilot/setup),
+   enable the official GitHub Copilot integration and sign in with your licensed
+   account. Open Chat and confirm it responds. Complete browser/MFA yourself.
+4. **Selected-path tools only:** use the official installers below, reopen the
+   terminal as needed and run the version check. Install project dependencies
+   later from the actual starter/sample manifest, not from an invented package list.
+
+| Exercise / tool | Official installation route | Verify after installation |
+|---|---|---|
+| All, optional GitHub CLI for Copilot-driven PRs/runs | [GitHub CLI](https://cli.github.com/) or browser GitHub alternatives | `gh --version`; complete approved interactive sign-in, then `gh auth status` |
+| 1: PowerShell 7 | [Install PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell) | `pwsh --version`; select that terminal profile for snapshot commands |
+| 1: Python static server; 2: sample-compatible Python | [Python downloads](https://www.python.org/downloads/); for 2 use the current sample's Python version (currently 3.13+) | `python --version`; ensure this is the intended interpreter |
+| 1/2: Azure CLI | [Install Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) | `az version`; complete your approved Azure browser login |
+| 2: azd and Foundry extensions | [Foundry Dev Pack](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-cli-sdk#install-foundry-devpack) | `azd version`; `azd ai agent --help` responds after approved extension setup |
+| 3: .NET 8 training baseline and .NET 10 target; 4: sample runtime | [.NET downloads](https://dotnet.microsoft.com/en-us/download/dotnet); install SDKs and required ASP.NET Core runtimes, not only an editor extension | `dotnet --list-sdks`; `dotnet --list-runtimes`; .NET 8 requires the documented isolated-training approval |
+| 3: specialized upgrade integration | [GitHub Copilot upgrade installation](https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-upgrade/install) for your chosen host | Confirm its actual Upgrade/Modernize entry before starting the assessment |
+
+Foundry DevPack can also add a skill and host-specific editor extensions; review
+the bundle before approving it, or use that article's separate-tool instructions.
+Python command names differ by OS: use the installed `python`, `python3` or `py`
+consistently and confirm its version before running the guide's examples.
+
+**Copilot-first alternative:** if you can already open local Copilot Chat, paste:
+
+```text
+Help install only missing tools for my chosen workshop exercise on this OS.
+Read this guide if available; otherwise ask which exercise and OS I am using.
+Check versions using read-only commands if you have local terminal access.
+Use official vendor installation instructions and my approved software channel.
+Show the exact package/version, source, permissions and command before each install.
+After I approve one installation, run it only if your tools permit it; otherwise
+give me the exact manual steps. Recheck versions and stop on failure.
+Do not install unrelated tools, bypass device policy or create cloud resources.
+Leave sign-in/MFA to me and never request credentials.
+```
+
+If only [browser Copilot Chat](https://github.com/copilot) is available, use it
+to explain the official installation steps. Browser Chat cannot inspect or install
+tools on your local machine; perform those steps yourself. Return to setup Step 2
+when VS Code, Git and Copilot are ready. Keep path-specific installations scoped
+to the chosen exercise rather than installing everything for all four paths.
+
+</details>
 
 <details>
 <summary>Need help opening the workspace or Chat? Detailed clicks and terminal alternative</summary>
@@ -179,7 +247,7 @@ Check **only** the chosen guide's dependencies:
 | Exercise | Path-specific requirements |
 |---|---|
 | [1 - Website](exercises/01-public-data-website.md#before-you-begin) | PowerShell 7; Python 3/approved static server; Azure CLI for the Copilot route; approved Static Web Apps scope/plan, public content and GitHub/Actions integration |
-| [2 - Foundry](exercises/02-foundry-agent-cicd.md#dependencies-and-day-of-access) | Sample-compatible Python; azd/Foundry extensions and approved Azure CLI; assigned project/model, quota/network, tracing, CI OIDC identity/roles and budget; Toolkit is a manual alternative |
+| [2 - Foundry](exercises/02-foundry-agent-cicd.md#dependencies-and-day-of-access) | Install sample-compatible Python, azd/Foundry extensions and Azure CLI; use an authorized Azure subscription to create the group/project/model, tracing, roles and CI OIDC identity during the exercise |
 | [3 - Upgrade](exercises/03-dotnet-upgrade.md#before-you-begin) | Approved .NET 8 training baseline and .NET 10 SDK/runtime; specialized GitHub Copilot upgrade integration; approved package feeds |
 | [4 - Safe change](exercises/04-safe-change-ci.md#dependencies-and-supplied-content) | Approved sample SDK/runtime and package feeds; GitHub Actions runner permissions; no Azure access needed |
 
@@ -194,14 +262,16 @@ tokens or MFA codes in Chat. References:
 [Azure CLI sign-in](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli-interactively)
 and [azd authentication](https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/reference#azd-auth).
 
-Installed tools/Copilot entitlement do not grant Azure/Foundry access. Organizers
-prepare the approved subscription/project, scope, exposure, budget, identity,
-network and cleanup owner for cloud paths. Attendees do not need a personal
-subscription when a lab target is assigned. Migration extensions need separately
-approved disposable source/destination resources. Never guess cloud targets.
+Installed tools/Copilot entitlement do not grant Azure/Foundry access. Sign in
+to an authorized, funded subscription and confirm permitted creation scope,
+exposure, budget/network rules and cleanup owner. The cloud exercises create
+their resources and access assignments; an authorized owner performs any grant
+the attendee cannot make. No project/model/group or deployment identity is supplied.
+Do not silently sign up for paid services or assume a personal subscription.
+Migration extensions need separately approved source/destination creation.
 The new repo does not inherit Azure integration, Actions secrets, environments
-or OIDC federation. For Foundry CI, an authorized coach binds the actual new
-owner/repo/environment to the approved identity before a deployment workflow runs.
+or OIDC federation. Exercise 2 creates a new CI managed identity, its project
+roles and exact repo/environment federation before running deployment CI.
 Private repositories can have Actions usage/plan limits; confirm runner availability
 and the approved budget rather than changing visibility to work around a limit.
 

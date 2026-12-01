@@ -16,11 +16,16 @@ from the public template under the attendee's account, clone/open that copy,
 run its starter, get a Copilot response, complete checks and the specified
 release outcome, and deliver the four-minute demo.
 Have a separate presenter copy so demonstration edits do not pre-solve the team starter.
-Confirm the unsupported .NET 8 training decision for .NET teams and the exact
-project/model/identity/permission setup for cloud teams before opening the room.
-There is **no attendee advance preparation** or pre-created repo/workspace.
+Confirm the unsupported .NET 8 training decision and approved installation route,
+plus cloud creation/role authority and permitted scope before opening the room.
+There is **no attendee advance preparation** or pre-created repo/workspace,
+resource group, Foundry project/model, tracing, CI identity or workflow.
 Blank labs provide GitHub credentials and a Copilot license; inventory tools and
-approved setup channels separately. Organizers confirm any offered cloud targets.
+approved setup channels separately. Organizers rehearse new resource creation in
+separate disposable scopes; attendees create their own resources inside the guides.
+Keep an authorized owner available for restricted role/identity actions.
+Full Foundry cold-start plus CI can exceed the 160-minute exercise block; label
+partial checkpoints and continuation work honestly.
 Attendees create their individual copy and choose an exercise on arrival.
 Have the shared [day-of setup check](../labs/00-setup.md) open for both work
 laptops and lab sessions. No customer datasets, files or source code are needed.
@@ -39,7 +44,7 @@ require normal approval, or use a permitted on-screen review.
 
 | Elapsed | Evidence to ask for | If absent |
 |---|---|---|
-| 0:35 | Path and work-laptop/lab choice; Copilot, repo and selected dependencies work | Access coach supplies ready lab/approved pairing or helps select another enabled path |
+| 0:35 | Path selected; individual repo/Chat ready or missing-tool installation underway | Coach helps with approved installation/access or pairing/path change; no pre-created cloud targets |
 | 1:00 | Selected path, verified baseline/source/target, one acceptance condition | Pair or select a path whose prerequisites are ready |
 | 2:00 | Working scaffold/assessment and reviewed checks for that path | Reduce to one behavior; coach expected results, not more scaffolding |
 | 2:45 | First working increment | Drop stretch goals; preserve build and state |
@@ -56,7 +61,7 @@ keyboard or treating longer agent runs as progress.
 | Situation | Safe facilitation response |
 |---|---|
 | No customer use case / floater | Join a team with a concrete reviewer or mission-owner role; choose an included starter path |
-| Copilot/access failure after ten minutes | Route to access owner; use a ready lab/approved paired station or another enabled path; label walkthrough-only results |
+| Copilot/access failure after ten minutes | Route to access owner; use approved setup help/pairing or another enabled path; label walkthrough-only results |
 | Copilot Chat works but a CLI action fails | Check that specific tool, signed-in identity and role; use the documented manual alternative without requesting tokens in Chat |
 | Team wants a full rewrite | Name one user-visible outcome and defer everything else |
 | Runtime upgrade becomes dependency troubleshooting | Stop at the agreed checkpoint; preserve baseline, capture blockers and upgrade plan; do not claim a completed upgrade |
