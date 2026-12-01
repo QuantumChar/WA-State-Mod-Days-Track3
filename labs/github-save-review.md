@@ -1,9 +1,11 @@
 # Shared step: save, review and release through GitHub
 
-Use this after your selected exercise's local checks. The organizer supplies a
-writable **team repo**, its clone URL, approved visibility and base branch.
+Use this after your selected exercise's local checks. Your **team repo** is the
+individual copy you created during setup, with its own origin and default branch
+(usually `main`). You do not need an organizer-created repo.
 Do not push workshop changes to another customer's or the shared source repo.
-Creating a public fork is not a workaround for denied access.
+The template route is recommended; the documented fork alternative is allowed
+only under event policy, never as a workaround for denied access.
 Workspace/Chat not ready? Complete the [three-step quick start](00-setup.md)
 first. These instructions assume the whole team repo is open in VS Code and
 your selected exercise branch is active.
@@ -111,6 +113,14 @@ summary. Add actual commands/outcomes, safe evidence and limitations.
 Have a teammate review. Request Copilot review if enabled, inspect its comments,
 and decide what to change. Re-run checks after fixes. Do not treat generated
 approval text as a real review or passing check.
+Working individually? Ask a neighboring attendee or coach to review your diff.
+If using a private copy, invite only an approved reviewer through **Settings >
+Collaborators** using the normal authorization process, or review the diff
+together on screen if permitted. Do not change visibility for convenience.
+
+**Fork users:** make sure both the PR's base and head repositories are **your
+fork**, with base `main` and head your exercise branch. For Copilot/`gh`, require
+an explicit `--repo YOUR-OWNER/YOUR-REPO`; never accept an upstream default.
 
 ## 5. Separate merge from deployment
 

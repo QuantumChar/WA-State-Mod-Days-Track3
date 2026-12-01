@@ -15,7 +15,7 @@ organizer responsibility; choices and access confirmation happen at the event.
 - Select which of the four exercises to offer and prepare enough lab capacity
   for day-of choices. Do not require attendees to supply code, data or a use case.
 - Confirm GitHub owner/host, visibility, redistribution rights and license,
-  contribution model (template/copy/fork/branch), and attendee authorization.
+  participant template-copy permissions, visibility and attendee authorization.
 - Approve the legacy-runtime exercise or prepare/rehearse a supported variant.
   Do not assume all agencies allow unsupported software in training.
 - Verify Copilot entitlement, allowed models/features/tools, identity/SSO,
@@ -30,9 +30,11 @@ organizer responsibility; choices and access confirmation happen at the event.
 - Publish one verified start URL and explain that no advance setup is needed.
   Point invitations to the chooser, not an attendee installation assignment.
   Do not distribute machine-local paths or personal planning links.
-- Provision the lab's editors, Copilot integration, Git, path runtimes/tooling,
-  team repo workflow and assigned cloud targets for all offered exercises.
-  Check identity/entitlement/network access, not only installed software.
+- Rehearse from a blank individual lab with only GitHub credentials and a Copilot
+  license. Attendees create their copies during the event, not in advance.
+  Inventory editors, Git, path runtimes/tooling and approved setup channels;
+  do not assume installed tools or cloud access. Confirm offered paths are
+  achievable in the available time, and prepare missing prerequisites as needed.
 - Verify local Copilot file/terminal tools, GitHub CLI for PRs/variables/runs,
   Azure CLI for website creation and azd/Foundry extensions for the agent route.
   Complete native sign-in under the approved identity model; editor Chat sign-in
@@ -59,7 +61,7 @@ Resolve blockers before promising a hands-on experience.
 | Gate | Required evidence |
 |---|---|
 | Publication | Owner, visibility, licensing/redistribution and data approval recorded |
-| Access | Participant-equivalent clone/download + Copilot interaction works |
+| Access | Participant-equivalent template creation, clone and Copilot interaction work; approved private-repo Actions plan/limits checked |
 | Runtime | Training exception or supported variant approved; SDK/runtime available |
 | Exercises | Each offered path rehearsed end-to-end using its actual starter/versions |
 | Cloud paths | Website publish/update and Foundry deploy/invoke/OIDC redeploy evidenced on attendee-equivalent access |
@@ -67,36 +69,36 @@ Resolve blockers before promising a hands-on experience.
 | Adoption | Migration/governance/cost escalation owners and follow-up format agreed |
 | Event | Date, actual start/end, room/channel and showcase format confirmed |
 
-## Prepare populated team repositories
+## Rehearse individual repository creation
 
-Do this as the organizer, not attendee homework. A blank repo URL is not enough:
-each team needs the workshop files, an approved base branch, writable access and
-the permitted Actions/integration model. Prepare lab sessions with the correct
-team repo already cloned, its root open in the editor and `README.md` visible
-where practical. Rehearse attendee sign-in without sharing credentials.
-Publish the HTTPS URL for work-laptop participants.
+Publish the [public workshop template](https://github.com/QuantumChar/WA-State-Mod-Days-Track3),
+not a nonexistent assigned repo/workspace. Every attendee creates an independent
+copy with **Use this template > Create a new repository** during the opening
+session, then clones that copy. The [day-of guide](../labs/00-setup.md) has the clicks.
+There is no attendee homework and no requirement to pre-create repositories.
 
-Copilot can help prepare copies with approved GitHub CLI/tools:
+Verify the approved account can create a private repo, use its permitted Actions
+runners/budget and invite a peer/coach reviewer if needed. If policy requires public
+copies, explicitly approve that visibility and restrict content to the supplied
+public/fictional material. Public forks are an alternative, not the default:
+rehearse their Actions opt-in and PR base/head selection **within the fork**.
+Never use an upstream source PR as the exercise delivery destination.
 
-```text
-Plan one populated private repository per approved workshop team.
-Confirm the exact workshop source, destination owner/names, visibility and
-authorized identities; never guess them or change the shared source repo.
-Propose cloning the reviewed source into a new unused staging folder,
-retaining its source remote as read-only, and creating/pushing each separately
-approved private destination with gh repo create --source and a distinct origin.
-Preserve licenses/history; do not copy credentials, local caches or cloud state.
-If source workflows could deploy on the initial push, stop for a reviewed safe
-copy plan before pushing. Show commands and wait for approval for each repo.
-Then verify actual content/default branch, access, Actions policy and clone URL.
-Return the team URLs; do not make repos public or create cloud resources.
-```
+Start with only the template's default branch. Template copies start a new Git
+history; they do not inherit secrets, repository settings, Azure integrations or
+OIDC federation. Check new copies have only the intended inactive workflow
+examples before participants add CI. Do not copy caches, `.env`, `.azure`,
+credentials or local databases. Preserve notices and complete owner rights review.
 
-Authorize sharing/invitations separately using the organization's normal process.
-Test a returned URL using attendee-equivalent access. Confirm the precloned lab's
-`origin` is that team repo, not the shared source. The customer's
-[day-of guide](../labs/00-setup.md) then needs only three actions. Detailed
-cloning/tooling help remains expandable for those who need it, not a plenary checklist.
+For Foundry, prepare an authorized identity and a rehearsed, least-privilege
+process to bind **each new owner/repo/environment** to it after repo creation.
+Do not claim the new copy is CI-ready before that binding and role check.
+Website teams authorize their own copy's GitHub integration at the deployment step.
+Never bulk-grant org access or reuse another attendee's deployment secrets.
+
+The same three-action route applies in every environment. Reuse an existing
+correct copy rather than making duplicates. Before a lab expires, have participants
+push reviewed work and save safe evidence to approved persistent storage.
 
 ## Day of and afterward
 
@@ -115,9 +117,9 @@ from one day's self-reported time estimates.
 
 ## Confirming the GitHub destination
 
-This workshop has a private review repository. For each new event, confirm its
-approved GitHub host/owner, sharing model, visibility and writable team targets;
-do not assume participants can push to the shared workshop source.
+This workshop has a public template repository. For each event, confirm the
+approved GitHub host/accounts, attendee-copy visibility, permitted Actions plan
+and sharing model; do not assume participants can push to the shared source.
 If a new destination is needed, obtain owner approval,
 review the file list and ignore rules, and push only approved content.
 Do not bulk-stage internal decks, registrations, `.env` files, databases, reports,

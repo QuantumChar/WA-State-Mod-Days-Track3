@@ -17,7 +17,7 @@ Choose by what you want to learn; each guide lists its requirements.
 | Exercise / best fit | What you build with Copilot | Provided starting point | Extra dependencies for this choice |
 |---|---|---|---|
 | [1. Public data to Azure website](labs/exercises/01-public-data-website.md) - approachable web/publishing path | Accessible HTML/CSS/JS site, reviewed PR and GitHub-to-Azure update | Minimal site, real attributed USGS snapshot and fictional test fixture | PowerShell 7; Python 3/static server; Azure CLI for the Copilot route; Static Web Apps scope/plan, GitHub integration and Actions |
-| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Sample-compatible Python; azd/Foundry extensions and Azure CLI; approved project/model, tracing, quota and preconfigured CI identity |
+| [2. Foundry agent + GitHub CI/CD](labs/exercises/02-foundry-agent-cicd.md) - advanced AI/DevOps path | Model-backed hosted agent, evaluated responses and GitHub-driven release | Public official sample route, supplied instructions and five harmless evaluation inputs | Sample-compatible Python; azd/Foundry extensions and Azure CLI; approved project/model, tracing, quota and CI identity bound to your copy |
 | [3. .NET upgrade](labs/exercises/03-dotnet-upgrade.md) - .NET upgrade path | Guided assessment, upgrade to .NET 10, preserved behavior and reviewed PR | Included MVC app, fictional jobs and tests | Approved .NET 8 training baseline + .NET 10 SDK/runtime; GitHub Copilot upgrade; package-feed access |
 | [4. Safe app change + CI](labs/exercises/04-safe-change-ci.md) - C#/testing path | Search/filters, regression tests, human review and GitHub CI | Included MVC app, fictional jobs, tests and inactive CI example | Approved sample SDK/runtime; package-feed access; GitHub Actions runner permissions |
 
@@ -30,15 +30,19 @@ are ready; creating tenant infrastructure is not an attendee setup task.
 
 Open the **[day-of quick start](labs/00-setup.md)**:
 
-1. **Find and open your team's workspace.** Identify it using the organizer's
-   team repo URL; open its existing folder or clone only if the files are missing.
-2. **Open your chosen exercise and Copilot Chat.**
+1. **Create your own copy.** On the [workshop source](https://github.com/QuantumChar/WA-State-Mod-Days-Track3),
+   choose **Use this template > Create a new repository** under your approved account.
+2. **Clone your copy and open your exercise and Copilot Chat.**
 3. **Paste the readiness prompt, then begin your exercise.**
 
 No separate installation checklist to work through. Copilot checks only your
 selected path; coaches handle missing access/tools or move you to a ready lab.
 Detailed clicks, dependencies and troubleshooting are expandable help, not
 additional required steps. Everyone uses supplied samples, not personal files.
+No pre-created repository or workspace is needed. Each attendee works in their
+own copy (called the **team repo** in the exercises); PRs and Actions stay there.
+GitHub credentials/Copilot licensing do not imply an installed editor, Git,
+runtime tools or Azure access. The quick start checks these rather than assuming them.
 
 ## 3. Follow your guide and show the result
 
@@ -85,11 +89,10 @@ or resident-service decisions.
 candidate; it is out of support as of November 2026. Local training only, subject
 to organizer approval. See [starter limitations](starter-apps/EcologyJobs/README.md).
 
-**Publication status:** private review repository. Use the participant and
-presenter links above to review the customer experience in GitHub. Keep the repo
-private until redistribution rights/license, approved training runtime, event
-access and public-release review are resolved. No public website or GitHub Pages
-deployment is enabled by this repository.
+**Publication status:** public workshop template. Creating a copy does not create
+Azure resources, transfer credentials or enable a public website/GitHub Pages.
+Preserve [publication and third-party notices](NOTICE.md); template availability
+does not supply a repository-wide license or replace the owner's rights review.
 The four guides are authored; event-specific Azure/Foundry/OIDC deployment has
 not been executed or certified by writing these instructions. Rehearse the chosen
 cloud sample, account permissions and deployment paths before customer delivery.

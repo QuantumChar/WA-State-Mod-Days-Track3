@@ -14,7 +14,8 @@ This is not a Microsoft 365 Copilot agent or a GitHub coding agent.
 
 This advanced path fits the day's 160-minute exercise block **only with completed
 organizer preparation**: approved project/model access, sample/tool versions,
-and GitHub OIDC identity setup rehearsed by organizers. **Attendees do not do
+and GitHub OIDC identity setup rehearsed by organizers, with each new repo bound
+by an authorized owner before CI deployment. **Attendees do not do
 advance setup.** Complete the [day-of check](../00-setup.md) on your work laptop
 or assigned lab session, and have a coach confirm the target is ready.
 Otherwise choose a different path or
@@ -32,12 +33,14 @@ Have the organizer confirm:
 | Foundry project and model deployment | Exact approved project, endpoint and model deployment confirmed; no guessed region/model |
 | Hosted-agent access and network | Roles, preview approval where applicable, quota/capacity and target-cloud support validated |
 | Tracing | Required Application Insights connection and trace-reading access checked |
-| CI deployment identity | Environment-scoped GitHub OIDC federation and project-scoped roles approved |
+| CI deployment identity | Approved environment-scoped OIDC federation matching your newly created repo/environment and project-scoped roles; identity owner completes the binding before CI deployment |
 | Cost and cleanup | Owner, resource boundary, budget/usage review and deletion responsibilities recorded |
 
-The lab supplies tools for the offered sample, but installed tools alone do not
-grant model/project or CI deployment access. On a work laptop, the same software,
-network and identity requirements apply. Use the organizer-assigned project
+Create/clone your individual copy during setup; later **team repo** references
+mean that copy. A blank lab does not have a pre-created repo/workspace and
+GitHub/Copilot access does not supply the required tools or cloud permissions.
+The same software, network and identity requirements apply in any environment.
+Use the organizer-assigned project
 where supplied; a personal Azure subscription is not required in that case.
 The public sample, supplied instructions and five harmless evaluation inputs
 are the complete exercise content. No customer files, agency data or private
@@ -278,7 +281,8 @@ AZURE_AI_PROJECT_ID and FOUNDRY_MODEL_NAME as required by the real workflow.
 Use verified outputs/organizer values only. Do not dump .azure/.env or all env values.
 Show variable names, scope and exact gh variable set actions for this team repo.
 Wait for approval before writing settings. Do not create an OIDC identity,
-federation or role grants; the authorized organizer already prepared those.
+federation or role grants. Have the authorized owner confirm those are ready
+and bound to this exact new repo/environment before continuing.
 After approval, set only the reviewed non-secret variables and confirm names.
 ```
 

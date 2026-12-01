@@ -16,7 +16,8 @@ No Azure subscription is required.
 ## Dependencies and supplied content
 
 Complete the [day-of setup check](../00-setup.md); there is no advance attendee
-preparation. These dependencies apply on your work laptop **and** in the lab:
+preparation. Create/clone your individual copy; **team repo** below means that
+copy. These dependencies apply on your work laptop **and** in the lab:
 
 | Dependency | What to confirm |
 |---|---|
@@ -25,8 +26,8 @@ preparation. These dependencies apply on your work laptop **and** in the lab:
 | NuGet/package network access | Baseline restore/tests succeed through approved feeds |
 | GitHub Actions | Runner and workflow permissions are available for the hosted CI outcome |
 
-Use the lab's supplied tools/assigned repo if your laptop is missing an approved
-dependency. A coach handles access issues; do not disable policies or install
+Do not assume a blank lab includes the required tools or a workspace.
+A coach helps with approved setup/access if a dependency is missing; do not disable policies or install
 unapproved runtimes. The included app, fictional jobs, tests and CI example
 provide all exercise material. No customer application, dataset or laptop files
 are required.

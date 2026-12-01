@@ -13,7 +13,7 @@ for one another.
 | Path | Best fit / experience | What you leave with | Required beyond GitHub Copilot |
 |---|---|---|---|
 | [1. Public data -> Azure website](exercises/01-public-data-website.md) | Beginner-intermediate web builders; learn plan/code/review/publish | Public-data HTML site, reviewed GitHub changes and an Azure HTTPS URL | Azure CLI for the Copilot route; approved Static Web Apps/GitHub integration, PowerShell 7 and local static server |
-| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners using an organizer-ready target | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved project/model; Python, Azure CLI, azd/Foundry tooling; metered usage and organizer-preconfigured OIDC identity |
+| [2. Foundry agent -> GitHub CI/CD](exercises/02-foundry-agent-cicd.md) | Intermediate-advanced; AI/platform learners using an organizer-ready target | Model-backed hosted agent, evaluated responses and GitHub-driven Foundry release | Approved project/model; Python, Azure CLI, azd/Foundry tooling; metered usage and approved OIDC identity bound to your copy |
 | [3. Legacy .NET -> .NET 10](exercises/03-dotnet-upgrade.md) | .NET teams learning specialized upgrade tooling | Upgrade assessment/plan, changed app/tests, behavior evidence and reviewed PR | Approved .NET 8 baseline + .NET 10 target, **GitHub Copilot upgrade** |
 | [4. Safe app change -> GitHub CI](exercises/04-safe-change-ci.md) | C# teams learning tests, review and quality automation | Search/filter slice with regression tests, reviewed PR and CI run | Approved legacy/supported sample runtime, GitHub Actions runner access |
 
@@ -25,9 +25,11 @@ A local-only/walkthrough fallback is useful learning but not a completed cloud d
 ## Get started
 
 Choose one path above, then follow the **[three-step quick start](00-setup.md)**:
-find/open your team workspace, open your guide and Chat, and paste one readiness prompt.
-Everyone confirms the assigned repo; clone only if its files are missing. Expand setup help
-only if needed; a coach handles access/tooling blockers.
+create your own repository from the public template, clone/open it with your
+guide and Chat, and paste one readiness prompt. No repo or workspace is pre-created.
+Your individual copy is the **team repo** mentioned in the guides. Keep PRs and
+Actions inside it, not the shared source. Expand help only if needed; a coach
+handles access/tooling blockers.
 
 Then follow **only your chosen exercise's Step 1 onward**. Use the
 [team workbook](../templates/team-workbook.md) when recording results.

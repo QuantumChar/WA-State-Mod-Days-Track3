@@ -10,11 +10,15 @@
   delivery and approved Azure commands. Preserve manual/Learn alternatives.
   Include exact repo/clone/editor/context steps; never assume a prompt supplies
   installed tools, authenticated identities or authorization for cloud writes.
-- Keep day-of setup to three visible actions: find/open workspace, open guide/Chat,
+- Keep day-of setup to three visible actions: create a repository copy,
+  clone/open the copy with guide/Chat,
   paste the readiness prompt. Put detailed clicks, dependencies and recovery in
   expandable help or the selected exercise, not another mandatory checklist.
-  Use the same steps in every environment: everyone locates/confirms the assigned
-  team repo; clone only if its files are missing, not based on lab/laptop labels.
+  Blank individual labs have only GitHub credentials and a Copilot license;
+  do not assume a pre-created repo/workspace or installed tools/cloud access.
+  Use the public template for independent participant copies; explain public
+  fork/PR-target limitations as an alternative. "Team repo" means that individual
+  copy. Keep PRs/Actions in it, never the source. Reuse an existing correct copy.
 - Follow only the customer's selected numbered exercise. The existing ASP.NET
   Core MVC exercise uses only fictional JSON data/local SQLite; do not restore
   live scraping. The separate website path permits its documented approved

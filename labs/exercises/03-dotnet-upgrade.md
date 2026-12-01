@@ -21,7 +21,8 @@ Do not use the unrelated Azure service/SKU-upgrade workflow for this app exercis
 
 ## Before you begin
 
-- [Day-of setup](../00-setup.md), writable team repo and approved Copilot access.
+- [Day-of setup](../00-setup.md), your individual repository copy (the **team repo**
+  below) and approved Copilot access.
   No advance attendee preparation is required.
 - The copied [EcologyJobs starter](../../starter-apps/EcologyJobs/README.md), not
   the owner's original application folder.
@@ -33,8 +34,8 @@ Do not use the unrelated Azure service/SKU-upgrade workflow for this app exercis
   use an approved pre-captured baseline/assessment walkthrough and label the limitation.
 
 **Work laptop or lab:** both need the approved SDKs/runtimes and specialized
-upgrade integration, not just Copilot Chat. Use the lab if your laptop cannot
-run the training baseline under policy; organizers verify lab compatibility.
+upgrade integration, not just Copilot Chat. Do not assume a blank lab has those
+tools; a coach confirms approved setup or provides a compatible station/walkthrough.
 The app and all fictional jobs/tests are included. No customer source or data,
 Azure subscription or private files are needed.
 

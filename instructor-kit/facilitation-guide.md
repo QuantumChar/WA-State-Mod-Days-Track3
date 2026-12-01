@@ -11,14 +11,17 @@ count, and a showcase timekeeper. One coach per two or three teams is a suggeste
 planning ratio, not a Microsoft requirement. Small events can combine roles.
 Agree who handles platform/security questions that cannot be decided in the room.
 
-Rehearse the full attendee journey for each offered exercise: obtain the repo,
+Rehearse the full attendee journey from a blank session: create a repository
+from the public template under the attendee's account, clone/open that copy,
 run its starter, get a Copilot response, complete checks and the specified
 release outcome, and deliver the four-minute demo.
 Have a separate presenter copy so demonstration edits do not pre-solve the team starter.
 Confirm the unsupported .NET 8 training decision for .NET teams and the exact
 project/model/identity/permission setup for cloud teams before opening the room.
-There is **no attendee advance preparation**. Organizers supply lab tools and
-enabled cloud targets; attendees choose an exercise and confirm access on arrival.
+There is **no attendee advance preparation** or pre-created repo/workspace.
+Blank labs provide GitHub credentials and a Copilot license; inventory tools and
+approved setup channels separately. Organizers confirm any offered cloud targets.
+Attendees create their individual copy and choose an exercise on arrival.
 Have the shared [day-of setup check](../labs/00-setup.md) open for both work
 laptops and lab sessions. No customer datasets, files or source code are needed.
 Use the [path-specific coaching matrix](../presenter-kit/exercise-coaching.md).
@@ -27,8 +30,10 @@ steps for cloud creation and GitHub delivery. Manual editor/browser/Learn routes
 are alternatives, not prerequisites before Copilot can help.
 Rehearse the [three-step quick start](../labs/00-setup.md) with a first-time user.
 Keep detailed cloning/tooling help expandable; do not present it as extra required
-steps. Coaches handle individual blockers; everyone locates and confirms the
-assigned team workspace, cloning only if its files are missing.
+steps. Coaches handle individual blockers; everyone creates or reuses their own
+copy, then clones/opens it. "Team repo" means that copy, even for an individual.
+Reviewers can be neighboring attendees or coaches; private repo invitations
+require normal approval, or use a permitted on-screen review.
 
 ## Coach the checkpoints
 

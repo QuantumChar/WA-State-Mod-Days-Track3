@@ -14,7 +14,8 @@ Cloud creation and publication require the organizer's approval before execution
 ## Before you begin
 
 - Complete the [day-of setup check](../00-setup.md) during the opening session
-  and obtain your team's writable repo. No advance preparation is required.
+  and create/clone your individual repository copy (the **team repo** below).
+  No advance preparation is required.
 - Use VS Code + GitHub Copilot, Git, PowerShell 7, and Python 3 or an approved
   local static server. You do not need .NET for this path.
 - The primary cloud route uses **Azure CLI (`az`)** from Copilot's terminal tools.
@@ -29,8 +30,9 @@ Cloud creation and publication require the organizer's approval before execution
   Use the API, not scraped markup, logos, images, or copied website text.
 
 **Work laptop or lab:** the dependencies above apply in either environment.
-Use approved tools on your laptop or the lab's supplied tools/assigned Azure
-target. A coach confirms repo integration and cloud permissions separately
+Use your own repository copy in either environment; no workspace is pre-created.
+Check the required tools and approved Azure target rather than assuming a blank
+lab supplies them. A coach confirms repo integration and cloud permissions separately
 from software availability. All source data and test fixtures are supplied;
 you do not need files or datasets from your laptop.
 
@@ -254,7 +256,7 @@ do not create a duplicate app or claim deployment succeeded.
 
 The CLI can generate a deployment workflow and secret in the team repo, just
 like the portal integration. Verify the actual result; do not print secret values.
-If the lab already supplied the correctly linked app, inspect and reuse it with
+If an authorized owner already supplied the correctly linked app, inspect and reuse it with
 coach approval instead of creating another. Continue to Step 8 in either case.
 
 ### Manual alternative: portal walkthrough

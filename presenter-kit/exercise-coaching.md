@@ -4,18 +4,20 @@ Use the [canonical six-hour agenda](Day2-Track3-Plan.md) and
 [customer chooser](../labs/README.md). Each team completes **one** exercise, not
 four rotations. Exercise work gets 160 minutes; common adoption/demo time follows.
 Attendees arrive without advance preparation or personal data/code. Organizers
-prepare the lab and cloud targets; the opening 35 minutes include exercise choice,
+rehearse tools and any offered cloud targets; the opening 35 minutes include exercise choice,
 work-laptop/lab access checks and the short demo. Use [day-of setup](../labs/00-setup.md).
-The same dependencies apply in either environment; supplied software does not
-by itself grant GitHub/Copilot, cloud or CI permissions.
+Blank individual labs supply GitHub credentials and a Copilot license, not a
+pre-created repo/workspace. Verify tools and cloud/CI access separately.
 
 ## Teach the Copilot-first pattern
 
 Demonstrate only the [three-step quick start](../labs/00-setup.md):
-find/open the assigned workspace, open the chosen guide and Chat, paste the readiness
-prompt. Everyone locates and confirms the team repo; clone only if files are missing.
+create an individual repo with **Use this template**, clone/open that copy with
+the chosen guide and Chat, paste the readiness prompt. Explain that later
+"team repo" references mean their own copy. Keep PRs and workflows in that copy.
 Do not read the expandable reference sections aloud or turn them into another checklist;
-coaches use them for individual blockers. Rehearse this with one beginner.
+coaches use them for individual blockers. Rehearse this with one beginner from a
+blank session, including new-repo permissions, tools and private Actions usage.
 
 Demonstrate **prompt -> review plan/command -> approve scoped action -> observe
 real result**. Copilot drives the supported CLI/connected tools; manual/Learn
