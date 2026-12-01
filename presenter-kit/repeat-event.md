@@ -100,6 +100,71 @@ The same three-action route applies in every environment. Reuse an existing
 correct copy rather than making duplicates. Before a lab expires, have participants
 push reviewed work and save safe evidence to approved persistent storage.
 
+## Foundry preparation: who does what and when
+
+For **Exercise 2**, "presenter-managed preparation" means the event team
+coordinates prerequisites with the authorized Azure, identity and GitHub owners.
+It does **not** mean the presenter must be an administrator, that attendees have
+homework, or that a blank lab already includes Foundry. Assign named owners in
+the private event brief; one person may cover several roles if authorized.
+
+### Before the event: prepare access, not attendee repositories or finished agents
+
+| What must be ready | Responsible role | Evidence / handoff |
+|---|---|---|
+| Approved Azure destination and costs | Azure resource owner and event lead | Confirm subscription, resource boundary, supported region/cloud, exposure/network rules, funding and cleanup owner. Budget alerts are not a hard spending cap. |
+| Foundry project and model deployment | Authorized Foundry/platform owner | Create or approve an existing project/model; confirm the selected hosted-agent sample/deploy mode is supported, sufficient model quota/capacity is available, and harmless model calls work. Record exact project endpoint/ARM ID and model deployment name privately. |
+| Attendee access and tracing | Azure access/network owner | Test attendee-equivalent sign-in, project/model permissions, network reachability and required trace access. Assign documented least-privilege roles for the actual deploy mode; no tenant-wide Owner access for attendees. |
+| Editor and runtime tools | Lab/tooling owner | Rehearse VS Code/Copilot, Git, sample-compatible Python, Azure CLI, azd/Foundry extensions and approved package access. Arrange approved installation or a compatible station if missing; a license does not install these tools. |
+| CI deployment identity | Authorized identity/RBAC owner | Prepare the approved OIDC-capable deployment identity, project-scoped roles and process for adding a precise repo/environment federation binding. Do not use shared passwords or long-lived client secrets. |
+| GitHub policy and reviewers | GitHub/account owner and coach | Verify template-copy permission, Actions runners/budget, permitted action versions and reviewer access. Confirm the chosen GitHub plan supports required environment approval rules, especially for private copies; do not promise an unavailable protection. |
+| Rehearsed delivery | Foundry coach | Using a separate rehearsal copy, scaffold the selected official sample, deploy/invoke it, then redeploy/invoke through OIDC CI. Record actual sample/tool versions, checks and run evidence; provide a fallback if a gate fails. |
+
+Use the [hosted-agent prerequisites](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent#prerequisites)
+and [CI/CD permissions/configuration](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent)
+for the selected deploy mode, rather than inventing role requirements.
+Existing shared project/model access can be used if approved, with unique agent
+names and enough capacity for concurrent participants. Do not pre-build attendees'
+agents; scaffolding, customization, testing and deployment are exercise work.
+
+### During the event: bind each newly created copy before CI deployment
+
+The final repository name is not known until the attendee completes day-of
+Step 1. This small, authorized handoff happens **after repo creation**, not as
+attendee pre-work. Plan identity-owner availability so it does not become a queue.
+
+1. **Attendee:** create/clone their template copy and give the coach its actual
+   owner/repo URL. Complete their own Azure/azd sign-in when directed; keep
+   credentials and MFA out of Chat.
+2. **Coach and repo owner:** agree the unique agent name, approved project/model,
+   GitHub deployment environment and reviewer. The attendee builds/tests and makes
+   the first approved deployment in Exercise 2 Steps 1-5.
+3. **Authorized identity owner:** before Step 6/7 runs CI, configure/verify the
+   federation subject for that exact owner/repo/environment (or approved branch)
+   and confirm the deployment identity's role scope. Never use wildcard access to
+   every attendee repo or another participant's binding.
+4. **Repo owner with coach:** configure the agreed GitHub environment/protections
+   where supported and the allowlisted non-secret variables from verified outputs:
+   `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `AZURE_LOCATION`,
+   `FOUNDRY_PROJECT_ENDPOINT`, `AZURE_AI_PROJECT_ID` and `FOUNDRY_MODEL_NAME`.
+   Match the generated sample/workflow; do not copy `.env` files or secrets.
+5. **Attendee and reviewer:** approve the reviewed workflow/deployment, run it,
+   then verify the real remote agent/version and five evaluation cases.
+   If required approval controls are unavailable, stop for a supported approved
+   configuration or label the manually deployed outcome as partial; do not bypass.
+
+The coach supplies a **private handoff** with the approved project/model values,
+unique agent name, repo/environment, permitted cost/resource boundary, access
+contact and cleanup owner. These are configuration details, not a credential pack.
+Do not post account-specific values in this public workshop repo.
+
+**Without these prerequisites:** GitHub credentials and a Copilot license alone
+cannot complete the hosted Foundry/CI outcome. Offer source work and offline
+tests (when tools are available), an approved demonstration, or another enabled
+exercise. Even local model-backed testing needs Azure/model access.
+After the event, authorized owners separately approve and perform scoped resource,
+federation/role and access cleanup; never tear down a shared project wholesale.
+
 ## Day of and afterward
 
 Deliver the [canonical six-hour agenda](Day2-Track3-Plan.md). Keep a private

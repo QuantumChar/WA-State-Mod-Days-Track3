@@ -25,6 +25,9 @@ Choose by what you want to learn; each guide lists its requirements.
 testing. No Azure access? Choose 3 or 4 if its sample runtime is approved.
 For 2, ask a coach to confirm the assigned Foundry project/model and CI identity
 are ready; creating tenant infrastructure is not an attendee setup task.
+The [Foundry preparation responsibilities](presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when)
+explain what authorized event owners prepare beforehand and bind to your new
+repo during the event; GitHub credentials/Copilot alone do not provide that access.
 
 ## 2. Start in three steps
 

@@ -47,6 +47,11 @@ runtime, project/model selection, role/network access, tracing, deploy/invoke
 and OIDC CI. Lead with the Copilot/official CLI scaffold route; keep the Toolkit
 wizard as an alternative. The repo's Foundry inputs are not a prebuilt deployable agent.
 Have a coach who can interpret actual sample and pipeline output.
+The [Foundry preparation responsibility matrix](repeat-event.md#foundry-preparation-who-does-what-and-when)
+names the Azure, identity, GitHub and tooling owners, evidence due before the
+event, and the per-repo binding/handoff due after each attendee creates a copy.
+"Presenter-managed" means coordinating those owners, not asking attendees to
+administer the tenant or expecting the presenter to hold every role.
 
 Upgrade: verify the current host entry point and tool installation using the
 official install guide. Rehearse upgrading the two-project sample without

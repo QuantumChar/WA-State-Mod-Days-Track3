@@ -22,6 +22,20 @@ Otherwise choose a different path or
 record a partial local result. Creating identity, resolving model quota and
 learning Azure administration from scratch are not hidden day-of steps.
 
+### What the event team prepares vs what you do
+
+The event team coordinates an approved Foundry project/model, access, tooling,
+cost/cleanup ownership and an authorized CI identity owner. The presenter need
+not do that administration personally. See the
+[owner-by-owner preparation and day-of handoff](../../presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when).
+
+**You** create your repository copy, sign in, build/test the agent with Copilot,
+and carry out the reviewed deployments. **After your repo exists**, an authorized
+owner binds CI authentication to its exact repo/environment before Step 6/7;
+your copy does not inherit that access. No attendee advance work or tenant-wide
+admin access is required. With only GitHub/Copilot access, you cannot complete
+the cloud outcome; ask a coach before choosing this path.
+
 Have the organizer confirm:
 
 | Required item | Confirm in your selected environment with a coach |

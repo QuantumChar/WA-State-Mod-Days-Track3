@@ -19,7 +19,7 @@ paths use public/sample content or fictional fixtures, not attendees' private da
 | Copilot-led tooling | Local file/terminal tools, gh for GitHub steps, az for website creation, azd/Foundry extensions for agents; CLI sign-in verified separately |
 | Supplied content | Reviewed public snapshot/attribution, fictional fixtures, official agent sample/version and evaluation inputs |
 | Website publication | Assigned subscription/resource scope, plan, repo integration, public-content approval and cleanup owner |
-| Foundry/CI | Exact project/model, quota/network, tracing, approved roles and cost owner; authorized process to bind each newly created repo/environment to CI OIDC identity |
+| Foundry/CI | Use the [preparation responsibility matrix](../presenter-kit/repeat-event.md#foundry-preparation-who-does-what-and-when): name Azure/Foundry, identity, GitHub, tooling and cleanup owners; record rehearsal evidence and day-of per-repo OIDC handoff |
 | .NET training | Approval for legacy .NET 8 or rehearsed supported variant; SDKs/runtimes and package feeds |
 | Day-of flow | Opening 35 minutes for choice, access confirmation and short demo; access coaches handle blockers |
 | Beginner route | Same template-copy/clone/open/Chat flow in every environment; PRs and workflows target the attendee's copy, never upstream |
