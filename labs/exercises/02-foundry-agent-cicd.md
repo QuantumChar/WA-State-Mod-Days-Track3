@@ -45,7 +45,7 @@ Have the organizer confirm:
 | Copilot terminal/GitHub tools | Local file/terminal tools; `gh` for PRs/variables/runs or the manual GitHub alternatives |
 | Python for chosen sample | Runtime matches the current sample; current code-first guide specifies Python 3.13+ |
 | Foundry project and model deployment | Exact approved project, endpoint and model deployment confirmed; no guessed region/model |
-| Hosted-agent access and network | Roles, preview approval where applicable, quota/capacity and target-cloud support validated |
+| Azure login, Foundry access and network | Attendee's Azure identity has the required role assignments on the approved Foundry scope; correct directory/subscription, network, quota/capacity and any preview approval verified |
 | Tracing | Required Application Insights connection and trace-reading access checked |
 | CI deployment identity | Approved environment-scoped OIDC federation matching your newly created repo/environment and project-scoped roles; identity owner completes the binding before CI deployment |
 | Cost and cleanup | Owner, resource boundary, budget/usage review and deletion responsibilities recorded |
@@ -65,6 +65,64 @@ organizer prepare project/identity resources using the
 [current permissions guidance](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent#prerequisites).
 Use the documented role requirements for the actual deploy mode; never broaden
 access to fix a workshop error.
+
+### Sign in to Azure and confirm Foundry access
+
+**Use your provided or approved Azure login.** Foundry access is granted to that
+Azure identity through **Azure role assignments (RBAC)**, directly or through an
+approved group. There is no separate Foundry username/license to collect for
+this exercise. Signing in authenticates you; it does not automatically grant
+project/model or deployment permissions. GitHub/Copilot sign-in is separate.
+
+1. **Sign in:** open [Microsoft Foundry](https://ai.azure.com) with your Azure
+   account. Select the directory/tenant and subscription identified for the lab,
+   then open the approved project. If it is not visible, confirm the account
+   and directory with a coach rather than creating another project.
+2. **Assign access if missing:** the authorized Azure access owner grants your
+   user or approved group the documented roles at the required project/resource
+   scope. Use the
+   [hosted-agent permissions reference](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-permissions)
+   for this exercise's existing-project, code-deploy route. Seeing a subscription
+   or having generic Contributor access alone is not proof of Foundry data-plane
+   access. Do not assign yourself broader roles to resolve an error.
+3. **Connect the development tools:** use Copilot's prompt below to check Azure
+   CLI and azd authentication. Complete their approved browser sign-in/MFA as
+   needed using the same authorized Azure identity and target. A portal login
+   does not automatically sign in these tools.
+4. **Verify:** confirm the intended project/model is accessible and the required
+   permissions are effective before scaffolding/deploying. Allow role assignment
+   propagation and refresh sign-in if directed by the access owner; if access
+   still fails, stop and give the coach the sanitized error.
+
+Ask Copilot:
+
+```text
+Help verify my Azure login and assigned access for this Foundry exercise.
+Ask for the approved tenant/subscription and existing project/model if unknown.
+Inspect installed az/azd help and current official sign-in guidance. Use only
+read-only checks; show which account/target is selected without dumping tokens
+or environment files. If sign-in is missing, propose the supported interactive
+login and let me complete browser/MFA; never request credentials in Chat.
+Check available project/model access using the same authorized identity.
+Do not treat login, subscription visibility or a listed role as proof that every
+deployment operation will succeed. Identify any checks you cannot perform.
+If access is denied, identify the operation/scope for the authorized access
+owner to review against the hosted-agent permissions reference.
+Do not assign roles, create resources, deploy or change network policy.
+```
+
+**Manual access-assignment alternative (authorized access owner only):** open
+the approved project/resource in the [Azure portal](https://portal.azure.com),
+select **Access control (IAM) > Add > Add role assignment**, choose the role
+required by the current permissions reference, select the attendee's exact user
+or approved group, and **Review + assign** at the reviewed scope. The owner needs
+permission to assign roles; a disabled button is not a reason to bypass policy.
+See [assign Azure roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-portal).
+
+**Later, in Step 6:** GitHub Actions uses its own approved deployment identity
+with OIDC and separate role assignments. Your interactive Azure login/access is
+for development and the first deployment; it is not copied into GitHub as a
+password, token or session.
 
 ## Step 1 - plan the agent with Copilot (25 minutes)
 
@@ -102,8 +160,10 @@ the hosted application, the model deployment, and GitHub Actions.
 
 Ask the coach for the exact approved project (including its resolved ARM ID),
 model deployment and team-unique agent name. Check `azd version` and `az version`
-in the terminal. If authentication is missing, complete the approved interactive
-Azure/azd sign-in yourself; do not put credentials in Chat.
+in the terminal. Reuse the Azure identity/access confirmed in
+[Sign in to Azure and confirm Foundry access](#sign-in-to-azure-and-confirm-foundry-access).
+If a tool's authentication is missing, complete its approved interactive sign-in
+yourself; do not put credentials in Chat.
 The [day-of setup guide](../00-setup.md) links the sign-in references.
 
 Paste this into Copilot Chat:

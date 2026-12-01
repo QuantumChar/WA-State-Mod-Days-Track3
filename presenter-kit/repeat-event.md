@@ -114,7 +114,7 @@ the private event brief; one person may cover several roles if authorized.
 |---|---|---|
 | Approved Azure destination and costs | Azure resource owner and event lead | Confirm subscription, resource boundary, supported region/cloud, exposure/network rules, funding and cleanup owner. Budget alerts are not a hard spending cap. |
 | Foundry project and model deployment | Authorized Foundry/platform owner | Create or approve an existing project/model; confirm the selected hosted-agent sample/deploy mode is supported, sufficient model quota/capacity is available, and harmless model calls work. Record exact project endpoint/ARM ID and model deployment name privately. |
-| Attendee access and tracing | Azure access/network owner | Test attendee-equivalent sign-in, project/model permissions, network reachability and required trace access. Assign documented least-privilege roles for the actual deploy mode; no tenant-wide Owner access for attendees. |
+| Attendee access and tracing | Azure access/network owner | Use the attendee's provided/approved Azure login; assign documented roles to that user or approved group at the required Foundry scope. Test correct tenant/subscription, project/model operations, network and trace access. Portal login alone is not authorization or CLI/azd authentication; no tenant-wide Owner access for attendees. |
 | Editor and runtime tools | Lab/tooling owner | Rehearse VS Code/Copilot, Git, sample-compatible Python, Azure CLI, azd/Foundry extensions and approved package access. Arrange approved installation or a compatible station if missing; a license does not install these tools. |
 | CI deployment identity | Authorized identity/RBAC owner | Prepare the approved OIDC-capable deployment identity, project-scoped roles and process for adding a precise repo/environment federation binding. Do not use shared passwords or long-lived client secrets. |
 | GitHub policy and reviewers | GitHub/account owner and coach | Verify template-copy permission, Actions runners/budget, permitted action versions and reviewer access. Confirm the chosen GitHub plan supports required environment approval rules, especially for private copies; do not promise an unavailable protection. |
@@ -134,8 +134,11 @@ Step 1. This small, authorized handoff happens **after repo creation**, not as
 attendee pre-work. Plan identity-owner availability so it does not become a queue.
 
 1. **Attendee:** create/clone their template copy and give the coach its actual
-   owner/repo URL. Complete their own Azure/azd sign-in when directed; keep
-   credentials and MFA out of Chat.
+   owner/repo URL. Complete their own Azure/azd sign-in using the Azure identity
+   granted Foundry access; follow the
+   [exercise's login/access check](../labs/exercises/02-foundry-agent-cicd.md#sign-in-to-azure-and-confirm-foundry-access).
+   The authorized access owner assigns missing user/group roles; keep credentials
+   and MFA out of Chat. This user access is separate from the CI identity below.
 2. **Coach and repo owner:** agree the unique agent name, approved project/model,
    GitHub deployment environment and reviewer. The attendee builds/tests and makes
    the first approved deployment in Exercise 2 Steps 1-5.
