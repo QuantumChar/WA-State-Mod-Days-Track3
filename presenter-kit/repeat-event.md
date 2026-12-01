@@ -136,6 +136,12 @@ and [prompt-agent SDK quickstart](https://learn.microsoft.com/en-us/azure/foundr
 for current creation/access requirements. Rehearsal assets are separate and
 disposable; do not hand them to attendees as existing targets.
 Preserve the six-hour agenda; stop adding scope if the buffer is being consumed.
+Rehearse agent **version-specific** testing with the installed SDK or portal:
+the Python quickstart and SDK reference currently differ on whether the
+agent-bound client requires preview. Do not promise version comparisons until
+the approved route proves the version invoked. Approve trace content, access,
+retention and cost before enabling monitoring. Review sample cleanup and endpoint
+changes before using SDK examples; do not delete the attendee's agent version.
 
 ### During the event: create resources and access in dependency order
 

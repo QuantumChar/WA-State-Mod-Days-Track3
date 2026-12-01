@@ -98,7 +98,7 @@ Choose **one** approved environment:
 | Environment | Current documented entry |
 |---|---|
 | GitHub Copilot app | Agent picker > **Upgrade** |
-| VS Code | Copilot Chat > `@upgrade`, or **Upgrade** in the agent picker |
+| VS Code | Install the **GitHub Copilot upgrade** extension, then Copilot Chat > `@upgrade`, or **Upgrade** in the agent picker |
 | Visual Studio | Solution/project > **Modernize**, or Chat `@Modernize` |
 
 Keep the team workspace open. In Visual Studio, use **File > Open >
@@ -109,6 +109,18 @@ Do not open or upgrade a copy outside your team repo.
 
 If absent, follow the linked installation page for that host with organizer
 approval. Do not assume a generic coding-agent session is the specialized tool.
+For VS Code, open **Extensions** (`Ctrl+Shift+X`), find **GitHub Copilot upgrade**,
+review and install it through the approved channel, then verify `@upgrade`
+responds. The extension may acquire an SDK if missing; approve any acquisition
+under your device policy. Visual Studio requires its documented Copilot and
+app modernization components. The Copilot app uses a separate plugin.
+If installation or network access is blocked, ask a coach; do not claim a
+generic Chat session completed the specialized upgrade.
+
+The upgrade agent can create commits during execution. Review its proposed
+branch and commit behavior before continuing, and review both committed and
+uncommitted changes against your exercise base before publishing. Do not assume
+`git diff` alone includes its work.
 
 Send this request through that entry point:
 
@@ -207,7 +219,9 @@ do not establish the full browser/HTTP boundary. Document what you checked.
 Ask Copilot:
 
 ```text
-Compare only this upgrade diff with its real assessment, options and plan.
+Compare all committed and uncommitted changes on this upgrade branch against
+the verified base and its real assessment, options and plan. Include any
+commits made by the upgrade agent; do not rely on git diff alone.
 Summarize target/package changes, actual behavior evidence, remaining risks and
 how to abandon this branch without resetting anyone else's work.
 Draft an upgrade PR with observed checks, limitations and reviewed state files.

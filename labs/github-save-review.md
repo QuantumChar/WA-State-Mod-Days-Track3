@@ -42,7 +42,9 @@ If the remote is not configured/authorized, stop here; do not invent its owner/U
 ## 2. Ask Copilot for a scoped review
 
 ```text
-Review only this exercise's diff against its acceptance criteria.
+Review only this exercise's changes against its acceptance criteria, including
+commits already on the branch relative to the verified base, staged and unstaged
+changes, and relevant untracked files. Do not rely on git diff alone.
 Identify concrete correctness, data exposure and workflow permission problems.
 Check tests and evidence; distinguish commands actually run from recommendations.
 Draft a short PR summary with purpose, files, checks, limitations and next step.
@@ -51,6 +53,12 @@ Do not stage, commit, push, merge, approve permissions or deploy without my revi
 
 Review the actual files yourself. Copilot review is available only where your
 entitlement/policy supports it; a human reviewer is required regardless.
+Some tools, including GitHub Copilot upgrade, can make commits while working.
+For example, after verifying that `origin/main` is your actual base and fetching
+it, `git log --oneline origin/main..HEAD` and
+`git diff --stat origin/main...HEAD` show committed branch work; inspect the
+full diff as well. `git status --short` identifies staged, unstaged and untracked
+work. Use the actual approved base if it is not `origin/main`.
 
 ## 3. Stage only the exercise changes
 

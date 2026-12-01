@@ -24,6 +24,10 @@ login with a funded subscription and permission to create training resources**.
 No project, model, tracing, repository workspace or deployment identity is
 pre-created. An authorized owner performs any resource/role actions you cannot.
 Use only the supplied fictional inputs; never provide secrets or customer data.
+Review [tracing privacy, retention and costs](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup#security-and-privacy)
+with the resource owner before connecting monitoring: traces can contain prompt
+content. Apply the event's approved access and retention rules to traces and
+saved responses; don't commit raw conversation logs.
 
 | Step | Target minutes | Result |
 |---|---|---|
@@ -115,8 +119,9 @@ agent.py reads FOUNDRY_PROJECT_ENDPOINT, FOUNDRY_MODEL_NAME and FOUNDRY_AGENT_NA
 from local environment variables, never hard-coded credentials. Publish loads
 instructions.md and creates one version only when explicitly run. Test invokes
 the actual deployed version with the five cases in independent conversations,
-recording real responses/version for human scoring; it must not create another
-version or fabricate pass results. Resolve files relative to the script directory.
+recording real responses and the verified agent version for human scoring;
+it must not create another version or fabricate pass results. Resolve files
+relative to the script directory.
 Show exact setup/run commands and diff; wait before edits/dependency installation.
 Use an isolated virtual environment. Exclude it, .env, tokens and sensitive results
 from Git. validate.py must fail clearly/nonzero on invalid input.
@@ -129,6 +134,20 @@ the real files. Do not publish or make model calls yet.
 has been published by running validation. Review the generated files yourself.
 The [starter brief](../../starter-apps/foundry-agent/README.md) supplies the content;
 Copilot creates the small scripts with you.
+
+**SDK compatibility checkpoint:** the Python quickstart's agent-bound
+`get_openai_client(agent_name=...)` example and the
+[current Python API reference](https://learn.microsoft.com/en-us/python/api/azure-ai-projects/azure.ai.projects.aiprojectclient)
+currently differ: the reference says that argument requires `allow_preview=True`.
+Check the installed SDK's reference and the event's preview policy before using
+that route. Do not silently enable preview or claim a specific version was tested
+if the client only identifies the agent by name. Rehearse a supported way to
+select and verify the actual version, or test the selected version in the Foundry
+portal and record the limitation if version selection cannot be verified.
+The [SDK's basic sample](https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/ai/azure-ai-projects/samples/agents/sample_agent_basic.py)
+also changes an endpoint version selector and deletes its example agent version
+in cleanup. Read examples for the API, but do not run them unchanged against
+your exercise agent or copy those mutations into your test command.
 
 ## Step 4 - review and run simple GitHub CI
 
@@ -164,6 +183,8 @@ agent name. Use native Azure CLI authentication; no passwords or tokens in Chat.
 Show the publish target, new-version effect and metered model usage.
 After explicit approval, publish once using my Azure login and invoke the remote
 agent with all five cases. Return actual agent name/version and observed responses.
+Verify which version receives each set of requests; do not label a result with
+the version returned by publish unless the test target is actually confirmed.
 Keep publish/test separate, and stop on failure or ambiguous completion.
 Help me score the stated criteria honestly. Do not claim a green CI run or a
 non-empty answer proves agent quality. Verify a trace appears in connected monitoring.
@@ -186,6 +207,8 @@ human-validation checks in each plan step, and update the relevant case's
 Approve publishing **one new version of the same agent**, then repeat the five
 cases against that actual version. Record the before/after behavior, commit,
 PR/run and real agent/version in your workbook.
+If the test client or portal cannot confirm which version ran, report the version
+comparison as incomplete rather than guessing.
 
 **Done:** a new Foundry prompt agent, reviewed/versioned files, working validation
 CI and an evaluated improvement published from the reviewed commit.
